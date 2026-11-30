@@ -1,0 +1,2 @@
+# Stage 00 configuration reader. Record observed runtime versions after verification.
+PyYAML

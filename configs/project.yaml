@@ -1,0 +1,20 @@
+project: HydroShift-US
+framework_version: "3.0"
+paths:
+  camels_raw: data/raw/camels
+  pardig_raw: data/raw/pardig
+  processed: data/processed
+  splits: data/splits
+  experiments: experiments
+  models: models
+  outputs: outputs
+forecast:
+  target: observed_streamflow_depth
+  units: mm/day
+  lead_days: 1
+  last_weather_day_relative_to_issue: 0
+design:
+  primary_evaluation: unseen_catchments
+  precipitation_sources: [Daymet, PARDIG-LR]
+  models: [XGBoost, regional_PyTorch_LSTM]
+  baselines: [training_derived_regional_reference, Ridge]
