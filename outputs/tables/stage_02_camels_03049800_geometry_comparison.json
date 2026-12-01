@@ -1,0 +1,62 @@
+{
+  "gauge_id": "03049800",
+  "source_member": "basin_dataset_public_v1p2/shapefiles/merge/Region_05_nhru_simplify_100.shp",
+  "geopandas_version": "1.2.0",
+  "source_crs_name": "USA_Contiguous_Albers_Equal_Area_Conic_USGS_version",
+  "source_crs_epsg": 5070,
+  "source_projection_method": "Albers Equal Area",
+  "source_axis_units": [
+    "metre",
+    "metre"
+  ],
+  "area_crs_epsg": 5070,
+  "region_feature_count": 414,
+  "matching_features": 2,
+  "dissolved_geometry_type": "Polygon",
+  "polygon_parts": 1,
+  "interior_rings": 5,
+  "component_area_sum_km2": 15.99041765694234,
+  "dissolved_area_km2": 15.957047070806075,
+  "component_sum_minus_dissolved_km2": 0.033370586136264535,
+  "reference_areas_km2": {
+    "GAGES-II": 14.89,
+    "Geospatial Fabric": 16.0,
+    "Daymet header": 14.963732
+  },
+  "dissolved_area_difference_percent": {
+    "GAGES-II": 7.166199266662687,
+    "Geospatial Fabric": -0.26845580746203135,
+    "Daymet header": 6.6381506351896435
+  },
+  "full_resolution": {
+    "source_crs_name": "NAD83",
+    "source_crs_epsg": 4269,
+    "source_projection_method": null,
+    "source_axis_units": [
+      "Degree",
+      "Degree"
+    ],
+    "area_crs_epsg": 5070,
+    "matching_features": 1,
+    "dissolved_geometry_type": "Polygon",
+    "polygon_parts": 1,
+    "interior_rings": 0,
+    "component_area_sum_km2": 15.995820590670297,
+    "dissolved_area_km2": 15.995820590670297,
+    "component_sum_minus_dissolved_km2": 0.0,
+    "source_member": "basin_set_full_res.zip!HCDN_nhru_final_671.shp",
+    "source_hru_id": 3049800,
+    "filtered_feature_count": 1
+  },
+  "full_resolution_area_difference_percent": {
+    "GAGES-II": 7.426598997114153,
+    "Geospatial Fabric": -0.026121308310644853,
+    "Daymet header": 6.897267277109065
+  },
+  "footprint_comparison": {
+    "full_resolution_only_km2": 0.352538423017642,
+    "simplified_only_km2": 0.3137649031535345,
+    "symmetric_difference_km2": 0.6663033261711765,
+    "full_resolution_minus_simplified_percent": 0.24298681135783706
+  }
+}

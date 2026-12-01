@@ -1,0 +1,683 @@
+{
+  "area_crs": "EPSG:5070",
+  "synthetic_overlap_weights": [
+    0.25,
+    0.75
+  ],
+  "basins": [
+    {
+      "gauge_id": "03049800",
+      "population": "development only",
+      "rationale": "Small eastern schema-check basin",
+      "footprint": "CAMELS simplified",
+      "polygon_area_km2": 15.957047070806075,
+      "precipitation_mm_per_day": 3.02702395619439,
+      "aridity": 0.803693993553846,
+      "snow_fraction_proxy": 0.116341909362209,
+      "grid_coverage_fraction": 0.9999999999999984,
+      "intersected_grid_cells": 2,
+      "maximum_cell_weight": 0.5529433793826501,
+      "source_members": {
+        "huc02": "05",
+        "discharge": [
+          "basin_dataset_public_v1p2/usgs_streamflow/05/03049800_streamflow_qc.txt",
+          397694
+        ],
+        "daymet": [
+          "basin_dataset_public_v1p2/basin_mean_forcing/daymet/05/03049800_lump_cida_forcing_leap.txt",
+          754661
+        ]
+      },
+      "cell_weights": [
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2801,
+          "area_m2": 8823343.532299517,
+          "weight": 0.5529433793826501
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2801,
+          "area_m2": 7133703.538506534,
+          "weight": 0.44705662061734985
+        }
+      ]
+    },
+    {
+      "gauge_id": "12043000",
+      "population": "development only",
+      "rationale": "Wet Pacific Northwest",
+      "footprint": "CAMELS full resolution, provisional",
+      "polygon_area_km2": 348.4125299294694,
+      "precipitation_mm_per_day": 8.28458316221766,
+      "aridity": 0.271589715473915,
+      "snow_fraction_proxy": 0.0706412610411825,
+      "grid_coverage_fraction": 0.9999999999999172,
+      "intersected_grid_cells": 12,
+      "maximum_cell_weight": 0.22818092329758302,
+      "source_members": {
+        "huc02": "17",
+        "discharge": [
+          "basin_dataset_public_v1p2/usgs_streamflow/17/12043000_streamflow_qc.txt",
+          397594
+        ],
+        "daymet": [
+          "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12043000_lump_cida_forcing_leap.txt",
+          746571
+        ]
+      },
+      "cell_weights": [
+        {
+          "latitude_index": 1379,
+          "longitude_index": 2356,
+          "area_m2": 5219357.023117281,
+          "weight": 0.014980394144189618
+        },
+        {
+          "latitude_index": 1379,
+          "longitude_index": 2357,
+          "area_m2": 19457044.617214132,
+          "weight": 0.05584484754654064
+        },
+        {
+          "latitude_index": 1379,
+          "longitude_index": 2358,
+          "area_m2": 37074659.72329968,
+          "weight": 0.10641023654002321
+        },
+        {
+          "latitude_index": 1379,
+          "longitude_index": 2359,
+          "area_m2": 36298605.24138901,
+          "weight": 0.10418283535537627
+        },
+        {
+          "latitude_index": 1379,
+          "longitude_index": 2360,
+          "area_m2": 15555700.528806558,
+          "weight": 0.044647362515799455
+        },
+        {
+          "latitude_index": 1380,
+          "longitude_index": 2356,
+          "area_m2": 14284554.6612622,
+          "weight": 0.040998969423272656
+        },
+        {
+          "latitude_index": 1380,
+          "longitude_index": 2357,
+          "area_m2": 44644299.9117498,
+          "weight": 0.1281363213911711
+        },
+        {
+          "latitude_index": 1380,
+          "longitude_index": 2358,
+          "area_m2": 73157359.61338073,
+          "weight": 0.20997338881066174
+        },
+        {
+          "latitude_index": 1380,
+          "longitude_index": 2359,
+          "area_m2": 79501092.76774651,
+          "weight": 0.22818092329758302
+        },
+        {
+          "latitude_index": 1380,
+          "longitude_index": 2360,
+          "area_m2": 23088845.652098063,
+          "weight": 0.06626870066003065
+        },
+        {
+          "latitude_index": 1381,
+          "longitude_index": 2358,
+          "area_m2": 25394.51843985826,
+          "weight": 7.288635240816708e-05
+        },
+        {
+          "latitude_index": 1381,
+          "longitude_index": 2359,
+          "area_m2": 105615.67093667487,
+          "weight": 0.00030313396294347927
+        }
+      ]
+    },
+    {
+      "gauge_id": "06623800",
+      "population": "development only",
+      "rationale": "Snow-influenced Rocky Mountains",
+      "footprint": "CAMELS full resolution, provisional",
+      "polygon_area_km2": 188.7017808630912,
+      "precipitation_mm_per_day": 2.86847227926078,
+      "aridity": 1.06195280275687,
+      "snow_fraction_proxy": 0.753935609059572,
+      "grid_coverage_fraction": 0.999999999999793,
+      "intersected_grid_cells": 6,
+      "maximum_cell_weight": 0.33664818044348543,
+      "source_members": {
+        "huc02": "10",
+        "discharge": [
+          "basin_dataset_public_v1p2/usgs_streamflow/10/06623800_streamflow_qc.txt",
+          399792
+        ],
+        "daymet": [
+          "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06623800_lump_cida_forcing_leap.txt",
+          751077
+        ]
+      },
+      "cell_weights": [
+        {
+          "latitude_index": 1309,
+          "longitude_index": 2532,
+          "area_m2": 31537939.71979692,
+          "weight": 0.16713111861241609
+        },
+        {
+          "latitude_index": 1309,
+          "longitude_index": 2533,
+          "area_m2": 39012742.52035115,
+          "weight": 0.20674284228755707
+        },
+        {
+          "latitude_index": 1310,
+          "longitude_index": 2532,
+          "area_m2": 63526111.17399183,
+          "weight": 0.33664818044348543
+        },
+        {
+          "latitude_index": 1310,
+          "longitude_index": 2533,
+          "area_m2": 49207839.79107815,
+          "weight": 0.2607704048473718
+        },
+        {
+          "latitude_index": 1311,
+          "longitude_index": 2532,
+          "area_m2": 1613342.0808085003,
+          "weight": 0.008549691865279015
+        },
+        {
+          "latitude_index": 1311,
+          "longitude_index": 2533,
+          "area_m2": 3803805.577025616,
+          "weight": 0.020157761943890597
+        }
+      ]
+    },
+    {
+      "gauge_id": "09447800",
+      "population": "development only",
+      "rationale": "Dry Southwest",
+      "footprint": "CAMELS full resolution, provisional",
+      "polygon_area_km2": 777.1548105571633,
+      "precipitation_mm_per_day": 1.0724257357974,
+      "aridity": 3.0393345221577,
+      "snow_fraction_proxy": 0.0394826699276366,
+      "grid_coverage_fraction": 0.9999999999999339,
+      "intersected_grid_cells": 18,
+      "maximum_cell_weight": 0.13306566404602158,
+      "source_members": {
+        "huc02": "15",
+        "discharge": [
+          "basin_dataset_public_v1p2/usgs_streamflow/15/09447800_streamflow_qc.txt",
+          378938
+        ],
+        "daymet": [
+          "basin_dataset_public_v1p2/basin_mean_forcing/daymet/15/09447800_lump_cida_forcing_leap.txt",
+          751022
+        ]
+      },
+      "cell_weights": [
+        {
+          "latitude_index": 1229,
+          "longitude_index": 2505,
+          "area_m2": 320533.12784503953,
+          "weight": 0.0004124443720746731
+        },
+        {
+          "latitude_index": 1230,
+          "longitude_index": 2503,
+          "area_m2": 16640154.19907675,
+          "weight": 0.021411633786514266
+        },
+        {
+          "latitude_index": 1230,
+          "longitude_index": 2504,
+          "area_m2": 77545223.31277278,
+          "weight": 0.09978092171517751
+        },
+        {
+          "latitude_index": 1230,
+          "longitude_index": 2505,
+          "area_m2": 39052944.98340933,
+          "weight": 0.05025117834040531
+        },
+        {
+          "latitude_index": 1231,
+          "longitude_index": 2501,
+          "area_m2": 330150.89823921147,
+          "weight": 0.0004248199892149406
+        },
+        {
+          "latitude_index": 1231,
+          "longitude_index": 2502,
+          "area_m2": 31917928.963148035,
+          "weight": 0.041070232763877924
+        },
+        {
+          "latitude_index": 1231,
+          "longitude_index": 2503,
+          "area_m2": 99469216.76301163,
+          "weight": 0.12799150878536805
+        },
+        {
+          "latitude_index": 1231,
+          "longitude_index": 2504,
+          "area_m2": 101630652.2188283,
+          "weight": 0.1307727248654271
+        },
+        {
+          "latitude_index": 1231,
+          "longitude_index": 2505,
+          "area_m2": 24813332.43458326,
+          "weight": 0.03192842931358239
+        },
+        {
+          "latitude_index": 1232,
+          "longitude_index": 2500,
+          "area_m2": 64534.08141571761,
+          "weight": 8.303890105171665e-05
+        },
+        {
+          "latitude_index": 1232,
+          "longitude_index": 2501,
+          "area_m2": 58176563.579759374,
+          "weight": 0.07485839730961052
+        },
+        {
+          "latitude_index": 1232,
+          "longitude_index": 2502,
+          "area_m2": 101781251.16206588,
+          "weight": 0.13096650728971604
+        },
+        {
+          "latitude_index": 1232,
+          "longitude_index": 2503,
+          "area_m2": 103412620.93334219,
+          "weight": 0.13306566404602158
+        },
+        {
+          "latitude_index": 1232,
+          "longitude_index": 2504,
+          "area_m2": 47471588.86778209,
+          "weight": 0.061083825542753274
+        },
+        {
+          "latitude_index": 1233,
+          "longitude_index": 2501,
+          "area_m2": 3518852.0028054505,
+          "weight": 0.004527864918294623
+        },
+        {
+          "latitude_index": 1233,
+          "longitude_index": 2502,
+          "area_m2": 43620110.99073486,
+          "weight": 0.05612795597245974
+        },
+        {
+          "latitude_index": 1233,
+          "longitude_index": 2503,
+          "area_m2": 27086485.928105593,
+          "weight": 0.034853398010479215
+        },
+        {
+          "latitude_index": 1233,
+          "longitude_index": 2504,
+          "area_m2": 302666.1101863979,
+          "weight": 0.00038945407797119397
+        }
+      ]
+    },
+    {
+      "gauge_id": "02481510",
+      "population": "development only",
+      "rationale": "Humid Southeast lowland",
+      "footprint": "CAMELS full resolution, provisional",
+      "polygon_area_km2": 801.4987708803012,
+      "precipitation_mm_per_day": 4.62082546201232,
+      "aridity": 0.695998344547925,
+      "snow_fraction_proxy": 0.0007622545076852,
+      "grid_coverage_fraction": 0.9999999999999893,
+      "intersected_grid_cells": 18,
+      "maximum_cell_weight": 0.1323796292049413,
+      "source_members": {
+        "huc02": "03",
+        "discharge": [
+          "basin_dataset_public_v1p2/usgs_streamflow/03/02481510_streamflow_qc.txt",
+          397666
+        ],
+        "daymet": [
+          "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02481510_lump_cida_forcing_leap.txt",
+          761734
+        ]
+      },
+      "cell_weights": [
+        {
+          "latitude_index": 1205,
+          "longitude_index": 2706,
+          "area_m2": 5844780.553065765,
+          "weight": 0.007292313806852623
+        },
+        {
+          "latitude_index": 1205,
+          "longitude_index": 2707,
+          "area_m2": 59602851.034274675,
+          "weight": 0.07436424508650509
+        },
+        {
+          "latitude_index": 1206,
+          "longitude_index": 2706,
+          "area_m2": 56957804.42113833,
+          "weight": 0.0710641194852752
+        },
+        {
+          "latitude_index": 1206,
+          "longitude_index": 2707,
+          "area_m2": 63557974.74530568,
+          "weight": 0.07929890481990313
+        },
+        {
+          "latitude_index": 1207,
+          "longitude_index": 2705,
+          "area_m2": 17344517.47067628,
+          "weight": 0.021640104889526723
+        },
+        {
+          "latitude_index": 1207,
+          "longitude_index": 2706,
+          "area_m2": 100163530.39795709,
+          "weight": 0.12497028571603006
+        },
+        {
+          "latitude_index": 1207,
+          "longitude_index": 2707,
+          "area_m2": 37397764.056968,
+          "weight": 0.046659789653693086
+        },
+        {
+          "latitude_index": 1208,
+          "longitude_index": 2705,
+          "area_m2": 63237626.27724099,
+          "weight": 0.07889921803346821
+        },
+        {
+          "latitude_index": 1208,
+          "longitude_index": 2706,
+          "area_m2": 106102110.09734936,
+          "weight": 0.1323796292049413
+        },
+        {
+          "latitude_index": 1208,
+          "longitude_index": 2707,
+          "area_m2": 37987834.55337289,
+          "weight": 0.047395998513697704
+        },
+        {
+          "latitude_index": 1209,
+          "longitude_index": 2704,
+          "area_m2": 3123650.8525960455,
+          "weight": 0.0038972621868968234
+        },
+        {
+          "latitude_index": 1209,
+          "longitude_index": 2705,
+          "area_m2": 101150698.97595973,
+          "weight": 0.12620193898097323
+        },
+        {
+          "latitude_index": 1209,
+          "longitude_index": 2706,
+          "area_m2": 58627599.09123722,
+          "weight": 0.07314745976072558
+        },
+        {
+          "latitude_index": 1209,
+          "longitude_index": 2707,
+          "area_m2": 2768951.1782049257,
+          "weight": 0.0034547166867938722
+        },
+        {
+          "latitude_index": 1210,
+          "longitude_index": 2704,
+          "area_m2": 23832262.01566007,
+          "weight": 0.029734620789854616
+        },
+        {
+          "latitude_index": 1210,
+          "longitude_index": 2705,
+          "area_m2": 53346169.34913549,
+          "weight": 0.0665580176630152
+        },
+        {
+          "latitude_index": 1211,
+          "longitude_index": 2704,
+          "area_m2": 8186491.541188318,
+          "weight": 0.010213978908784884
+        },
+        {
+          "latitude_index": 1211,
+          "longitude_index": 2705,
+          "area_m2": 2266154.268961802,
+          "weight": 0.002827395813062653
+        }
+      ]
+    }
+  ],
+  "rejected_candidate_geometries": [
+    {
+      "gauge_id": "02479560",
+      "stratum": "Humid Southeast lowland",
+      "reason": "Native geometry is invalid: Ring Self-intersection[-88.5422973634149 30.9635696412243]"
+    }
+  ],
+  "pairwise_overlaps": [
+    {
+      "gauges": [
+        "03049800",
+        "12043000"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "03049800",
+        "06623800"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "03049800",
+        "09447800"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "03049800",
+        "02481510"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "12043000",
+        "06623800"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "12043000",
+        "09447800"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "12043000",
+        "02481510"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "06623800",
+        "09447800"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "06623800",
+        "02481510"
+      ],
+      "intersection_km2": 0.0
+    },
+    {
+      "gauges": [
+        "09447800",
+        "02481510"
+      ],
+      "intersection_km2": 0.0
+    }
+  ],
+  "tiles": [
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/241/540",
+      "http_status": 200,
+      "compressed_bytes": 5256456,
+      "generation": "1793778738359958",
+      "wall_seconds": 1.128,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/241/541",
+      "http_status": 200,
+      "compressed_bytes": 5323762,
+      "generation": "1793778740819504",
+      "wall_seconds": 0.2,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/242/540",
+      "http_status": 200,
+      "compressed_bytes": 5213770,
+      "generation": "1793777954372981",
+      "wall_seconds": 0.944,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/242/541",
+      "http_status": 200,
+      "compressed_bytes": 5242522,
+      "generation": "1793777956127298",
+      "wall_seconds": 0.251,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/501",
+      "http_status": 200,
+      "compressed_bytes": 2504810,
+      "generation": "1793778234382373",
+      "wall_seconds": 0.958,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/500",
+      "http_status": 200,
+      "compressed_bytes": 2948755,
+      "generation": "1793778259106032",
+      "wall_seconds": 0.26,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/501",
+      "http_status": 200,
+      "compressed_bytes": 3083602,
+      "generation": "1793778264471325",
+      "wall_seconds": 0.946,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/506",
+      "http_status": 200,
+      "compressed_bytes": 3968424,
+      "generation": "1793779100539846",
+      "wall_seconds": 0.242,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/560",
+      "http_status": 200,
+      "compressed_bytes": 6440832,
+      "generation": "1793778615256041",
+      "wall_seconds": 0.979,
+      "cached": true,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/262/506",
+      "http_status": 200,
+      "compressed_bytes": 3196031,
+      "generation": "1793778244185240",
+      "wall_seconds": 0.237,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/471",
+      "http_status": 200,
+      "compressed_bytes": 11760560,
+      "generation": "1793778552707134",
+      "wall_seconds": 0.943,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/472",
+      "http_status": 200,
+      "compressed_bytes": 11064174,
+      "generation": "1793778555187049",
+      "wall_seconds": 0.246,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/471",
+      "http_status": 200,
+      "compressed_bytes": 11554464,
+      "generation": "1793777990022281",
+      "wall_seconds": 0.887,
+      "cached": false,
+      "within_probe_cap": true
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/472",
+      "http_status": 200,
+      "compressed_bytes": 9490696,
+      "generation": "1793777992952700",
+      "wall_seconds": 0.242,
+      "cached": false,
+      "within_probe_cap": true
+    }
+  ],
+  "compressed_bytes_for_uncached_tiles": 80608026
+}

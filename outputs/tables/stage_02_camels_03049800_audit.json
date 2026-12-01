@@ -1,0 +1,113 @@
+{
+  "gauge_id": "03049800",
+  "population": "development only",
+  "daymet": {
+    "rows": 12784,
+    "first_date": "1980-01-01",
+    "last_date": "2014-12-31",
+    "duplicate_date_count": 0,
+    "duplicate_date_examples": [],
+    "missing_date_count": 0,
+    "missing_date_examples": [],
+    "out_of_order_pairs": 0,
+    "source_columns": [
+      "Year",
+      "Mnth",
+      "Day",
+      "Hr",
+      "dayl(s)",
+      "prcp(mm/day)",
+      "srad(W/m2)",
+      "swe(mm)",
+      "tmax(C)",
+      "tmin(C)",
+      "vp(Pa)"
+    ],
+    "gauge_latitude": 40.48,
+    "gauge_elevation_m": 342.0,
+    "basin_area_m2": 14963732.0,
+    "source_hour_counts": {
+      "12": 12784
+    },
+    "february_29_years_present": [
+      1980,
+      1984,
+      1988,
+      1992,
+      1996,
+      2000,
+      2004,
+      2008,
+      2012
+    ],
+    "leap_year_december_31_years_present": [
+      1980,
+      1984,
+      1988,
+      1992,
+      1996,
+      2000,
+      2004,
+      2008,
+      2012
+    ],
+    "nonfinite_values_by_field": {
+      "dayl(s)": 0,
+      "prcp(mm/day)": 0,
+      "srad(W/m2)": 0,
+      "swe(mm)": 0,
+      "tmax(C)": 0,
+      "tmin(C)": 0,
+      "vp(Pa)": 0
+    },
+    "suspect_sentinel_values_by_field": {
+      "dayl(s)": 0,
+      "prcp(mm/day)": 0,
+      "srad(W/m2)": 0,
+      "swe(mm)": 0,
+      "tmax(C)": 0,
+      "tmin(C)": 0,
+      "vp(Pa)": 0
+    },
+    "negative_precipitation_rows": 0,
+    "zero_precipitation_rows": 7581,
+    "tmin_above_tmax_rows": 0
+  },
+  "observed_discharge": {
+    "rows": 12784,
+    "first_date": "1980-01-01",
+    "last_date": "2014-12-31",
+    "duplicate_date_count": 0,
+    "duplicate_date_examples": [],
+    "missing_date_count": 0,
+    "missing_date_examples": [],
+    "out_of_order_pairs": 0,
+    "source_columns": [
+      "gauge_id",
+      "year",
+      "month",
+      "day",
+      "discharge_ft3_s",
+      "qc_flag"
+    ],
+    "gauge_id": "03049800",
+    "flag_counts": {
+      "A": 12026,
+      "A:e": 695,
+      "M": 63
+    },
+    "unexpected_flags": [],
+    "missing_flag_sentinel_mismatches": 0,
+    "nonfinite_flow_rows": 0,
+    "negative_flow_rows_besides_sentinel": 0,
+    "zero_flow_observations": 1,
+    "dates_with_measured_or_estimated_flow": 12721,
+    "first_usable_date": "1980-01-01",
+    "last_usable_date": "2014-10-29"
+  },
+  "published_date_overlap_1999_2014": {
+    "common_source_dates": 5844,
+    "common_dates_with_measured_or_estimated_flow": 5781,
+    "purpose": "Source coverage check using dates as published. Daily accumulation window unresolved."
+  }
+}

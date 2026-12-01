@@ -8,7 +8,7 @@ The planned experiment pairs each precipitation source with regional XGBoost and
 
 ## Development status
 
-Framework 3.0 completed Stage 00 on 1 December 2026. The workspace, two-way Mac/Colab sync, and Colab startup passed verification. Dataset availability, units, time alignment and usable study coverage await verification.
+Framework 3.0 completed Stage 00 with a pass and closed Stage 01 conditionally on 1 December 2026. Stage 02 is in progress. The [feasibility record](docs/stage_02_feasibility.md) tracks source access, time alignment and the planned five-basin pilot. Gate A remains pending.
 
 ## Start a Colab session
 

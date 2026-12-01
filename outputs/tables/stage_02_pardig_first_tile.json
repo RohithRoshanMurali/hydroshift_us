@@ -1,0 +1,133 @@
+{
+  "gauge_id": "03049800",
+  "layout": "zarr_rechunked_as_timeseries",
+  "zstandard_version": "0.25.0",
+  "requests": [
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/zarr.json",
+      "requested_at_utc": "2026-12-01T13:04:44.915165+00:00",
+      "http_status": 200,
+      "generation": "1793775659297414",
+      "etag": "\"b0c039189f76e3b63caf944c2f34d012\"",
+      "provider_hash": "crc32c=+vyJ5A==, md5=sMA5GJ9247Y8r5RMLzTQEg==",
+      "compressed_or_metadata_bytes": 812,
+      "wall_seconds": 1.245,
+      "sha256": "1c2187b4e9533c1f10e69fe2694c08463ac91c622080613b3e97c0382aa27586"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/latitude/zarr.json",
+      "requested_at_utc": "2026-12-01T13:04:46.160556+00:00",
+      "http_status": 200,
+      "generation": "1793775659322651",
+      "etag": "\"4d42294222d6ac4cd60b05c151747a76\"",
+      "provider_hash": "crc32c=spbHqA==, md5=TUIpQiLWrEzWCwXBUXR6dg==",
+      "compressed_or_metadata_bytes": 796,
+      "wall_seconds": 0.252,
+      "sha256": "9d3b2edd968bff9a7fb9bf8ff5bd7079b0f10050c9f35c91775a10ea81bb9b33"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/longitude/zarr.json",
+      "requested_at_utc": "2026-12-01T13:04:46.413027+00:00",
+      "http_status": 200,
+      "generation": "1793775659328673",
+      "etag": "\"6cfa77b22f652dd15fd67b5fff4e0844\"",
+      "provider_hash": "crc32c=nu4xXQ==, md5=bPp3si9lLdFf1ntf/04IRA==",
+      "compressed_or_metadata_bytes": 798,
+      "wall_seconds": 0.988,
+      "sha256": "55e7e3e918fcd310ffe1701731c98503db4292415d054e75a1f0bd1b724b7454"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/latitude/c/0",
+      "requested_at_utc": "2026-12-01T13:04:47.401080+00:00",
+      "http_status": 200,
+      "generation": "1793775659851240",
+      "etag": "\"bd9ccb7f0eef46b8878dbe17cec3925e\"",
+      "provider_hash": "crc32c=At2zuQ==, md5=vZzLfw7vRriHjb4XzsOSXg==",
+      "compressed_or_metadata_bytes": 2520,
+      "wall_seconds": 0.241,
+      "sha256": "52ff225fa4baff67905f5fc19a04fda802c9ce113bd2053b7cee9f30ef82aea3"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/longitude/c/0",
+      "requested_at_utc": "2026-12-01T13:04:47.644775+00:00",
+      "http_status": 200,
+      "generation": "1793775659830647",
+      "etag": "\"7847a2dbd2358e230b1e1c41e335d72a\"",
+      "provider_hash": "crc32c=Mpoz7Q==, md5=eEei29I1jiMLHhxB4zXXKg==",
+      "compressed_or_metadata_bytes": 4439,
+      "wall_seconds": 0.89,
+      "sha256": "7d6afa93c57cc47382e935935187a507a9ee2dc0c211876a0c77d679eda894b5"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+      "requested_at_utc": "2026-12-01T13:04:48.541912+00:00",
+      "http_status": 200,
+      "generation": "1793775660159408",
+      "etag": "\"59b776be4a5373ca022f0b3b3cc14a1b\"",
+      "provider_hash": "crc32c=6jElPg==, md5=Wbd2vkpTc8oCLws7PMFKGw==",
+      "compressed_or_metadata_bytes": 62615,
+      "wall_seconds": 0.433,
+      "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/7",
+      "requested_at_utc": "2026-12-01T13:04:48.976188+00:00",
+      "http_status": 200,
+      "generation": "1793775659885422",
+      "etag": "\"dd3ef17600ec655c439fe916597ad041\"",
+      "provider_hash": "crc32c=hynj4A==, md5=3T7xdgDsZVxDn+kWWXrQQQ==",
+      "compressed_or_metadata_bytes": 62614,
+      "wall_seconds": 0.909,
+      "sha256": "cc66c330b292da508a24614961f63e1875659cf0c05f5aadb6615e8a0cb24d1d"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/560",
+      "requested_at_utc": "2026-12-01T13:04:50.110020+00:00",
+      "http_status": 200,
+      "generation": "1793778615256041",
+      "etag": "\"e1cb4663922bc6c522abac354d93bbeb\"",
+      "provider_hash": "crc32c=jc6Ssw==, md5=4ctGY5IrxsUiq6w1TZO76w==",
+      "compressed_or_metadata_bytes": 6440832,
+      "wall_seconds": 2.757,
+      "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0"
+    }
+  ],
+  "grid_point": {
+    "latitude": 40.5,
+    "longitude_0_360": 280.09999999999997,
+    "selection": "Nearest grid centre to the development gauge location."
+  },
+  "tile_head": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/560",
+    "http_status": 200,
+    "compressed_bytes": 6440832,
+    "generation": "1793778615256041",
+    "wall_seconds": 0.224
+  },
+  "decoded_tile_bytes": 87657600,
+  "samples": [
+    {
+      "start_utc": "2004-07-01T00:00:00+00:00",
+      "interval_minutes": 15,
+      "rates_mm_per_hour": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "negative_values": 0
+    },
+    {
+      "start_utc": "2010-07-01T00:00:00+00:00",
+      "interval_minutes": 15,
+      "rates_mm_per_hour": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "negative_values": 0
+    }
+  ],
+  "saved_tile": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560"
+}

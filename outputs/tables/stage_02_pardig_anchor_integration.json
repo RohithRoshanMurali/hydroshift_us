@@ -1,0 +1,385 @@
+{
+  "gauge_id": "03049800",
+  "purpose": "Retrospective feasibility. UTC days. Forecast cutoff and CAMELS day alignment unresolved.",
+  "daily_convention": "Right-labeled 15-minute intervals with trapezoidal sensitivity",
+  "requests": [
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+      "requested_at_utc": "2026-12-01T13:20:44.686616+00:00",
+      "http_status": 200,
+      "generation": "1793775660159408",
+      "etag": "\"59b776be4a5373ca022f0b3b3cc14a1b\"",
+      "provider_hash": "crc32c=6jElPg==, md5=Wbd2vkpTc8oCLws7PMFKGw==",
+      "compressed_or_metadata_bytes": 62615,
+      "wall_seconds": 1.29,
+      "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d"
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/7",
+      "requested_at_utc": "2026-12-01T13:20:46.006561+00:00",
+      "http_status": 200,
+      "generation": "1793775659885422",
+      "etag": "\"dd3ef17600ec655c439fe916597ad041\"",
+      "provider_hash": "crc32c=hynj4A==, md5=3T7xdgDsZVxDn+kWWXrQQQ==",
+      "compressed_or_metadata_bytes": 62614,
+      "wall_seconds": 0.336,
+      "sha256": "cc66c330b292da508a24614961f63e1875659cf0c05f5aadb6615e8a0cb24d1d"
+    }
+  ],
+  "time_sources": [
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+      "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d",
+      "generation": "1793775660159408",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/3",
+      "reused": false
+    },
+    {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/7",
+      "sha256": "cc66c330b292da508a24614961f63e1875659cf0c05f5aadb6615e8a0cb24d1d",
+      "generation": "1793775659885422",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/7",
+      "reused": false
+    }
+  ],
+  "windows": [
+    {
+      "start_date_utc": "2004-07-01",
+      "checked_time_samples": 1345,
+      "days": [
+        {
+          "date_utc": "2004-07-01",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-02",
+          "pardig_right_mm": 0.17368541531293683,
+          "pardig_trapezoid_mm": 0.17368541531293683,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-03",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-04",
+          "pardig_right_mm": 0.7067154070147184,
+          "pardig_trapezoid_mm": 0.7067154070147184,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-05",
+          "pardig_right_mm": 7.167125572298435,
+          "pardig_trapezoid_mm": 7.167125572298436,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-06",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-07",
+          "pardig_right_mm": 2.926754312312748,
+          "pardig_trapezoid_mm": 2.926754312312748,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-08",
+          "pardig_right_mm": 2.02882530885587,
+          "pardig_trapezoid_mm": 2.02882530885587,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-09",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-10",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-11",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-12",
+          "pardig_right_mm": 8.403124255111061,
+          "pardig_trapezoid_mm": 8.403124255111061,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-13",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2004-07-14",
+          "pardig_right_mm": 0.24147173607126898,
+          "pardig_trapezoid_mm": 0.24147173607126898,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        }
+      ],
+      "positive_interval_example": {
+        "start_utc": "2004-07-05T06:30:00+00:00",
+        "end_utc": "2004-07-05T06:45:00+00:00",
+        "interval_minutes": 15,
+        "cell_weights": [
+          0.5529433793826501,
+          0.44705662061734985
+        ],
+        "cell_rates_mm_h_at_start": [
+          0.577933678869158,
+          2.5806778576225042
+        ],
+        "cell_rates_mm_h_at_end": [
+          3.5482882522046566,
+          12.109353207051754
+        ],
+        "basin_rates_mm_h_at_endpoints": [
+          1.4732737233836988,
+          7.375569019804225
+        ],
+        "right_mm": 1.8438922549510564,
+        "trapezoid_mm": 1.1061053428984906
+      },
+      "rate_limits": {
+        "max_cell_rate_mm_h": 12.109353207051754,
+        "negative_cell_samples": 0,
+        "nonfinite_cell_samples": 0,
+        "cell_samples_at_reported_cap": 0,
+        "cell_samples_above_reported_cap": 0
+      }
+    },
+    {
+      "start_date_utc": "2010-07-01",
+      "checked_time_samples": 1345,
+      "days": [
+        {
+          "date_utc": "2010-07-01",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-02",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-03",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-04",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-05",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-06",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-07",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-08",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-09",
+          "pardig_right_mm": 26.26650915637664,
+          "pardig_trapezoid_mm": 26.065782392878326,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 1.605814107986514
+        },
+        {
+          "date_utc": "2010-07-10",
+          "pardig_right_mm": 0.4350165110339975,
+          "pardig_trapezoid_mm": 0.6357432745323117,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 1.605814107986514,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-11",
+          "pardig_right_mm": 0.0,
+          "pardig_trapezoid_mm": 0.0,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-12",
+          "pardig_right_mm": 0.5669313930540862,
+          "pardig_trapezoid_mm": 0.5669313930540862,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 0.0
+        },
+        {
+          "date_utc": "2010-07-13",
+          "pardig_right_mm": 5.25443902446788,
+          "pardig_trapezoid_mm": 4.783907409297835,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 0.0,
+          "end_endpoint_rate_mm_h": 3.7642529213603595
+        },
+        {
+          "date_utc": "2010-07-14",
+          "pardig_right_mm": 10.097050718824805,
+          "pardig_trapezoid_mm": 10.56758233399485,
+          "valid_right_frames_of_96": 96,
+          "minimum_valid_area_fraction_at_right_endpoints": 1.0,
+          "start_endpoint_rate_mm_h": 3.7642529213603595,
+          "end_endpoint_rate_mm_h": 0.0
+        }
+      ],
+      "positive_interval_example": {
+        "start_utc": "2010-07-09T19:15:00+00:00",
+        "end_utc": "2010-07-09T19:30:00+00:00",
+        "interval_minutes": 15,
+        "cell_weights": [
+          0.5529433793826501,
+          0.44705662061734985
+        ],
+        "cell_rates_mm_h_at_start": [
+          5.801778752356768,
+          6.95367157459259
+        ],
+        "cell_rates_mm_h_at_end": [
+          6.760830990970135,
+          6.564555689692497
+        ],
+        "basin_rates_mm_h_at_endpoints": [
+          6.316740064778896,
+          6.6730848180703015
+        ],
+        "right_mm": 1.6682712045175754,
+        "trapezoid_mm": 1.6237281103561498
+      },
+      "rate_limits": {
+        "max_cell_rate_mm_h": 6.95367157459259,
+        "negative_cell_samples": 0,
+        "nonfinite_cell_samples": 0,
+        "cell_samples_at_reported_cap": 0,
+        "cell_samples_above_reported_cap": 0
+      }
+    }
+  ],
+  "synthetic_checks": "passed",
+  "precipitation_source": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/560",
+    "requested_at_utc": "2026-12-01T13:04:50.110020+00:00",
+    "http_status": 200,
+    "generation": "1793778615256041",
+    "etag": "\"e1cb4663922bc6c522abac354d93bbeb\"",
+    "provider_hash": "crc32c=jc6Ssw==, md5=4ctGY5IrxsUiq6w1TZO76w==",
+    "compressed_or_metadata_bytes": 6440832,
+    "wall_seconds": 2.757,
+    "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0"
+  },
+  "decoded_tile_bytes": 87657600,
+  "wall_seconds": 1.803
+}

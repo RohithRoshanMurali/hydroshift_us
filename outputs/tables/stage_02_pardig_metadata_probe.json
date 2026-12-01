@@ -1,0 +1,159 @@
+{
+  "zarr/precipitation": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr/1999_to_2023/predictions.zarr/precipitation/zarr.json",
+    "requested_at_utc": "2026-12-01T12:58:14.579951+00:00",
+    "http_status": 200,
+    "generation": "1792681871060111",
+    "etag": "\"db7ce316fe2e26463a5d5e5288101220\"",
+    "retry_after": null,
+    "bytes": 914,
+    "sha256": "bb5221c96fb015bd5f73e37bab82649f5a09c248419eb0bbf8e10581448d9ff2",
+    "shape": [
+      876576,
+      1801,
+      3600
+    ],
+    "dimension_names": [
+      "time",
+      "latitude",
+      "longitude"
+    ],
+    "chunk_shape": [
+      4,
+      1801,
+      3600
+    ],
+    "inner_chunk_shape": null,
+    "codec_names": [
+      "bytes",
+      "zstd"
+    ],
+    "data_type": "float32",
+    "units": "m h**-1",
+    "step_type": "instant",
+    "calendar": null,
+    "local_path": "data/raw/pardig/zarr_metadata/zarr/precipitation/zarr.json"
+  },
+  "zarr/time": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr/1999_to_2023/predictions.zarr/time/zarr.json",
+    "requested_at_utc": "2026-12-01T12:58:15.775547+00:00",
+    "http_status": 200,
+    "generation": "1792681870844903",
+    "etag": "\"b0c039189f76e3b63caf944c2f34d012\"",
+    "retry_after": null,
+    "bytes": 812,
+    "sha256": "1c2187b4e9533c1f10e69fe2694c08463ac91c622080613b3e97c0382aa27586",
+    "shape": [
+      876576
+    ],
+    "dimension_names": [
+      "time"
+    ],
+    "chunk_shape": [
+      54786
+    ],
+    "inner_chunk_shape": null,
+    "codec_names": [
+      "bytes",
+      "zstd"
+    ],
+    "data_type": "int64",
+    "units": "minutes since 1999-01-01 00:00:00",
+    "step_type": null,
+    "calendar": "proleptic_gregorian",
+    "local_path": "data/raw/pardig/zarr_metadata/zarr/time/zarr.json"
+  },
+  "zarr/latitude": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr/1999_to_2023/predictions.zarr/latitude/zarr.json",
+    "requested_at_utc": "2026-12-01T12:58:16.079131+00:00",
+    "http_status": 200,
+    "generation": "1792681871300263",
+    "etag": "\"4d42294222d6ac4cd60b05c151747a76\"",
+    "retry_after": null,
+    "bytes": 796,
+    "sha256": "9d3b2edd968bff9a7fb9bf8ff5bd7079b0f10050c9f35c91775a10ea81bb9b33",
+    "shape": [
+      1801
+    ],
+    "dimension_names": [
+      "latitude"
+    ],
+    "chunk_shape": [
+      1801
+    ],
+    "inner_chunk_shape": null,
+    "codec_names": [
+      "bytes",
+      "zstd"
+    ],
+    "data_type": "float64",
+    "units": "degrees_north",
+    "step_type": null,
+    "calendar": null,
+    "local_path": "data/raw/pardig/zarr_metadata/zarr/latitude/zarr.json"
+  },
+  "zarr/longitude": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr/1999_to_2023/predictions.zarr/longitude/zarr.json",
+    "requested_at_utc": "2026-12-01T12:58:17.217943+00:00",
+    "http_status": 200,
+    "generation": "1792681870884050",
+    "etag": "\"6cfa77b22f652dd15fd67b5fff4e0844\"",
+    "retry_after": null,
+    "bytes": 798,
+    "sha256": "55e7e3e918fcd310ffe1701731c98503db4292415d054e75a1f0bd1b724b7454",
+    "shape": [
+      3600
+    ],
+    "dimension_names": [
+      "longitude"
+    ],
+    "chunk_shape": [
+      3600
+    ],
+    "inner_chunk_shape": null,
+    "codec_names": [
+      "bytes",
+      "zstd"
+    ],
+    "data_type": "float64",
+    "units": "degrees_east",
+    "step_type": null,
+    "calendar": null,
+    "local_path": "data/raw/pardig/zarr_metadata/zarr/longitude/zarr.json"
+  },
+  "zarr_rechunked_as_timeseries/precipitation": {
+    "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/zarr.json",
+    "requested_at_utc": "2026-12-01T12:58:17.503905+00:00",
+    "http_status": 200,
+    "generation": "1793775659328439",
+    "etag": "\"4e9a13280814a44b763c6930fd44de03\"",
+    "retry_after": null,
+    "bytes": 913,
+    "sha256": "e8a4129455b5840d99ffcccb559f63251d63bbd1f3b84baab06cf469f0c264cf",
+    "shape": [
+      876576,
+      1801,
+      3600
+    ],
+    "dimension_names": [
+      "time",
+      "latitude",
+      "longitude"
+    ],
+    "chunk_shape": [
+      876576,
+      5,
+      5
+    ],
+    "inner_chunk_shape": null,
+    "codec_names": [
+      "bytes",
+      "zstd"
+    ],
+    "data_type": "float32",
+    "units": "m h**-1",
+    "step_type": "instant",
+    "calendar": null,
+    "local_path": "data/raw/pardig/zarr_metadata/zarr_rechunked_as_timeseries/precipitation/zarr.json"
+  }
+}
