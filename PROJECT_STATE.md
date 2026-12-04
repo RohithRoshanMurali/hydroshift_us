@@ -1,6 +1,6 @@
 # Project state
 
-Framework 3.0 | Stage 02 | PILOT COMPLETE, MASTER CHAT REVIEW PENDING | 2026-12-04
+Framework 3.0 | Stage 02A | AUDIT COMPLETE, MASTER CHAT DECISION PENDING | 2026-12-04
 
 Objective: Compare Daymet and PARDIG-LR rainfall for next-day streamflow prediction under matched conditions. The primary evaluation uses unseen catchments. High flows are a specific research focus.
 
@@ -71,4 +71,10 @@ Roshan ran the startup cell and supplied the output. Drive mounted, all 27 requi
 - Colab retrieved the four remaining CAMELS pairs and audited all five basins. The nine completed ranges, including the ZIP index, transferred 5,335,912 bytes in a 14.817-second run. The Mac checked SHA-256, ZIP CRC-32 and byte counts for all ten source files against their receipts. All 140 UTC pilot dates have matching CAMELS labels and usable discharge. All five Daymet files use `Hr=12` and span 1980–2014. Polygon area relative to Daymet header area varies from −0.60% to +6.64% across the pilot.
 - Colab built the Stage 02 retrospective comparison from saved sources. All 140 unique basin-date rows have both rainfall values and usable discharge, with 126 `A` and 14 `A:e` observations. The Mac verified the CSV and input checksums, recalculated the discharge conversions and ten rainfall totals, and visually identified clipping in two panels of the original figure.
 - Colab regenerated the rainfall figure on 2026-12-04 from the cached inputs. The Mac verified the PNG checksum against the comparison report and visually checked all ten panels. Both July 2010 panels affected by axis clipping now show the full peaks. The CSV checksum and all ten paired totals were verified after the rerun.
-- Stage 02 pilot work is complete. Recommended disposition is CLOSED CONDITIONAL for the retrospective feasibility pilot, subject to Master Chat approval. Gate A remains pending under D10 because the study-day boundaries and issue cutoff are unresolved. See the [Stage 02 handoff](docs/stage_02_feasibility.md#stage-02-master-chat-handoff) for the decision and the evidence needed before Stage 03 acquisition.
+- Master Chat approved Stage 02 CLOSED CONDITIONAL following the verified 140 basin-day pilot and authorized Stage 02A. Gate A remains pending. See the [Stage 02 handoff](docs/stage_02_feasibility.md#stage-02-master-chat-handoff) for the pilot evidence.
+
+## Stage 02A focused timing audit
+
+- The [timing audit](docs/stage_02_timing_audit.md) records the exact CAMELS and PARDIG-LR versions, published labels, interval evidence, observation dependencies and availability. CAMELS-Daymet V2's effective observation window and leap-year transformation remain unverified. Official USGS processing and a four-record development-gauge check support local daily means. Historical station-specific UTC bounds remain unverified.
+- PARDIG-LR's valid UTC time and the right-endpoint accumulation convention are documented. The PARDIG inference schedule and ERA5 overnight assimilation provide a mechanism for observations after the candidate forecast cutoff. No per-frame latest LR observation time or conservative multichannel bound was established. The published-date join remains a retrospective pilot result.
+- The audit compares retaining the original design, lagging or shifting the cutoff, screening a verified replacement, and reframing the study. It recommends the explicit retrospective interpretation if preserving the product comparison is the priority. Master Chat approval is pending. The original research objective still governs the project, and Gate A remains pending. Stage 03 acquisition and modeling await the timing decision.

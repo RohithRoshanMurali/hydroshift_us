@@ -8,7 +8,7 @@ The planned experiment pairs each precipitation source with regional XGBoost and
 
 ## Development status
 
-Framework 3.0 completed Stage 00 with a pass and closed Stage 01 conditionally on 1 December 2026. The Stage 02 pilot is complete and awaiting review. The [feasibility record](docs/stage_02_feasibility.md) documents source access and the five-basin date-label comparison. Gate A remains pending verification of the study-day boundaries and forecast cutoff.
+Framework 3.0 completed Stage 00 with a pass and closed Stages 01 and 02 conditionally. The [Stage 02 pilot](docs/stage_02_feasibility.md) verified source access and the five-basin comparison by published date. The [Stage 02A timing audit](docs/stage_02_timing_audit.md) is complete and awaiting a scientific decision. Gate A remains pending.
 
 ## Start a Colab session
 

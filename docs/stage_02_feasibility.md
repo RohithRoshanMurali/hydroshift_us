@@ -268,7 +268,7 @@ The time column extrapolates the measured tile loop only. Full-period reduction,
 
 ## Stage 02 Master Chat handoff
 
-Pilot completed and verified on 4 December 2026. Recommended disposition is CLOSED CONDITIONAL for the retrospective data-access and processing pilot, subject to Master Chat approval. Gate A remains pending.
+Pilot completed and verified on 4 December 2026. Master Chat approved CLOSED CONDITIONAL for the retrospective data-access and processing pilot. Gate A remains pending. The [Stage 02A timing audit](stage_02_timing_audit.md) records the follow-up evidence and the scientific decision now before Master Chat.
 
 - CAMELS-US v1.2 Daymet and observed discharge, v2.0 topography and climate, watershed boundaries, and PARDIG-LR time-series Zarr were acquired and audited for the pilot. Basin precipitation integrates verified instantaneous rates at 15-minute intervals and uses native cell overlap weights. A trapezoidal calculation provides an integration sensitivity check.
 - The development-only gauges are `03049800`, `12043000`, `06623800`, `09447800`, and `02481510`. Keep these out of the untouched final test. July 1–14 of 2004 and 2010 yielded 140 unique rows with both rainfall estimates and usable discharge. There are 126 `A` and 14 `A:e` observations. No models were trained.

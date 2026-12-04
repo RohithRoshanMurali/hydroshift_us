@@ -35,6 +35,7 @@
 | Stage 02 rainfall and discharge comparison | notebooks/colab_stage_02_pilot_compare.py, data/processed/stage_02_pilot_published_dates.csv, and outputs/tables/stage_02_pilot_comparison.json | Colab produced 140 complete rows. The Mac verified input and table hashes, recalculated discharge depths and checked the paired totals. |
 | Stage 02 rainfall comparison figure | outputs/figures/stage_02_pilot_rainfall.png | Regenerated in Colab and visually checked on the Mac. The PNG checksum matches the comparison report. |
 | Stage 03 extraction sizing | docs/stage_02_feasibility.md, Section 02.8 | Pilot measurements, size scenarios, and restart plan recorded. All larger scenarios are estimates. |
-| Stage 02 Master Chat handoff | docs/stage_02_feasibility.md, Stage 02 Master Chat handoff | Pilot complete, recommended conditional closure awaiting review, Gate A pending. |
+| Stage 02 Master Chat handoff | docs/stage_02_feasibility.md, Stage 02 Master Chat handoff | Stage 02 closed conditionally with Master Chat approval. Gate A pending. |
+| Stage 02A timing audit | docs/stage_02_timing_audit.md | Timing evidence, cutoff examples, four scientific options and recommendation ready for Master Chat review. |
 
 The comparison artifacts use development catchments. Modeling and final evaluation await later stages.
