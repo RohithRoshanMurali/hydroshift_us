@@ -30,6 +30,11 @@
 | CAMELS v2.0 climate table and provenance | data/raw/camels/camels_attributes_v2.0/camels_clim.txt and adjacent provenance sidecar | Colab retrieval and Mac checksum verification passed. |
 | PARDIG-LR development pilot plan | notebooks/colab_pardig_pilot_plan.py and outputs/tables/stage_02_pardig_pilot_plan.json | Colab retry selected five valid outlines, checked all ten pairs, and recorded weights and 14 tile HEADs. Synced JSON verified on the Mac. |
 | PARDIG-LR anchor integration check | notebooks/colab_pardig_integration.py and outputs/tables/stage_02_pardig_anchor_integration.json | Colab verified 28 complete anchor days in two UTC windows. Both wet intervals checked independently from the synced output. The two original time objects are stored under data/raw/pardig/zarr_chunks with source receipts in the report. |
-| PARDIG-LR five-basin extraction | notebooks/colab_pardig_pilot_extract.py | Bounded extraction prepared. Colab execution and resource results pending. |
+| PARDIG-LR five-basin extraction | notebooks/colab_pardig_pilot_extract.py and outputs/tables/stage_02_pardig_pilot_extract.json | Colab produced 140 complete retrospective UTC basin-days. The 14 compressed tiles, checksums and generations were verified on the Mac. The report records measured Colab time, storage and request counts. |
+| CAMELS five-basin pilot audit | notebooks/colab_camels_pilot_audit.py and outputs/tables/stage_02_camels_pilot_audit.json | Colab audited all five gauges. The Mac verified all ten sources against their receipts. All 140 pilot date labels have a matching Daymet and usable discharge record. |
+| Stage 02 rainfall and discharge comparison | notebooks/colab_stage_02_pilot_compare.py, data/processed/stage_02_pilot_published_dates.csv, and outputs/tables/stage_02_pilot_comparison.json | Colab produced 140 complete rows. The Mac verified input and table hashes, recalculated discharge depths and checked the paired totals. |
+| Stage 02 rainfall comparison figure | outputs/figures/stage_02_pilot_rainfall.png | Regenerated in Colab and visually checked on the Mac. The PNG checksum matches the comparison report. |
+| Stage 03 extraction sizing | docs/stage_02_feasibility.md, Section 02.8 | Pilot measurements, size scenarios, and restart plan recorded. All larger scenarios are estimates. |
+| Stage 02 Master Chat handoff | docs/stage_02_feasibility.md, Stage 02 Master Chat handoff | Pilot complete, recommended conditional closure awaiting review, Gate A pending. |
 
-Scientific datasets, models and results await later stages.
+The comparison artifacts use development catchments. Modeling and final evaluation await later stages.

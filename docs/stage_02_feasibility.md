@@ -201,7 +201,80 @@ Colab ran `notebooks/colab_pardig_metadata.py` on 2026-12-01 at 12:58 UTC. Five 
 
 ### Five-basin extraction
 
-The next Colab run will reuse the same 2,690 timestamp samples and five verified footprints. For each of 14 planned tiles, validate the recorded source version and compressed size, decode one tile, retain the target cell slices, and release the decoded tile before opening the next. The acquisition cap is 80,608,026 new compressed bytes for the 13 uncached objects. The verified tile bodies and provenance sidecars persist across restarts. Expect 140 unique basin-date rows. Rows with incomplete temporal or area coverage retain missing depths and diagnostics. Verify that the extracted anchor rows reproduce the earlier result before using the five-basin output. Report wall time, completed and incomplete requests, verified transfer, tile storage and process peak RSS. Colab process peak RSS includes all work in the runtime. Full-scale access and extraction have not been attempted.
+On 2026-12-04, Colab reused the two timestamp objects and processed 14 precipitation tiles one at a time. The Mac checked the synced extraction report, all 14 raw file checksums and generations against the recorded source receipts, and anchor reproducibility. The 140 unique basin-days had full area and frame coverage under both integration rules. All 150,640 cell-time samples were finite and nonnegative. The largest source rate was 24.287 mm/h at a cell intersecting `02481510` in July 2010. No sample was at or above the documented rate cap.
+
+| Pilot measurement | Observed value |
+| --- | ---: |
+| Archive time slots used | 2,690 |
+| Distinct grid cells used | 56 |
+| Cell-time values retained for integration | 150,640 |
+| Basin-days with both integration methods complete | 140 of 140 |
+| Tile GETs completed | 13 of 13 |
+| New compressed precipitation transferred | 80,608,026 bytes |
+| Compressed precipitation stored, including cached tile | 87,048,858 bytes |
+| Total bytes decoded across all 14 tiles | 1,227,206,400 bytes |
+| Largest decoded tile | 87,657,600 bytes |
+| Colab extraction wall time | 13.264 s |
+| Colab process peak RSS at start | 166,260,736 bytes |
+| Colab process peak RSS at end | 237,568,000 bytes |
+
+The decoded byte count aggregates all tiles. Only one decoded tile was held at a time. Peak RSS describes the shared Colab kernel and includes imports and any other cells previously run there. The throughput estimate applies to this run with one cached tile and two cached time objects. No full-scale request was made.
+
+## 02.7 CAMELS coverage for the same five basins
+
+Use the verified ZIP index route for the four remaining Daymet and discharge pairs. The four existing pairs in the pilot plan have 4,584,394 uncompressed bytes in total. The archive index plus eight bounded requests transfer at most 8,819,898 bytes under the member-size checks. Reuse and verify the existing anchor pair. Audit all five source schemas, date continuity, missing data, discharge flags, and Daymet hour labels. Compare Daymet header, metadata and raster-aggregation footprint areas before selecting a discharge denominator. Check which July dates have matching published labels and usable discharge. A shared label alone does not establish an aligned accumulation period or operational forecast availability.
+
+Colab completed the CAMELS audit on 2026-12-04 in 14.817 s. Eight member ranges transferred 1,141,608 bytes. The 4,194,304-byte ZIP index brought total verified transfer to 5,335,912 bytes. The Mac verified all ten CAMELS files against their receipts with byte counts, ZIP CRC-32 and SHA-256 checks. Source dates are unique. All five Daymet files have 12,784 records, fixed `Hr=12`, and no negative or nonfinite precipitation. The dry Southwest discharge series begins in August 1981. All five cover the 5,844 candidate date labels in 1999–2014, with varying numbers of valid discharge values. The July pilot has 140 Daymet records and 140 measured or estimated discharge observations.
+
+| Gauge | Usable discharge dates in 1999–2014 | Daymet header area (km²) | PARDIG polygon area (km²) | Polygon relative to header |
+| --- | ---: | ---: | ---: | ---: |
+| `03049800` | 5,781 | 14.9637 | 15.9570 | +6.64% |
+| `12043000` | 5,844 | 333.9656 | 348.4125 | +4.33% |
+| `06623800` | 5,752 | 188.2116 | 188.7018 | +0.26% |
+| `09447800` | 5,844 | 781.8421 | 777.1548 | −0.60% |
+| `02481510` | 5,759 | 797.3753 | 801.4988 | +0.52% |
+
+The comparison keeps one row for every expected PARDIG basin-date key. It looks up the CAMELS records by gauge and date as published, preserves source discharge in ft³/s and its quality flag, and records coverage and missingness. A provisional depth in mm/day divides the daily discharge volume by a single fixed Daymet header area per basin, following the area convention in the NeuralHydrology CAMELS loader. This prevents the choice of rainfall source from changing the discharge target in the diagnostic. Use Daymet as a comparison product. [NeuralHydrology CAMELS-US loader](https://github.com/neuralhydrology/neuralhydrology/blob/master/neuralhydrology/datasetzoo/camelsus.py)
+
+The original ORNL Daymet V2 documentation specifies a 365-day source calendar with February 29 retained and December 31 dropped during leap years. The CAMELS Daymet files used here have continuous dates, including both of those dates in leap years. The Stage 02 July windows avoid the calendar boundary. The release-specific transformation and the accumulation window behind the daily label still require provenance before the multi-year comparison. [ORNL Daymet V2 guide](https://daac.ornl.gov/DAYMET/guides/Daymet_mosaics.html)
+
+### Comparison results
+
+- Colab retained all 140 expected basin-date rows with no duplicate keys or missing source records. All 140 have valid values from both precipitation products and usable discharge. Source discharge flags were 126 `A` and 14 `A:e`. The Mac matched the CSV to its checksum and input reports and independently recalculated the flow conversion and all ten paired rainfall totals.
+- PARDIG-LR totals were lower than Daymet in seven of ten basin windows. At `03049800`, the maximum July 2010 daily depth shown by PARDIG-LR was 26.27 mm on July 9, while Daymet's maximum was 39.45 mm on July 10. These dates identify individual product peaks. The differences could reflect weather estimation, footprints or accumulation windows. Two July windows are too short to estimate climatological bias or attribute a change to the historical PARDIG shift.
+- The initial figure clipped peaks in two July 2010 panels. The script now chooses a shared limit from both windows per gauge. Colab regenerated the PNG from the saved inputs. The Mac verified the saved checksum, checked all ten panels visually and confirmed that both affected panels show the complete peaks. The paired totals and CSV stayed identical after the figure correction.
+
+## 02.8 Stage 03 resource scenarios
+
+The pilot's 14 time-series tiles were 2.50–11.76 MB each, with a mean of 6.22 MB. A fresh tile's download, verification, decoding and short pilot slicing took 0.454 s on average across the 13 measured uncached tiles. This excludes time-coordinate reading outside the tile loop, longer temporal reductions, and later quality checks. All 13 downloaded tiles returned usable bodies. No user billing project or Earth Engine request was used. Project-wide access limits, throttling and charge exposure still need verification before a scaled run. The route comparison in Section 02.3 lists the published Earth Engine limits and Cloud Storage billing references.
+
+The nominal 1999–2014 interval has 5,844 calendar dates and 561,024 quarter-hour intervals, with 561,025 boundary samples under the pilot's convention. This interval falls in 11 time-coordinate chunks of 54,786 entries in the verified Zarr layout. Precipitation tiles contain all years, so downloading and decoding a tile has the same size for two weeks or 16 years. The scenarios below multiply basin count by the pilot's ratio of 14 unique tiles per five basins, round up, and apply the measured mean bytes. Candidate catchments may share more or fewer tiles. These scenarios do not define the eligible population or a coverage guarantee. Raw decoded bytes are cumulative work, while peak memory depends on chunking and intermediate arrays.
+
+| Basin scenario | Nominal basin-days | Estimated unique tiles | Estimated compressed storage and cold transfer (GB) | Cumulative bytes decoded (GB) | Pilot-rate tile handling (min) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 5 | 29,220 | 14 | 0.087 | 1.23 | 0.11 |
+| 50 | 292,200 | 140 | 0.870 | 12.27 | 1.06 |
+| 200 | 1,168,800 | 560 | 3.48 | 49.09 | 4.23 |
+| 671 | 3,921,324 | 1,879 | 11.68 | 164.71 | 14.20 |
+
+The time column extrapolates the measured tile loop only. Full-period reduction, storage throughput, retries and Colab session overhead remain unmeasured. One float64 depth per basin-day would need 0.23–31.37 MB before keys, coverage diagnostics, flags and other fields. Allow separate space for temporary chunk outputs. Determine real tile counts from the approved geometry and split manifests before authorizing acquisition. Verify small cold-cache batches before using the high-count scenario for scheduling.
+
+### Restart and permission plan
+
+1. Freeze a work manifest after the timing decision. Record basin IDs and polygons, tile and cell indices, area weights, planned dates and boundary samples, source URL and generation, and algorithm version. Inventory cache hits and total requested bytes. Keep authorization tied to an explicit scope and byte limit.
+2. Process one tile at a time into compact yearly partial contributions. Persist the validated raw compressed body and provenance before processing. Use the exact required boundary samples across dates and year boundaries. Preserve per-frame area or validity support through the spatial reduction so a missing partial contribution cannot become dry rainfall.
+3. Finalize each output only after all expected inputs and checksums match. Write temporary output in the same directory, rename on success, and record the result with identifiers, counts, checksum, failed ranges and retry state. Only mark yearly basin depths complete after the expected tile contributions and coverage checks pass. Resume from verified tile and output records after a restart.
+4. On HTTP failures, report the status and provider retry guidance where available. Retry transient failures within the approved byte scope and surface authorization, generation and integrity errors for review. Keep historical raw objects and their receipts.
+
+## Stage 02 Master Chat handoff
+
+Pilot completed and verified on 4 December 2026. Recommended disposition is CLOSED CONDITIONAL for the retrospective data-access and processing pilot, subject to Master Chat approval. Gate A remains pending.
+
+- CAMELS-US v1.2 Daymet and observed discharge, v2.0 topography and climate, watershed boundaries, and PARDIG-LR time-series Zarr were acquired and audited for the pilot. Basin precipitation integrates verified instantaneous rates at 15-minute intervals and uses native cell overlap weights. A trapezoidal calculation provides an integration sensitivity check.
+- The development-only gauges are `03049800`, `12043000`, `06623800`, `09447800`, and `02481510`. Keep these out of the untouched final test. July 1–14 of 2004 and 2010 yielded 140 unique rows with both rainfall estimates and usable discharge. There are 126 `A` and 14 `A:e` observations. No models were trained.
+- Evidence files are `data/processed/stage_02_pilot_published_dates.csv`, `outputs/figures/stage_02_pilot_rainfall.png`, and `outputs/tables/stage_02_pilot_comparison.json`. Source audits and transfer measurements are in `outputs/tables/stage_02_camels_pilot_audit.json` and `outputs/tables/stage_02_pardig_pilot_extract.json`. Section 02.8 records the larger resource scenarios and restart plan.
+- The date-label join has full pilot coverage. It leaves the exact CAMELS Daymet accumulation window, leap-year transformation and USGS daily target boundary open. The difference between a PARDIG-LR frame's valid time and its upstream input times is material. Its timestamp alone does not establish issue-time eligibility. Basin footprints also differ from the Daymet header area, and the pilot runoff depth uses a provisional denominator. [PARDIG paper, Section 2.3 and Appendix A.2](https://arxiv.org/html/2611.13941v1) · [ORNL Daymet V2 guide](https://daac.ornl.gov/DAYMET/guides/Daymet_mosaics.html)
+- Master Chat decision. Keep the strict forecast-information cutoff and require a source or lag with demonstrated pre-cutoff input support, or approve revised retrospective claims that explicitly account for the upstream timing limitations. To assess the strict path, obtain the release-specific CAMELS Daymet and discharge day conventions, and the latest contributing observation time for PARDIG-LR around the proposed cutoff. Resolve the scope before authorizing Stage 03 acquisition or model development.
 
 ## Agentic AI learning track
 

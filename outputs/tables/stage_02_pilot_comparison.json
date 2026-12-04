@@ -1,0 +1,150 @@
+{
+  "time_alignment": "Published date label comparison only. PARDIG uses UTC days. CAMELS daily boundaries and forecast availability remain unresolved.",
+  "population": "development only",
+  "join": "Retain the 140 PARDIG pilot keys, join CAMELS records by gauge and published date, preserve missing values.",
+  "rainfall_units": "mm of precipitation per source day",
+  "discharge": "Keep ft\u00b3/s and source QC. Calculate a provisional mm/day using fixed Daymet header area for both rainfall sources.",
+  "source_reports_sha256": {
+    "pardig_pilot_plan": "b089944b31183c7d772b71f68af55c8e790b747cb3c6f00aba9c1bc6ffecec3e",
+    "pardig_pilot_extract": "31f76192a6f0d617a08c6ddfef32e1756a6e1a37fd0ff2743456336b141329bb",
+    "camels_pilot_audit": "c963bdeef7982afe3188e26099d841ebd973a4056ca90ed53968aeea7466d699"
+  },
+  "counts": {
+    "rows": 140,
+    "unique_gauge_dates": 140,
+    "missing_daymet_rows": 0,
+    "missing_discharge_rows": 0,
+    "rows_with_both_rainfall_sources": 140,
+    "rows_with_both_rainfall_sources_and_usable_discharge": 140,
+    "discharge_flags": {
+      "A": 126,
+      "A:e": 14
+    }
+  },
+  "windows": [
+    {
+      "gauge_id": "03049800",
+      "window_start": "2004-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 21.64770200697704,
+      "daymet_paired_total_mm": 55.15,
+      "largest_right_vs_trapezoid_daily_difference_mm": 8.881784197001252e-16,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "03049800",
+      "window_start": "2010-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 42.61994680375741,
+      "daymet_paired_total_mm": 53.46,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.47053161517004494,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "12043000",
+      "window_start": "2004-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 6.042408824043023,
+      "daymet_paired_total_mm": 20.47,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.18586976816135603,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "12043000",
+      "window_start": "2010-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 6.425972496497745,
+      "daymet_paired_total_mm": 9.58,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.0,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "06623800",
+      "window_start": "2004-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 1.189664947474663,
+      "daymet_paired_total_mm": 2.83,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.0,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "06623800",
+      "window_start": "2010-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 11.751294529917873,
+      "daymet_paired_total_mm": 5.65,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.029264945172373213,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "09447800",
+      "window_start": "2004-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 19.493752755957598,
+      "daymet_paired_total_mm": 5.2299999999999995,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.23730033773311376,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "09447800",
+      "window_start": "2010-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 20.647474041798585,
+      "daymet_paired_total_mm": 3.94,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.2924741908702311,
+      "discharge_flags": {
+        "A:e": 14
+      }
+    },
+    {
+      "gauge_id": "02481510",
+      "window_start": "2004-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 57.02312663759343,
+      "daymet_paired_total_mm": 91.8,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.25862904017536703,
+      "discharge_flags": {
+        "A": 14
+      }
+    },
+    {
+      "gauge_id": "02481510",
+      "window_start": "2010-07-01",
+      "days": 14,
+      "paired_valid_rain_days": 14,
+      "pardig_right_paired_total_mm": 52.19152045619424,
+      "daymet_paired_total_mm": 62.18,
+      "largest_right_vs_trapezoid_daily_difference_mm": 0.2377130069485922,
+      "discharge_flags": {
+        "A": 14
+      }
+    }
+  ],
+  "table": "data/processed/stage_02_pilot_published_dates.csv",
+  "table_sha256": "5e15cb87c949a8b5a010843de86986f664ce4d340ccbb6368cd1ccb3c6193667",
+  "figure": "outputs/figures/stage_02_pilot_rainfall.png",
+  "figure_sha256": "93062756471f6988111052120c7c1e471434d0fc6ca34efea2986c3047fd2bb0"
+}
