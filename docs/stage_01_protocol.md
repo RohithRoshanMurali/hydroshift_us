@@ -2,6 +2,8 @@
 
 Conditionally closed by the Master Chat on 1 December 2026. The study design remains provisional until the Stage 04 protocol freeze. There is no fixed project completion deadline.
 
+On 4 December 2026, Master Chat approved Option D after the timing audit. This protocol retains the paired experiments and nominal next-day design. Interpret weather through t and discharge on t+1 as published date-label rules. The original issue-time checks remain relevant to assessing source timing limits. Gate A passed conditionally for retrospective research and pilot-scale processing. The [Stage 03 alignment contract](stage_03_daily_alignment.md) records current implementation rules and unresolved dependencies.
+
 ## Research question
 
 When predicting day t+1 streamflow in CAMELS-US catchments withheld from model development, how does using PARDIG-LR precipitation instead of Daymet precipitation affect prediction accuracy? How does the comparison look on days with high observed streamflow?

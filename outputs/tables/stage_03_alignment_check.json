@@ -1,0 +1,87 @@
+{
+  "operation": "stage_03_pilot_alignment_check",
+  "schema_version": 1,
+  "alignment": "retrospective nominal calendar labels",
+  "status": "passed",
+  "synthetic_checks": "passed",
+  "inputs_sha256": {
+    "outputs/tables/stage_02_pilot_comparison.json": "d9955e9c068b3a0529258b5493f6cc28627738a7dfea559b86a42f1cc3e18bf9",
+    "data/processed/stage_02_pilot_published_dates.csv": "5e15cb87c949a8b5a010843de86986f664ce4d340ccbb6368cd1ccb3c6193667",
+    "outputs/tables/stage_02_pardig_pilot_extract.json": "31f76192a6f0d617a08c6ddfef32e1756a6e1a37fd0ff2743456336b141329bb"
+  },
+  "baseline": {
+    "distinct_development_gauges": 5,
+    "matched_published_basin_dates": 140,
+    "complete_saved_utc_endpoint_checks": 140,
+    "max_absolute_right_minus_trapezoid_mm": 0.47053161517004494,
+    "dates_with_integration_difference_above_tolerance": 38,
+    "integration_tolerance_mm": 1e-09,
+    "usable_nominal_next_day_pairs": 130,
+    "target_discharge_flags": {
+      "A": 117,
+      "A:e": 13
+    },
+    "predictor_dates_with_target_outside_pilot": [
+      {
+        "gauge_id": "02481510",
+        "predictor_date_label": "2004-07-14",
+        "target_date_label": "2004-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "02481510",
+        "predictor_date_label": "2010-07-14",
+        "target_date_label": "2010-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "03049800",
+        "predictor_date_label": "2004-07-14",
+        "target_date_label": "2004-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "03049800",
+        "predictor_date_label": "2010-07-14",
+        "target_date_label": "2010-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "06623800",
+        "predictor_date_label": "2004-07-14",
+        "target_date_label": "2004-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "06623800",
+        "predictor_date_label": "2010-07-14",
+        "target_date_label": "2010-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "09447800",
+        "predictor_date_label": "2004-07-14",
+        "target_date_label": "2004-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "09447800",
+        "predictor_date_label": "2010-07-14",
+        "target_date_label": "2010-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "12043000",
+        "predictor_date_label": "2004-07-14",
+        "target_date_label": "2004-07-15",
+        "reason": "outside_verified_pilot_window"
+      },
+      {
+        "gauge_id": "12043000",
+        "predictor_date_label": "2010-07-14",
+        "target_date_label": "2010-07-15",
+        "reason": "outside_verified_pilot_window"
+      }
+    ]
+  }
+}

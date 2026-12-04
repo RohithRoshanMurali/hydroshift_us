@@ -5,7 +5,7 @@ import hashlib
 import io
 import json
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date
 from math import fsum, isfinite
 from pathlib import Path
 
@@ -15,15 +15,10 @@ from colab_camels_audit import DAYMET_FIELDS, KNOWN_FLOW_FLAGS, source_rows
 from colab_camels_pilot_audit import verified_series
 from colab_pardig_integration import WINDOW_DAYS, WINDOW_STARTS
 from colab_pardig_pilot_extract import PILOT_GAUGES, write_atomic, write_report
+from src.data.pilot_processing import METRES_PER_FOOT, SECONDS_PER_DAY, discharge_depth, merge_basin
 
 
 ALIGNMENT = "Published date label comparison only. PARDIG uses UTC days. CAMELS daily boundaries and forecast availability remain unresolved."
-METRES_PER_FOOT = 0.3048
-SECONDS_PER_DAY = 86_400
-
-
-def discharge_depth(flow_ft3_s, area_m2):
-    return flow_ft3_s * METRES_PER_FOOT**3 * SECONDS_PER_DAY * 1000 / area_m2
 
 
 def indexed_camels(daymet, discharge, gauge):
@@ -52,37 +47,6 @@ def indexed_camels(daymet, discharge, gauge):
             raise ValueError(f"Unexpected discharge flag or sentinel {gauge} {label}.")
         flows[label] = (flow if flag != "M" and isfinite(flow) and flow >= 0 else None, flag)
     return area_m2, forcing, flows
-
-
-def merge_basin(gauge, windows, daymet, discharge, area_m2):
-    if [window["start_date_utc"] for window in windows] != [start.isoformat() for start in WINDOW_STARTS]:
-        raise ValueError(f"Unexpected PARDIG window labels for {gauge}.")
-    rows = []
-    for window, window_start in zip(windows, WINDOW_STARTS):
-        labels = [date.fromisoformat(pardig["date_utc"]) for pardig in window["days"]]
-        if labels != [window_start + timedelta(days=offset) for offset in range(WINDOW_DAYS)]:
-            raise ValueError(f"Duplicate, missing, or out-of-order PARDIG dates for {gauge} in {window_start}.")
-        for label, pardig in zip(labels, window["days"]):
-            hour, rain = daymet.get(label, (None, None))
-            flow, flag = discharge.get(label, (None, None))
-            rows.append({
-                "gauge_id": gauge,
-                "date_label": label.isoformat(),
-                "window_start": window_start.isoformat(),
-                "pardig_right_mm": pardig["pardig_right_mm"],
-                "pardig_trapezoid_mm": pardig["pardig_trapezoid_mm"],
-                "pardig_valid_right_frames_of_96": pardig["valid_right_frames_of_96"],
-                "pardig_minimum_valid_area_fraction": pardig["minimum_valid_area_fraction_at_right_endpoints"],
-                "daymet_precip_mm": rain,
-                "daymet_source_hour": hour,
-                "daymet_row_present": label in daymet,
-                "discharge_ft3_s": flow,
-                "discharge_qc": flag,
-                "discharge_row_present": label in discharge,
-                "flow_depth_mm_day_using_daymet_area": None if flow is None else discharge_depth(flow, area_m2),
-                "daymet_area_m2": area_m2,
-            })
-    return rows
 
 
 def window_summary(rows):

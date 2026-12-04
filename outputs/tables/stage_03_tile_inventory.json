@@ -1,0 +1,534 @@
+{
+  "operation": "stage_03_bounded_tile_inventory",
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "status": "inventory_complete_batch_proposed",
+  "gate_a": "CONDITIONAL PASS",
+  "gate_b": "PENDING",
+  "scope": "Existing five development gauges. Nominal common archive-label period only.",
+  "candidate_label_start": "1999-01-01",
+  "candidate_label_end_inclusive": "2014-12-31",
+  "candidate_padded_start_utc": "1999-01-01T00:00:00+00:00",
+  "candidate_padded_end_utc_inclusive": "2015-01-01T08:00:00+00:00",
+  "rainfall_cache_reuse_percent_by_object_count": 100.0,
+  "archive_body_bytes_retrieved": 0,
+  "archive_body_bytes_currently_authorized": 0,
+  "counts": {
+    "proposed_gauges": 5,
+    "rainfall_tile_references_before_deduplication": 14,
+    "unique_rainfall_tiles": 14,
+    "rainfall_tiles_cached_verified": 14,
+    "rainfall_tiles_cached_needing_validation": 0,
+    "rainfall_tiles_missing_locally": 0,
+    "coordinate_objects_required": 11,
+    "coordinate_objects_cached_verified": 2,
+    "coordinate_objects_missing_locally": 9,
+    "required_download_objects_with_unverified_remote_size_or_availability": 0
+  },
+  "storage_bytes": {
+    "current_verified_rainfall_cache": 87048858,
+    "current_verified_required_coordinate_cache": 125229,
+    "additional_rainfall_bytes_for_candidate_scope": 0,
+    "additional_compressed_coordinate_bytes_for_candidate_scope": 567619
+  },
+  "source_hashes": {
+    "outputs/tables/stage_03_benchmark_2004.json": "905bec6d957b3719f95668a2b6305acfe891645b6cb9e872dfb7d1e5dc2f4ef2",
+    "data/interim/stage_03_benchmark_2004/9aa415b570a35b99a3dd22a26b7c1ef3f652d5b600154586b9706b8154d3ae43/manifest.json": "9aa415b570a35b99a3dd22a26b7c1ef3f652d5b600154586b9706b8154d3ae43",
+    "outputs/tables/stage_02_pardig_pilot_plan.json": "b089944b31183c7d772b71f68af55c8e790b747cb3c6f00aba9c1bc6ffecec3e",
+    "time_zarr_metadata": "1c2187b4e9533c1f10e69fe2694c08463ac91c622080613b3e97c0382aa27586",
+    "rainfall_zarr_metadata": "e8a4129455b5840d99ffcccb559f63251d63bbd1f3b84baab06cf469f0c264cf"
+  },
+  "remote_size_evidence": {
+    "method": "Google Cloud Storage JSON object listing",
+    "metadata_page_urls": [
+      "https://storage.googleapis.com/storage/v1/b/pardig_1/o?prefix=LR%2Fzarr_rechunked_as_timeseries%2F1999_to_2023%2Fpredictions.zarr%2Ftime%2Fc%2F&maxResults=16&fields=nextPageToken%2Citems%28name%2Csize%2Cgeneration%2Cmd5Hash%2Ccrc32c%2CcontentEncoding%29",
+      "https://storage.googleapis.com/storage/v1/b/pardig_1/o?prefix=LR%2Fzarr_rechunked_as_timeseries%2F1999_to_2023%2Fpredictions.zarr%2Ftime%2Fc%2F&maxResults=16&fields=nextPageToken%2Citems%28name%2Csize%2Cgeneration%2Cmd5Hash%2Ccrc32c%2CcontentEncoding%29&pageToken=CkZMUi96YXJyX3JlY2h1bmtlZF9hc190aW1lc2VyaWVzLzE5OTlfdG9fMjAyMy9wcmVkaWN0aW9ucy56YXJyL3RpbWUvYy84"
+    ]
+  },
+  "gauges": [
+    {
+      "gauge_id": "02481510",
+      "name": "Wolf River near Landon, Mississippi",
+      "population": "development only",
+      "latitude": 30.48361,
+      "longitude": -89.27444,
+      "polygon_area_km2": 801.4987708803012,
+      "footprint": "CAMELS full resolution, provisional",
+      "hydroclimatic_stratum_or_rationale": "Humid Southeast lowland",
+      "mean_precipitation_mm_per_day": 4.62082546201232,
+      "aridity": 0.695998344547925,
+      "snow_fraction_proxy": 0.0007622545076852,
+      "overlapping_cells": 18,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/241/540",
+        "precipitation/c/0/241/541",
+        "precipitation/c/0/242/540",
+        "precipitation/c/0/242/541"
+      ]
+    },
+    {
+      "gauge_id": "03049800",
+      "name": "Little Pine Creek near Etna, Pennsylvania",
+      "population": "development only",
+      "latitude": 40.52035,
+      "longitude": -79.93811,
+      "polygon_area_km2": 15.957047070806075,
+      "footprint": "CAMELS simplified",
+      "hydroclimatic_stratum_or_rationale": "Small eastern schema-check basin",
+      "mean_precipitation_mm_per_day": 3.02702395619439,
+      "aridity": 0.803693993553846,
+      "snow_fraction_proxy": 0.116341909362209,
+      "overlapping_cells": 2,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/261/560"
+      ]
+    },
+    {
+      "gauge_id": "06623800",
+      "name": "Encampment River above Hog Park Creek, Wyoming",
+      "population": "development only",
+      "latitude": 41.02358,
+      "longitude": -106.82477,
+      "polygon_area_km2": 188.7017808630912,
+      "footprint": "CAMELS full resolution, provisional",
+      "hydroclimatic_stratum_or_rationale": "Snow-influenced Rocky Mountains",
+      "mean_precipitation_mm_per_day": 2.86847227926078,
+      "aridity": 1.06195280275687,
+      "snow_fraction_proxy": 0.753935609059572,
+      "overlapping_cells": 6,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/261/506",
+        "precipitation/c/0/262/506"
+      ]
+    },
+    {
+      "gauge_id": "09447800",
+      "name": "Bonita Creek near Morenci, Arizona",
+      "population": "development only",
+      "latitude": 32.95562,
+      "longitude": -109.53119,
+      "polygon_area_km2": 777.1548105571633,
+      "footprint": "CAMELS full resolution, provisional",
+      "hydroclimatic_stratum_or_rationale": "Dry Southwest",
+      "mean_precipitation_mm_per_day": 1.0724257357974,
+      "aridity": 3.0393345221577,
+      "snow_fraction_proxy": 0.0394826699276366,
+      "overlapping_cells": 18,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/245/501",
+        "precipitation/c/0/246/500",
+        "precipitation/c/0/246/501"
+      ]
+    },
+    {
+      "gauge_id": "12043000",
+      "name": "Calawah River near Forks, Washington",
+      "population": "development only",
+      "latitude": 47.96008,
+      "longitude": -124.39299,
+      "polygon_area_km2": 348.4125299294694,
+      "footprint": "CAMELS full resolution, provisional",
+      "hydroclimatic_stratum_or_rationale": "Wet Pacific Northwest",
+      "mean_precipitation_mm_per_day": 8.28458316221766,
+      "aridity": 0.271589715473915,
+      "snow_fraction_proxy": 0.0706412610411825,
+      "overlapping_cells": 12,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/275/471",
+        "precipitation/c/0/275/472",
+        "precipitation/c/0/276/471",
+        "precipitation/c/0/276/472"
+      ]
+    }
+  ],
+  "rainfall_tiles": [
+    {
+      "compressed_bytes": 5256456,
+      "generation": "1793778738359958",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/540",
+      "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/241/540",
+      "key": "precipitation/c/0/241/540",
+      "gauges": [
+        "02481510"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 5323762,
+      "generation": "1793778740819504",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/541",
+      "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/241/541",
+      "key": "precipitation/c/0/241/541",
+      "gauges": [
+        "02481510"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 5213770,
+      "generation": "1793777954372981",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/540",
+      "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/242/540",
+      "key": "precipitation/c/0/242/540",
+      "gauges": [
+        "02481510"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 5242522,
+      "generation": "1793777956127298",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/541",
+      "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/242/541",
+      "key": "precipitation/c/0/242/541",
+      "gauges": [
+        "02481510"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 2504810,
+      "generation": "1793778234382373",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/245/501",
+      "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/501",
+      "key": "precipitation/c/0/245/501",
+      "gauges": [
+        "09447800"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 2948755,
+      "generation": "1793778259106032",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/500",
+      "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/500",
+      "key": "precipitation/c/0/246/500",
+      "gauges": [
+        "09447800"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 3083602,
+      "generation": "1793778264471325",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/501",
+      "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/501",
+      "key": "precipitation/c/0/246/501",
+      "gauges": [
+        "09447800"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 3968424,
+      "generation": "1793779100539846",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/506",
+      "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/506",
+      "key": "precipitation/c/0/261/506",
+      "gauges": [
+        "06623800"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 6440832,
+      "generation": "1793778615256041",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560",
+      "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/560",
+      "key": "precipitation/c/0/261/560",
+      "gauges": [
+        "03049800"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 3196031,
+      "generation": "1793778244185240",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/262/506",
+      "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/262/506",
+      "key": "precipitation/c/0/262/506",
+      "gauges": [
+        "06623800"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 11760560,
+      "generation": "1793778552707134",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/471",
+      "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/471",
+      "key": "precipitation/c/0/275/471",
+      "gauges": [
+        "12043000"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 11064174,
+      "generation": "1793778555187049",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/472",
+      "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/472",
+      "key": "precipitation/c/0/275/472",
+      "gauges": [
+        "12043000"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 11554464,
+      "generation": "1793777990022281",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/471",
+      "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/471",
+      "key": "precipitation/c/0/276/471",
+      "gauges": [
+        "12043000"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    },
+    {
+      "compressed_bytes": 9490696,
+      "generation": "1793777992952700",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/472",
+      "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/472",
+      "key": "precipitation/c/0/276/472",
+      "gauges": [
+        "12043000"
+      ],
+      "cache_status": "cached_verified",
+      "size_evidence": "Local binary length and SHA-256 matched the benchmark manifest."
+    }
+  ],
+  "time_coordinate_objects": [
+    {
+      "key": "time/c/0",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/0",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/0",
+      "size_bytes": 66724,
+      "generation": "1793775659859554",
+      "md5_base64": "FlbFuoykfI5mT6QilFFl/g==",
+      "crc32c_base64": "I62Xzw==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "1999-01-01T00:00:00+00:00",
+      "nominal_last_utc": "2000-07-24T16:15:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/1",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/1",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/1",
+      "size_bytes": 62611,
+      "generation": "1793775659896701",
+      "md5_base64": "AVJS8PiXIH6EsllWKGjXVg==",
+      "crc32c_base64": "/g5cnw==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2000-07-24T16:30:00+00:00",
+      "nominal_last_utc": "2002-02-15T08:45:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/2",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/2",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/2",
+      "size_bytes": 62612,
+      "generation": "1793775659876887",
+      "md5_base64": "8ou0vjGOxPLgICJZwMe6SQ==",
+      "crc32c_base64": "V1xH9g==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2002-02-15T09:00:00+00:00",
+      "nominal_last_utc": "2003-09-09T01:15:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/3",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/3",
+      "size_bytes": 62615,
+      "generation": "1793775660159408",
+      "md5_base64": "Wbd2vkpTc8oCLws7PMFKGw==",
+      "crc32c_base64": "6jElPg==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2003-09-09T01:30:00+00:00",
+      "nominal_last_utc": "2005-04-01T17:45:00+00:00",
+      "cache_status": "cached_verified",
+      "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d"
+    },
+    {
+      "key": "time/c/4",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/4",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/4",
+      "size_bytes": 62612,
+      "generation": "1793775659862792",
+      "md5_base64": "ual1OMlyETKowH0fCHtQVw==",
+      "crc32c_base64": "azcMIA==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2005-04-01T18:00:00+00:00",
+      "nominal_last_utc": "2006-10-24T10:15:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/5",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/5",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/5",
+      "size_bytes": 62615,
+      "generation": "1793775659804094",
+      "md5_base64": "BDeACkDXFYpCxvD8hLfuVw==",
+      "crc32c_base64": "atSVvQ==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2006-10-24T10:30:00+00:00",
+      "nominal_last_utc": "2008-05-17T02:45:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/6",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/6",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/6",
+      "size_bytes": 62612,
+      "generation": "1793775659755588",
+      "md5_base64": "HsYzdy3D7ahPBwtNeBX9OA==",
+      "crc32c_base64": "cHD+BA==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2008-05-17T03:00:00+00:00",
+      "nominal_last_utc": "2009-12-08T19:15:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/7",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/7",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/7",
+      "size_bytes": 62614,
+      "generation": "1793775659885422",
+      "md5_base64": "3T7xdgDsZVxDn+kWWXrQQQ==",
+      "crc32c_base64": "hynj4A==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2009-12-08T19:30:00+00:00",
+      "nominal_last_utc": "2011-07-02T11:45:00+00:00",
+      "cache_status": "cached_verified",
+      "sha256": "cc66c330b292da508a24614961f63e1875659cf0c05f5aadb6615e8a0cb24d1d"
+    },
+    {
+      "key": "time/c/8",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/8",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/8",
+      "size_bytes": 62611,
+      "generation": "1793775659797529",
+      "md5_base64": "WXHb1ABOvHZiPdl88Q+YMQ==",
+      "crc32c_base64": "fiIu8A==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2011-07-02T12:00:00+00:00",
+      "nominal_last_utc": "2013-01-23T04:15:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/9",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/9",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/9",
+      "size_bytes": 62613,
+      "generation": "1793775659877392",
+      "md5_base64": "v2jJBuVbu7U4DqP7a6UIrw==",
+      "crc32c_base64": "6T7yJA==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 1,
+      "nominal_first_utc": "2013-01-23T04:30:00+00:00",
+      "nominal_last_utc": "2014-08-16T20:45:00+00:00",
+      "cache_status": "missing_locally"
+    },
+    {
+      "key": "time/c/10",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/10",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/10",
+      "size_bytes": 62609,
+      "generation": "1793775659705207",
+      "md5_base64": "WEugN0bLRsqnqH1sPtrBHg==",
+      "crc32c_base64": "4Khj/A==",
+      "remote_status": "size_and_generation_verified_by_public_listing",
+      "metadata_page_index": 0,
+      "nominal_first_utc": "2014-08-16T21:00:00+00:00",
+      "nominal_last_utc": "2016-03-09T13:15:00+00:00",
+      "cache_status": "missing_locally"
+    }
+  ],
+  "proposed_batch": {
+    "authorization_status": "pending",
+    "gauges": [
+      "02481510",
+      "03049800",
+      "06623800",
+      "09447800",
+      "12043000"
+    ],
+    "first_predictor_date": "2000-07-23",
+    "last_predictor_date_inclusive": "2000-07-25",
+    "required_frame_first_utc": "2000-07-23T00:00:00+00:00",
+    "required_frame_last_utc_inclusive": "2000-07-26T08:00:00+00:00",
+    "required_frames": 321,
+    "nominal_maximum_utc_padding_hours": 8,
+    "archive_files": [
+      {
+        "key": "time/c/0",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/0",
+        "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/0",
+        "size_bytes": 66724,
+        "generation": "1793775659859554",
+        "md5_base64": "FlbFuoykfI5mT6QilFFl/g==",
+        "crc32c_base64": "I62Xzw==",
+        "remote_status": "size_and_generation_verified_by_public_listing",
+        "metadata_page_index": 0,
+        "nominal_first_utc": "1999-01-01T00:00:00+00:00",
+        "nominal_last_utc": "2000-07-24T16:15:00+00:00",
+        "cache_status": "missing_locally"
+      },
+      {
+        "key": "time/c/1",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/1",
+        "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/1",
+        "size_bytes": 62611,
+        "generation": "1793775659896701",
+        "md5_base64": "AVJS8PiXIH6EsllWKGjXVg==",
+        "crc32c_base64": "/g5cnw==",
+        "remote_status": "size_and_generation_verified_by_public_listing",
+        "metadata_page_index": 0,
+        "nominal_first_utc": "2000-07-24T16:30:00+00:00",
+        "nominal_last_utc": "2002-02-15T08:45:00+00:00",
+        "cache_status": "missing_locally"
+      }
+    ],
+    "expected_archive_body_bytes": 129335,
+    "maximum_archive_body_bytes_requested_including_retransmissions": 129335
+  }
+}

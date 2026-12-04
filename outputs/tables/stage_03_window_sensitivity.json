@@ -1,0 +1,2115 @@
+{
+  "operation": "stage_03_window_sensitivity",
+  "schema_version": 1,
+  "status": "passed",
+  "interpretation": "Sensitivity to a fixed standard-time convention. Historical observation windows unverified.",
+  "tiles": [
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/540",
+      "generation": "1793778738359958",
+      "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+      "compressed_bytes": 5256456,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/541",
+      "generation": "1793778740819504",
+      "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+      "compressed_bytes": 5323762,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/540",
+      "generation": "1793777954372981",
+      "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+      "compressed_bytes": 5213770,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/541",
+      "generation": "1793777956127298",
+      "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+      "compressed_bytes": 5242522,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/245/501",
+      "generation": "1793778234382373",
+      "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+      "compressed_bytes": 2504810,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/500",
+      "generation": "1793778259106032",
+      "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+      "compressed_bytes": 2948755,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/501",
+      "generation": "1793778264471325",
+      "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+      "compressed_bytes": 3083602,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/506",
+      "generation": "1793779100539846",
+      "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+      "compressed_bytes": 3968424,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560",
+      "generation": "1793778615256041",
+      "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+      "compressed_bytes": 6440832,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/262/506",
+      "generation": "1793778244185240",
+      "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+      "compressed_bytes": 3196031,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/471",
+      "generation": "1793778552707134",
+      "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+      "compressed_bytes": 11760560,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/472",
+      "generation": "1793778555187049",
+      "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+      "compressed_bytes": 11064174,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/471",
+      "generation": "1793777990022281",
+      "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+      "compressed_bytes": 11554464,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/472",
+      "generation": "1793777992952700",
+      "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+      "compressed_bytes": 9490696,
+      "decoded_bytes": 87657600
+    }
+  ],
+  "windows": [
+    {
+      "gauge_id": "03049800",
+      "window_start_label": "2004-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2004-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 4,
+        "utc_total_mm": 21.40623027090577,
+        "local_standard_total_mm": 21.40623027090577,
+        "mean_absolute_change_mm": 0.35434674514034054,
+        "max_absolute_change_mm": 2.02882530885587,
+        "utc_peak": {
+          "depth_mm": 8.403124255111061,
+          "dates": [
+            "2004-07-12"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 8.403124255111061,
+          "dates": [
+            "2004-07-12"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2004-07-01",
+          "target_date_label": "2004-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-01T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-02T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-02",
+          "target_date_label": "2004-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-02T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-03T05:00:00+00:00",
+          "utc_right_mm": 0.17368541531293683,
+          "local_standard_right_mm": 0.17368541531293683,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-03",
+          "target_date_label": "2004-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-03T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-04T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-04",
+          "target_date_label": "2004-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-04T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-05T05:00:00+00:00",
+          "utc_right_mm": 0.7067154070147184,
+          "local_standard_right_mm": 0.981143941571062,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.27442853455634364,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-05",
+          "target_date_label": "2004-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-05T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-06T05:00:00+00:00",
+          "utc_right_mm": 7.167125572298435,
+          "local_standard_right_mm": 6.892697037742091,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.27442853455634353,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-06",
+          "target_date_label": "2004-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-06T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-07T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-07",
+          "target_date_label": "2004-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-07T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-08T05:00:00+00:00",
+          "utc_right_mm": 2.926754312312748,
+          "local_standard_right_mm": 4.955579621168618,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 2.02882530885587,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-08",
+          "target_date_label": "2004-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-08T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-09T05:00:00+00:00",
+          "utc_right_mm": 2.02882530885587,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -2.02882530885587,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-09",
+          "target_date_label": "2004-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-09T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-10T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-10",
+          "target_date_label": "2004-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-10T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-11T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-11",
+          "target_date_label": "2004-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-11T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-12T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-12",
+          "target_date_label": "2004-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-12T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-13T05:00:00+00:00",
+          "utc_right_mm": 8.403124255111061,
+          "local_standard_right_mm": 8.403124255111061,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-13",
+          "target_date_label": "2004-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-13T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-14T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-14",
+          "target_date_label": "2004-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2004-07-14T05:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-15T05:00:00+00:00",
+          "utc_right_mm": 0.24147173607126898,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "03049800",
+      "window_start_label": "2010-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2010-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 3,
+        "utc_total_mm": 32.522896084932604,
+        "local_standard_total_mm": 42.577660354082425,
+        "mean_absolute_change_mm": 0.8403690224013709,
+        "max_absolute_change_mm": 10.054764269149823,
+        "utc_peak": {
+          "depth_mm": 26.26650915637664,
+          "dates": [
+            "2010-07-09"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 26.70152566741064,
+          "dates": [
+            "2010-07-09"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2010-07-01",
+          "target_date_label": "2010-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-01T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-02T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-02",
+          "target_date_label": "2010-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-02T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-03T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-03",
+          "target_date_label": "2010-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-03T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-04T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-04",
+          "target_date_label": "2010-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-04T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-05T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-05",
+          "target_date_label": "2010-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-05T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-06T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-06",
+          "target_date_label": "2010-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-06T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-07T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-07",
+          "target_date_label": "2010-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-07T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-08T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-08",
+          "target_date_label": "2010-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-08T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-09T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-09",
+          "target_date_label": "2010-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-09T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-10T05:00:00+00:00",
+          "utc_right_mm": 26.26650915637664,
+          "local_standard_right_mm": 26.70152566741064,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.4350165110340001,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-10",
+          "target_date_label": "2010-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-10T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-11T05:00:00+00:00",
+          "utc_right_mm": 0.4350165110339975,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.4350165110339975,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-11",
+          "target_date_label": "2010-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-11T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-12T05:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-12",
+          "target_date_label": "2010-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-12T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-13T05:00:00+00:00",
+          "utc_right_mm": 0.5669313930540862,
+          "local_standard_right_mm": 0.5669313930540862,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-13",
+          "target_date_label": "2010-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-13T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-14T05:00:00+00:00",
+          "utc_right_mm": 5.25443902446788,
+          "local_standard_right_mm": 15.309203293617703,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 10.054764269149823,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-14",
+          "target_date_label": "2010-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2010-07-14T05:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-15T05:00:00+00:00",
+          "utc_right_mm": 10.097050718824805,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "12043000",
+      "window_start_label": "2004-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2004-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 4,
+        "utc_total_mm": 6.042408824043023,
+        "local_standard_total_mm": 6.042408824043023,
+        "mean_absolute_change_mm": 0.37008552965410524,
+        "max_absolute_change_mm": 1.6557609134397417,
+        "utc_peak": {
+          "depth_mm": 2.2220959225033576,
+          "dates": [
+            "2004-07-10"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 2.9718909518152996,
+          "dates": [
+            "2004-07-10"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2004-07-01",
+          "target_date_label": "2004-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-01T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-02T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-02",
+          "target_date_label": "2004-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-02T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-03T08:00:00+00:00",
+          "utc_right_mm": 0.21873244710786016,
+          "local_standard_right_mm": 0.21873244710786016,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-03",
+          "target_date_label": "2004-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-03T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-04T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-04",
+          "target_date_label": "2004-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-04T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-05T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-05",
+          "target_date_label": "2004-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-05T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-06T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-06",
+          "target_date_label": "2004-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-06T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-07T08:00:00+00:00",
+          "utc_right_mm": 1.0005478985497176,
+          "local_standard_right_mm": 1.0005478985497176,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-07",
+          "target_date_label": "2004-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-07T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-08T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-08",
+          "target_date_label": "2004-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-08T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-09T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 1.6557609134397417,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 1.6557609134397417,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-09",
+          "target_date_label": "2004-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-09T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-10T08:00:00+00:00",
+          "utc_right_mm": 1.8475869217252412,
+          "local_standard_right_mm": 0.19547661313040363,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -1.6521103085948377,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-10",
+          "target_date_label": "2004-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-10T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-11T08:00:00+00:00",
+          "utc_right_mm": 2.2220959225033576,
+          "local_standard_right_mm": 2.9718909518152996,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.749795029311942,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-11",
+          "target_date_label": "2004-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-11T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-12T08:00:00+00:00",
+          "utc_right_mm": 0.7534456341568462,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.7534456341568462,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-12",
+          "target_date_label": "2004-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-12T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-13T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-13",
+          "target_date_label": "2004-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-13T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-14T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-14",
+          "target_date_label": "2004-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2004-07-14T08:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-15T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "12043000",
+      "window_start_label": "2010-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2010-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 2,
+        "utc_total_mm": 6.425972496497745,
+        "local_standard_total_mm": 6.422345245248063,
+        "mean_absolute_change_mm": 0.06917800264609063,
+        "max_absolute_change_mm": 0.45147064282443017,
+        "utc_peak": {
+          "depth_mm": 3.7950845487564915,
+          "dates": [
+            "2010-07-01"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 4.242927940331239,
+          "dates": [
+            "2010-07-01"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2010-07-01",
+          "target_date_label": "2010-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-01T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-02T08:00:00+00:00",
+          "utc_right_mm": 3.7950845487564915,
+          "local_standard_right_mm": 4.242927940331239,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.44784339157474795,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-02",
+          "target_date_label": "2010-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-02T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-03T08:00:00+00:00",
+          "utc_right_mm": 2.6308879477412535,
+          "local_standard_right_mm": 2.1794173049168233,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.45147064282443017,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-03",
+          "target_date_label": "2010-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-03T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-04T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-04",
+          "target_date_label": "2010-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-04T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-05T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-05",
+          "target_date_label": "2010-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-05T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-06T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-06",
+          "target_date_label": "2010-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-06T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-07T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-07",
+          "target_date_label": "2010-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-07T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-08T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-08",
+          "target_date_label": "2010-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-08T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-09T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-09",
+          "target_date_label": "2010-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-09T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-10T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-10",
+          "target_date_label": "2010-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-10T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-11T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-11",
+          "target_date_label": "2010-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-11T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-12T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-12",
+          "target_date_label": "2010-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-12T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-13T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-13",
+          "target_date_label": "2010-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-13T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-14T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-14",
+          "target_date_label": "2010-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2010-07-14T08:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-15T08:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "06623800",
+      "window_start_label": "2004-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2004-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 3,
+        "utc_total_mm": 0.698172585085396,
+        "local_standard_total_mm": 1.189664947474663,
+        "mean_absolute_change_mm": 0.0761089995653815,
+        "max_absolute_change_mm": 0.49149236238926686,
+        "utc_peak": {
+          "depth_mm": 0.4234398915372058,
+          "dates": [
+            "2004-07-04"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 0.49149236238926686,
+          "dates": [
+            "2004-07-13"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2004-07-01",
+          "target_date_label": "2004-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-01T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-02T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-02",
+          "target_date_label": "2004-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-02T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-03T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-03",
+          "target_date_label": "2004-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-03T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-04T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-04",
+          "target_date_label": "2004-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-04T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-05T07:00:00+00:00",
+          "utc_right_mm": 0.4234398915372058,
+          "local_standard_right_mm": 0.4234398915372058,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-05",
+          "target_date_label": "2004-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-05T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-06T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-06",
+          "target_date_label": "2004-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-06T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-07T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-07",
+          "target_date_label": "2004-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-07T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-08T07:00:00+00:00",
+          "utc_right_mm": 0.025770377567843915,
+          "local_standard_right_mm": 0.2747326935481903,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.24896231598034638,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-08",
+          "target_date_label": "2004-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-08T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-09T07:00:00+00:00",
+          "utc_right_mm": 0.24896231598034638,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.24896231598034638,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-09",
+          "target_date_label": "2004-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-09T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-10T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-10",
+          "target_date_label": "2004-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-10T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-11T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-11",
+          "target_date_label": "2004-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-11T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-12T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-12",
+          "target_date_label": "2004-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-12T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-13T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-13",
+          "target_date_label": "2004-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-13T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-14T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.49149236238926686,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.49149236238926686,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-14",
+          "target_date_label": "2004-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2004-07-14T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-15T07:00:00+00:00",
+          "utc_right_mm": 0.49149236238926686,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "06623800",
+      "window_start_label": "2010-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2010-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 8,
+        "utc_total_mm": 11.751294529917873,
+        "local_standard_total_mm": 11.751294529917873,
+        "mean_absolute_change_mm": 0.12460627263252319,
+        "max_absolute_change_mm": 0.3810169878450743,
+        "utc_peak": {
+          "depth_mm": 3.142636140844187,
+          "dates": [
+            "2010-07-10"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 3.142636140844187,
+          "dates": [
+            "2010-07-10"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2010-07-01",
+          "target_date_label": "2010-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-01T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-02T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-02",
+          "target_date_label": "2010-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-02T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-03T07:00:00+00:00",
+          "utc_right_mm": 2.868057367204449,
+          "local_standard_right_mm": 3.0391979375213,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.17114057031685093,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-03",
+          "target_date_label": "2010-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-03T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-04T07:00:00+00:00",
+          "utc_right_mm": 0.171140570316851,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.171140570316851,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-04",
+          "target_date_label": "2010-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-04T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-05T07:00:00+00:00",
+          "utc_right_mm": 2.259322576567666,
+          "local_standard_right_mm": 2.64033956441274,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.381016987845074,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-05",
+          "target_date_label": "2010-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-05T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-06T07:00:00+00:00",
+          "utc_right_mm": 0.3810169878450743,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.3810169878450743,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-06",
+          "target_date_label": "2010-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-06T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-07T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-07",
+          "target_date_label": "2010-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-07T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-08T07:00:00+00:00",
+          "utc_right_mm": 1.4244314819099815,
+          "local_standard_right_mm": 1.607751233463886,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.18331975155390445,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-08",
+          "target_date_label": "2010-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-08T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-09T07:00:00+00:00",
+          "utc_right_mm": 1.28167463129676,
+          "local_standard_right_mm": 1.0983548797428555,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.18331975155390445,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-09",
+          "target_date_label": "2010-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-09T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-10T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-10",
+          "target_date_label": "2010-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-10T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-11T07:00:00+00:00",
+          "utc_right_mm": 3.142636140844187,
+          "local_standard_right_mm": 3.142636140844187,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-11",
+          "target_date_label": "2010-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-11T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-12T07:00:00+00:00",
+          "utc_right_mm": 0.14855131153733264,
+          "local_standard_right_mm": 0.22301477393290378,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.07446346239557114,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-12",
+          "target_date_label": "2010-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-12T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-13T07:00:00+00:00",
+          "utc_right_mm": 0.07446346239557113,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.07446346239557113,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-13",
+          "target_date_label": "2010-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-13T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-14T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-14",
+          "target_date_label": "2010-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2010-07-14T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-15T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "09447800",
+      "window_start_label": "2004-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2004-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 4,
+        "utc_total_mm": 12.839822556658984,
+        "local_standard_total_mm": 18.35892953895131,
+        "mean_absolute_change_mm": 0.5817356516781534,
+        "max_absolute_change_mm": 5.096725620959629,
+        "utc_peak": {
+          "depth_mm": 8.868924786159333,
+          "dates": [
+            "2004-07-12"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 7.847196541397497,
+          "dates": [
+            "2004-07-12"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2004-07-01",
+          "target_date_label": "2004-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-01T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-02T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-02",
+          "target_date_label": "2004-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-02T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-03T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-03",
+          "target_date_label": "2004-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-03T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-04T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-04",
+          "target_date_label": "2004-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-04T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-05T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-05",
+          "target_date_label": "2004-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-05T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-06T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-06",
+          "target_date_label": "2004-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-06T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-07T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-07",
+          "target_date_label": "2004-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-07T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-08T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-08",
+          "target_date_label": "2004-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-08T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-09T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-09",
+          "target_date_label": "2004-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-09T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-10T07:00:00+00:00",
+          "utc_right_mm": 0.24565612252928598,
+          "local_standard_right_mm": 0.24565612252928598,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-10",
+          "target_date_label": "2004-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-10T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-11T07:00:00+00:00",
+          "utc_right_mm": 0.3369787002483601,
+          "local_standard_right_mm": 0.7504018848319484,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.4134231845835883,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-11",
+          "target_date_label": "2004-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-11T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-12T07:00:00+00:00",
+          "utc_right_mm": 2.31327057244591,
+          "local_standard_right_mm": 3.3439569939568523,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 1.0306864215109424,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-12",
+          "target_date_label": "2004-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-12T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-13T07:00:00+00:00",
+          "utc_right_mm": 8.868924786159333,
+          "local_standard_right_mm": 7.847196541397497,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -1.021728244761836,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-13",
+          "target_date_label": "2004-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-13T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-14T07:00:00+00:00",
+          "utc_right_mm": 1.0749923752760946,
+          "local_standard_right_mm": 6.171717996235723,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 5.096725620959629,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-14",
+          "target_date_label": "2004-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2004-07-14T07:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-15T07:00:00+00:00",
+          "utc_right_mm": 6.653930199298613,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "09447800",
+      "window_start_label": "2010-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2010-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 10,
+        "utc_total_mm": 16.942386432394713,
+        "local_standard_total_mm": 16.83890630829259,
+        "mean_absolute_change_mm": 0.5896718624603818,
+        "max_absolute_change_mm": 2.4907884481694014,
+        "utc_peak": {
+          "depth_mm": 6.106591646581841,
+          "dates": [
+            "2010-07-11"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 8.597380094751243,
+          "dates": [
+            "2010-07-11"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2010-07-01",
+          "target_date_label": "2010-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-01T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-02T07:00:00+00:00",
+          "utc_right_mm": 1.6368067900108554,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -1.6368067900108554,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-02",
+          "target_date_label": "2010-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-02T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-03T07:00:00+00:00",
+          "utc_right_mm": 0.8034383314939482,
+          "local_standard_right_mm": 1.5882966736547997,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.7848583421608515,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-03",
+          "target_date_label": "2010-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-03T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-04T07:00:00+00:00",
+          "utc_right_mm": 0.7848695855148565,
+          "local_standard_right_mm": 1.1243354005045288e-05,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.7848583421608515,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-04",
+          "target_date_label": "2010-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-04T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-05T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-05",
+          "target_date_label": "2010-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-05T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-06T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-06",
+          "target_date_label": "2010-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-06T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-07T07:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-07",
+          "target_date_label": "2010-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-07T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-08T07:00:00+00:00",
+          "utc_right_mm": 0.050474364154081686,
+          "local_standard_right_mm": 0.29418748360414465,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.24371311945006296,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-08",
+          "target_date_label": "2010-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-08T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-09T07:00:00+00:00",
+          "utc_right_mm": 0.24371311945006296,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.24371311945006296,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-09",
+          "target_date_label": "2010-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-09T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-10T07:00:00+00:00",
+          "utc_right_mm": 0.0848038634483879,
+          "local_standard_right_mm": 0.2362235025937966,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.15141963914540868,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-10",
+          "target_date_label": "2010-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-10T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-11T07:00:00+00:00",
+          "utc_right_mm": 0.512440249627145,
+          "local_standard_right_mm": 0.3610206104817363,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.15141963914540868,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-11",
+          "target_date_label": "2010-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-11T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-12T07:00:00+00:00",
+          "utc_right_mm": 6.106591646581841,
+          "local_standard_right_mm": 8.597380094751243,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 2.4907884481694014,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-12",
+          "target_date_label": "2010-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-12T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-13T07:00:00+00:00",
+          "utc_right_mm": 3.318797027589335,
+          "local_standard_right_mm": 3.4291445226050303,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.11034749501569552,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-13",
+          "target_date_label": "2010-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-13T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-14T07:00:00+00:00",
+          "utc_right_mm": 3.4004514545241995,
+          "local_standard_right_mm": 2.3326421772478336,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -1.0678092772763659,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-14",
+          "target_date_label": "2010-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2010-07-14T07:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-15T07:00:00+00:00",
+          "utc_right_mm": 3.7050876094038725,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "02481510",
+      "window_start_label": "2004-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2004-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 9,
+        "utc_total_mm": 57.02312663759343,
+        "local_standard_total_mm": 54.26597393731359,
+        "mean_absolute_change_mm": 1.226157965718483,
+        "max_absolute_change_mm": 6.4532422795931925,
+        "utc_peak": {
+          "depth_mm": 10.610081671354333,
+          "dates": [
+            "2004-07-06"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 12.286994897988018,
+          "dates": [
+            "2004-07-01"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2004-07-01",
+          "target_date_label": "2004-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-01T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-02T06:00:00+00:00",
+          "utc_right_mm": 6.816802360142331,
+          "local_standard_right_mm": 12.286994897988018,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 5.470192537845687,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-02",
+          "target_date_label": "2004-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-02T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-03T06:00:00+00:00",
+          "utc_right_mm": 8.766919481765028,
+          "local_standard_right_mm": 2.3136772021718346,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -6.4532422795931925,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-03",
+          "target_date_label": "2004-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-03T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-04T06:00:00+00:00",
+          "utc_right_mm": 2.7995001003138973,
+          "local_standard_right_mm": 1.025397141781569,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -1.7741029585323282,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-04",
+          "target_date_label": "2004-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-04T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-05T06:00:00+00:00",
+          "utc_right_mm": 0.0044282036504297885,
+          "local_standard_right_mm": 0.038595564619610424,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.03416736096918063,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-05",
+          "target_date_label": "2004-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-05T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-06T06:00:00+00:00",
+          "utc_right_mm": 2.9162619744056135,
+          "local_standard_right_mm": 3.0047187134138666,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.08845673900825313,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-06",
+          "target_date_label": "2004-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-06T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-07T06:00:00+00:00",
+          "utc_right_mm": 10.610081671354333,
+          "local_standard_right_mm": 10.496095665523862,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.11398600583047092,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-07",
+          "target_date_label": "2004-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-07T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-08T06:00:00+00:00",
+          "utc_right_mm": 5.915411459033509,
+          "local_standard_right_mm": 6.914045248240609,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.9986337892071004,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-08",
+          "target_date_label": "2004-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-08T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-09T06:00:00+00:00",
+          "utc_right_mm": 7.76643317777756,
+          "local_standard_right_mm": 6.761722865058673,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -1.0047103127188866,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-09",
+          "target_date_label": "2004-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-09T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-10T06:00:00+00:00",
+          "utc_right_mm": 6.60873300767941,
+          "local_standard_right_mm": 6.606171437044233,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.002561570635177368,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-10",
+          "target_date_label": "2004-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-10T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-11T06:00:00+00:00",
+          "utc_right_mm": 4.76668892982563,
+          "local_standard_right_mm": 4.76668892982563,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-11",
+          "target_date_label": "2004-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-11T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-12T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-12",
+          "target_date_label": "2004-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-12T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-13T06:00:00+00:00",
+          "utc_right_mm": 0.05186627164568576,
+          "local_standard_right_mm": 0.05186627164568576,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-13",
+          "target_date_label": "2004-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2004-07-13T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-14T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2004-07-14",
+          "target_date_label": "2004-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2004-07-14T06:00:00+00:00",
+          "local_standard_window_end_utc": "2004-07-15T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    },
+    {
+      "gauge_id": "02481510",
+      "window_start_label": "2010-07-01",
+      "summary": {
+        "common_basin_dates": 13,
+        "excluded_dates": {
+          "2010-07-14": "shifted_end_outside_verified_utc_window"
+        },
+        "changed_depth_dates": 7,
+        "utc_total_mm": 52.19152045619424,
+        "local_standard_total_mm": 51.868358472903,
+        "mean_absolute_change_mm": 0.9762085216321328,
+        "max_absolute_change_mm": 6.366539755555916,
+        "utc_peak": {
+          "depth_mm": 12.397472258996508,
+          "dates": [
+            "2010-07-06"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 15.569325836559909,
+          "dates": [
+            "2010-07-01"
+          ]
+        }
+      },
+      "daily": [
+        {
+          "date_label": "2010-07-01",
+          "target_date_label": "2010-07-02",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-01T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-02T06:00:00+00:00",
+          "utc_right_mm": 9.525948064295234,
+          "local_standard_right_mm": 15.569325836559909,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 6.043377772264675,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-02",
+          "target_date_label": "2010-07-03",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-02T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-03T06:00:00+00:00",
+          "utc_right_mm": 8.68889899824308,
+          "local_standard_right_mm": 2.322359242687163,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -6.366539755555916,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-03",
+          "target_date_label": "2010-07-04",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-03T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-04T06:00:00+00:00",
+          "utc_right_mm": 0.11661393304574239,
+          "local_standard_right_mm": 0.11661393304574239,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-04",
+          "target_date_label": "2010-07-05",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-04T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-05T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-05",
+          "target_date_label": "2010-07-06",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-05T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-06T06:00:00+00:00",
+          "utc_right_mm": 10.136958175093234,
+          "local_standard_right_mm": 10.136958175093234,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-06",
+          "target_date_label": "2010-07-07",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-06T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-07T06:00:00+00:00",
+          "utc_right_mm": 12.397472258996508,
+          "local_standard_right_mm": 12.398315609200413,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0008433502039046914,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-07",
+          "target_date_label": "2010-07-08",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-07T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-08T06:00:00+00:00",
+          "utc_right_mm": 3.845207323888163,
+          "local_standard_right_mm": 3.844363973684259,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.0008433502039042473,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-08",
+          "target_date_label": "2010-07-09",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-08T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-09T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-09",
+          "target_date_label": "2010-07-10",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-09T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-10T06:00:00+00:00",
+          "utc_right_mm": 5.04005412066451,
+          "local_standard_right_mm": 5.05438806713619,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.014333946471680292,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-10",
+          "target_date_label": "2010-07-11",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-10T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-11T06:00:00+00:00",
+          "utc_right_mm": 2.3008143054731023,
+          "local_standard_right_mm": 2.426033635496085,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.1252193300229827,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-11",
+          "target_date_label": "2010-07-12",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-11T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-12T06:00:00+00:00",
+          "utc_right_mm": 0.13955327649466356,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": -0.13955327649466356,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-12",
+          "target_date_label": "2010-07-13",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-12T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-13T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-13",
+          "target_date_label": "2010-07-14",
+          "target_within_pilot": true,
+          "local_standard_window_start_utc": "2010-07-13T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-14T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": 0.0,
+          "local_minimum_valid_area_fraction": 1.0,
+          "local_minus_utc_mm": 0.0,
+          "exclusion_reason": null
+        },
+        {
+          "date_label": "2010-07-14",
+          "target_date_label": "2010-07-15",
+          "target_within_pilot": false,
+          "local_standard_window_start_utc": "2010-07-14T06:00:00+00:00",
+          "local_standard_window_end_utc": "2010-07-15T06:00:00+00:00",
+          "utc_right_mm": 0.0,
+          "local_standard_right_mm": null,
+          "local_minimum_valid_area_fraction": null,
+          "local_minus_utc_mm": null,
+          "exclusion_reason": "shifted_end_outside_verified_utc_window"
+        }
+      ]
+    }
+  ],
+  "input_sha256": {
+    "alignment_report": "53b41c3354ca281a1c2334ffc8e318e4513ea9befdd8d29ae7a72b76f2ee2b2e",
+    "comparison_report": "d9955e9c068b3a0529258b5493f6cc28627738a7dfea559b86a42f1cc3e18bf9",
+    "published_dates": "5e15cb87c949a8b5a010843de86986f664ce4d340ccbb6368cd1ccb3c6193667",
+    "pardig_pilot_plan": "b089944b31183c7d772b71f68af55c8e790b747cb3c6f00aba9c1bc6ffecec3e",
+    "pardig_pilot_extract": "31f76192a6f0d617a08c6ddfef32e1756a6e1a37fd0ff2743456336b141329bb",
+    "camels_pilot_audit": "c963bdeef7982afe3188e26099d841ebd973a4056ca90ed53968aeea7466d699"
+  },
+  "station_utc_offset_hours": {
+    "02481510": -6,
+    "03049800": -5,
+    "06623800": -7,
+    "09447800": -7,
+    "12043000": -8
+  },
+  "synthetic_checks": "passed",
+  "time_windows": [
+    {
+      "first_utc": "2004-07-01T00:00:00+00:00",
+      "last_utc": "2004-07-15T00:00:00+00:00",
+      "source_timestamps": 1345
+    },
+    {
+      "first_utc": "2010-07-01T00:00:00+00:00",
+      "last_utc": "2010-07-15T00:00:00+00:00",
+      "source_timestamps": 1345
+    }
+  ],
+  "counts": {
+    "verified_utc_basin_dates": 140,
+    "common_basin_dates": 130,
+    "excluded_basin_dates": 10,
+    "changed_depth_dates": 54,
+    "max_absolute_change_mm": 10.054764269149823,
+    "archive_download_bytes": 0
+  },
+  "wall_seconds": 1.809
+}

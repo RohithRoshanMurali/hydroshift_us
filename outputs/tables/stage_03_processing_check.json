@@ -1,0 +1,46 @@
+{
+  "operation": "stage_03_processing_check",
+  "schema_version": 1,
+  "status": "passed",
+  "reproduced_reports": {
+    "stage_03_alignment_check": {
+      "status": "matched",
+      "reference_sha256": "53b41c3354ca281a1c2334ffc8e318e4513ea9befdd8d29ae7a72b76f2ee2b2e",
+      "matched_fields": [
+        "inputs_sha256",
+        "baseline"
+      ]
+    },
+    "stage_03_pilot_raw_audit": {
+      "status": "matched",
+      "reference_sha256": "df777c0d2bfef5ec4f7ac2f86995a972ad88ba7e76958b0e004bfdc17866ca38",
+      "matched_fields": [
+        "alignment_report_sha256",
+        "time_windows",
+        "tiles",
+        "camels_series",
+        "basins",
+        "counts"
+      ]
+    },
+    "stage_03_window_sensitivity": {
+      "status": "matched",
+      "reference_sha256": "932b98afd8eca0321ac1096d39efdf98975cd8445e758eebef26bf266295eac4",
+      "matched_fields": [
+        "input_sha256",
+        "station_utc_offset_hours",
+        "time_windows",
+        "tiles",
+        "windows",
+        "counts"
+      ]
+    }
+  },
+  "synthetic": {
+    "tests_run": 10,
+    "failures": 0,
+    "errors": 0
+  },
+  "archive_download_bytes": 0,
+  "wall_seconds": 5.203
+}

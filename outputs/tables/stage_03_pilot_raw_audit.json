@@ -1,0 +1,361 @@
+{
+  "operation": "stage_03_pilot_raw_audit",
+  "schema_version": 1,
+  "status": "passed",
+  "tiles": [
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/540",
+      "generation": "1793778738359958",
+      "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+      "compressed_bytes": 5256456,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/541",
+      "generation": "1793778740819504",
+      "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+      "compressed_bytes": 5323762,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/540",
+      "generation": "1793777954372981",
+      "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+      "compressed_bytes": 5213770,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/541",
+      "generation": "1793777956127298",
+      "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+      "compressed_bytes": 5242522,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/245/501",
+      "generation": "1793778234382373",
+      "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+      "compressed_bytes": 2504810,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/500",
+      "generation": "1793778259106032",
+      "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+      "compressed_bytes": 2948755,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/501",
+      "generation": "1793778264471325",
+      "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+      "compressed_bytes": 3083602,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/506",
+      "generation": "1793779100539846",
+      "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+      "compressed_bytes": 3968424,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560",
+      "generation": "1793778615256041",
+      "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+      "compressed_bytes": 6440832,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/262/506",
+      "generation": "1793778244185240",
+      "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+      "compressed_bytes": 3196031,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/471",
+      "generation": "1793778552707134",
+      "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+      "compressed_bytes": 11760560,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/472",
+      "generation": "1793778555187049",
+      "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+      "compressed_bytes": 11064174,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/471",
+      "generation": "1793777990022281",
+      "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+      "compressed_bytes": 11554464,
+      "decoded_bytes": 87657600
+    },
+    {
+      "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/472",
+      "generation": "1793777992952700",
+      "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+      "compressed_bytes": 9490696,
+      "decoded_bytes": 87657600
+    }
+  ],
+  "camels_series": [
+    {
+      "gauge_id": "03049800",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/05/03049800_lump_cida_forcing_leap.txt",
+      "cached": true,
+      "sha256": "ae05e55e79e0f16e241712615e6093d76f52a603c1023bd3e8ed1ae564f061d4",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "03049800",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/05/03049800_streamflow_qc.txt",
+      "cached": true,
+      "sha256": "50155d5b6585207d0d312d8c45f6066ec1891e9126d479deea2dc20c3eeed06f",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "12043000",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/17/12043000_lump_cida_forcing_leap.txt",
+      "cached": true,
+      "sha256": "b28bcfbd120f2e9861418cf2475f885549f1452199cc7478a4f31d7d73edc24b",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "12043000",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/17/12043000_streamflow_qc.txt",
+      "cached": true,
+      "sha256": "68639f39f161eb717f810fb13e00b031c1209c03a7c9341dc82b430c842399b3",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "06623800",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/10/06623800_lump_cida_forcing_leap.txt",
+      "cached": true,
+      "sha256": "12edc8a083a7ad6d5a9a219a217089c53fd9ed6141112df2ffad3d7d41c82397",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "06623800",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/10/06623800_streamflow_qc.txt",
+      "cached": true,
+      "sha256": "a485f096e5875775db847ff5cac4bf6e9be31f43a8c356e79170da084ebc0962",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "09447800",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/15/09447800_lump_cida_forcing_leap.txt",
+      "cached": true,
+      "sha256": "ee114f9276d46c6b2103e70acc1a05db7bba6892c0414af1fdc8bf8024fdb3e5",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "09447800",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/15/09447800_streamflow_qc.txt",
+      "cached": true,
+      "sha256": "59031cd7ba3b6bab8e4a239b409ef94426dc22ae5eb5379fb6f7838d9141bd2d",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "02481510",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/03/02481510_lump_cida_forcing_leap.txt",
+      "cached": true,
+      "sha256": "15c1ff576d491df58e93480d5fe10d22e49eaba4e013d307018ac75ebb4462b0",
+      "transfer_bytes_this_run": 0
+    },
+    {
+      "gauge_id": "02481510",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/03/02481510_streamflow_qc.txt",
+      "cached": true,
+      "sha256": "51f8186fbe63f0a864d58c153e492c5b12a1535f1c5a2c32c54ea717eb0e2b8d",
+      "transfer_bytes_this_run": 0
+    }
+  ],
+  "basins": [
+    {
+      "gauge_id": "03049800",
+      "footprint": "CAMELS simplified",
+      "grid_coverage_fraction": 0.9999999999999984,
+      "cells": 2,
+      "days": 28,
+      "daymet_zero_days": 20,
+      "pardig_zero_days": 16,
+      "missing_daymet_days": 0,
+      "missing_discharge_days": 0,
+      "missing_pardig_right_days": 0,
+      "missing_pardig_trapezoid_days": 0,
+      "rate_limits_by_window": {
+        "2004-07-01": {
+          "max_cell_rate_mm_h": 12.109353207051754,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        },
+        "2010-07-01": {
+          "max_cell_rate_mm_h": 6.95367157459259,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        }
+      }
+    },
+    {
+      "gauge_id": "12043000",
+      "footprint": "CAMELS full resolution, provisional",
+      "grid_coverage_fraction": 0.9999999999999172,
+      "cells": 12,
+      "days": 28,
+      "daymet_zero_days": 19,
+      "pardig_zero_days": 21,
+      "missing_daymet_days": 0,
+      "missing_discharge_days": 0,
+      "missing_pardig_right_days": 0,
+      "missing_pardig_trapezoid_days": 0,
+      "rate_limits_by_window": {
+        "2004-07-01": {
+          "max_cell_rate_mm_h": 3.466538619250059,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        },
+        "2010-07-01": {
+          "max_cell_rate_mm_h": 1.6190441092476249,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        }
+      }
+    },
+    {
+      "gauge_id": "06623800",
+      "footprint": "CAMELS full resolution, provisional",
+      "grid_coverage_fraction": 0.999999999999793,
+      "cells": 6,
+      "days": 28,
+      "daymet_zero_days": 23,
+      "pardig_zero_days": 15,
+      "missing_daymet_days": 0,
+      "missing_discharge_days": 0,
+      "missing_pardig_right_days": 0,
+      "missing_pardig_trapezoid_days": 0,
+      "rate_limits_by_window": {
+        "2004-07-01": {
+          "max_cell_rate_mm_h": 1.0602260008454323,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        },
+        "2010-07-01": {
+          "max_cell_rate_mm_h": 6.874941289424896,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        }
+      }
+    },
+    {
+      "gauge_id": "09447800",
+      "footprint": "CAMELS full resolution, provisional",
+      "grid_coverage_fraction": 0.9999999999999339,
+      "cells": 18,
+      "days": 28,
+      "daymet_zero_days": 24,
+      "pardig_zero_days": 11,
+      "missing_daymet_days": 0,
+      "missing_discharge_days": 0,
+      "missing_pardig_right_days": 0,
+      "missing_pardig_trapezoid_days": 0,
+      "rate_limits_by_window": {
+        "2004-07-01": {
+          "max_cell_rate_mm_h": 16.488375142216682,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        },
+        "2010-07-01": {
+          "max_cell_rate_mm_h": 12.809161096811295,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        }
+      }
+    },
+    {
+      "gauge_id": "02481510",
+      "footprint": "CAMELS full resolution, provisional",
+      "grid_coverage_fraction": 0.9999999999999893,
+      "cells": 18,
+      "days": 28,
+      "daymet_zero_days": 13,
+      "pardig_zero_days": 8,
+      "missing_daymet_days": 0,
+      "missing_discharge_days": 0,
+      "missing_pardig_right_days": 0,
+      "missing_pardig_trapezoid_days": 0,
+      "rate_limits_by_window": {
+        "2004-07-01": {
+          "max_cell_rate_mm_h": 20.082969218492508,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        },
+        "2010-07-01": {
+          "max_cell_rate_mm_h": 24.287153035402298,
+          "negative_cell_samples": 0,
+          "nonfinite_cell_samples": 0,
+          "cell_samples_at_reported_cap": 0,
+          "cell_samples_above_reported_cap": 0
+        }
+      }
+    }
+  ],
+  "alignment_report_sha256": "53b41c3354ca281a1c2334ffc8e318e4513ea9befdd8d29ae7a72b76f2ee2b2e",
+  "synthetic_checks": "passed",
+  "time_windows": [
+    {
+      "first_utc": "2004-07-01T00:00:00+00:00",
+      "last_utc": "2004-07-15T00:00:00+00:00",
+      "source_timestamps": 1345
+    },
+    {
+      "first_utc": "2010-07-01T00:00:00+00:00",
+      "last_utc": "2010-07-15T00:00:00+00:00",
+      "source_timestamps": 1345
+    }
+  ],
+  "counts": {
+    "cached_pardig_tiles": 14,
+    "cached_camels_files": 10,
+    "reproduced_basin_dates": 140,
+    "archive_download_bytes": 0
+  },
+  "resources": {
+    "wall_seconds": 20.9,
+    "peak_rss_bytes_before": 165990400,
+    "peak_rss_bytes_after": 229851136,
+    "compressed_pardig_bytes_read": 87048858,
+    "total_pardig_bytes_decoded": 1227206400
+  }
+}

@@ -1,0 +1,1221 @@
+{
+  "operation": "stage_03_benchmark_2004",
+  "schema_version": 1,
+  "status": "passed",
+  "archive_download_bytes": 0,
+  "benchmark_year": 2004,
+  "lead_days": 1,
+  "timing": "Retrospective nominal labels. Source windows and reconstruction dependencies unresolved.",
+  "measurement_units": {
+    "source_pardig_rate": "m/h",
+    "weighted_rate": "mm/h",
+    "daily_pardig_depth": "mm",
+    "source_daymet_daily_precipitation": "mm/day",
+    "source_discharge": "ft^3/s",
+    "discharge_depth_using_daymet_header_area": "mm/day"
+  },
+  "wider_extraction_proposal": "Inventory verified unique tiles and endpoint coverage before costing a wider batch. Decode by tile, checkpoint partial results, and apply the same integrity and coverage checks to all batches.",
+  "missing_cache": [],
+  "manifest_sha256": "9aa415b570a35b99a3dd22a26b7c1ef3f652d5b600154586b9706b8154d3ae43",
+  "restart_phases": [
+    {
+      "phase": "checkpoint",
+      "status": "passed",
+      "archive_download_bytes": 0,
+      "built_gauges": [
+        "03049800"
+      ],
+      "tiles": [
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/540",
+          "generation": "1793778738359958",
+          "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+          "compressed_bytes": 5256456,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/541",
+          "generation": "1793778740819504",
+          "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+          "compressed_bytes": 5323762,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/540",
+          "generation": "1793777954372981",
+          "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+          "compressed_bytes": 5213770,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/541",
+          "generation": "1793777956127298",
+          "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+          "compressed_bytes": 5242522,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/245/501",
+          "generation": "1793778234382373",
+          "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+          "compressed_bytes": 2504810,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/500",
+          "generation": "1793778259106032",
+          "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+          "compressed_bytes": 2948755,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/501",
+          "generation": "1793778264471325",
+          "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+          "compressed_bytes": 3083602,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/506",
+          "generation": "1793779100539846",
+          "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+          "compressed_bytes": 3968424,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560",
+          "generation": "1793778615256041",
+          "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+          "compressed_bytes": 6440832,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/262/506",
+          "generation": "1793778244185240",
+          "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+          "compressed_bytes": 3196031,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/471",
+          "generation": "1793778552707134",
+          "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+          "compressed_bytes": 11760560,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/472",
+          "generation": "1793778555187049",
+          "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+          "compressed_bytes": 11064174,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/471",
+          "generation": "1793777990022281",
+          "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+          "compressed_bytes": 11554464,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/472",
+          "generation": "1793777992952700",
+          "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+          "compressed_bytes": 9490696,
+          "decoded_bytes": 87657600
+        }
+      ],
+      "missing_cache": [],
+      "reused_gauges": [],
+      "coordinates": {
+        "object": {
+          "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+          "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d",
+          "generation": "1793775660159408",
+          "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/3",
+          "reused": false
+        },
+        "cached_chunk": {
+          "expected_frames": 54786,
+          "decoded_frames": 54786,
+          "missing_timestamps": 0,
+          "duplicate_timestamps": 0,
+          "off_grid_or_unexpected_timestamps": 0,
+          "out_of_order_steps": 0,
+          "missing_timestamp_examples_utc": [],
+          "first_timestamp_utc": "2003-09-09T01:30:00+00:00",
+          "last_timestamp_utc": "2005-04-01T17:45:00+00:00"
+        },
+        "required_window": {
+          "expected_frames": 35361,
+          "decoded_frames": 35361,
+          "missing_timestamps": 0,
+          "duplicate_timestamps": 0,
+          "off_grid_or_unexpected_timestamps": 0,
+          "out_of_order_steps": 0,
+          "missing_timestamp_examples_utc": [],
+          "first_timestamp_utc": "2003-12-31T00:00:00+00:00",
+          "last_timestamp_utc": "2005-01-02T08:00:00+00:00"
+        }
+      },
+      "time_windows": [
+        {
+          "first_utc": "2003-12-31T00:00:00+00:00",
+          "last_utc": "2005-01-02T08:00:00+00:00",
+          "source_timestamps": 35361
+        }
+      ],
+      "shard_sha256": {
+        "03049800": "a19b79e0ac1d38501616f6b0817bf85e2d67a093f79072697a66c044916d3bf7"
+      },
+      "resources": {
+        "wall_seconds": 2.498,
+        "peak_rss_bytes_at_start": 22020096,
+        "peak_rss_bytes_at_end": 241836032,
+        "compressed_pardig_bytes_read": 87048858,
+        "total_pardig_bytes_decoded": 1227206400
+      }
+    },
+    {
+      "phase": "resume",
+      "status": "passed",
+      "archive_download_bytes": 0,
+      "built_gauges": [
+        "12043000",
+        "06623800",
+        "09447800",
+        "02481510"
+      ],
+      "tiles": [
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/540",
+          "generation": "1793778738359958",
+          "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+          "compressed_bytes": 5256456,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/541",
+          "generation": "1793778740819504",
+          "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+          "compressed_bytes": 5323762,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/540",
+          "generation": "1793777954372981",
+          "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+          "compressed_bytes": 5213770,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/541",
+          "generation": "1793777956127298",
+          "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+          "compressed_bytes": 5242522,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/245/501",
+          "generation": "1793778234382373",
+          "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+          "compressed_bytes": 2504810,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/500",
+          "generation": "1793778259106032",
+          "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+          "compressed_bytes": 2948755,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/501",
+          "generation": "1793778264471325",
+          "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+          "compressed_bytes": 3083602,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/506",
+          "generation": "1793779100539846",
+          "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+          "compressed_bytes": 3968424,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560",
+          "generation": "1793778615256041",
+          "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+          "compressed_bytes": 6440832,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/262/506",
+          "generation": "1793778244185240",
+          "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+          "compressed_bytes": 3196031,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/471",
+          "generation": "1793778552707134",
+          "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+          "compressed_bytes": 11760560,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/472",
+          "generation": "1793778555187049",
+          "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+          "compressed_bytes": 11064174,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/471",
+          "generation": "1793777990022281",
+          "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+          "compressed_bytes": 11554464,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/472",
+          "generation": "1793777992952700",
+          "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+          "compressed_bytes": 9490696,
+          "decoded_bytes": 87657600
+        }
+      ],
+      "missing_cache": [],
+      "reused_gauges": [
+        "03049800"
+      ],
+      "coordinates": {
+        "object": {
+          "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+          "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d",
+          "generation": "1793775660159408",
+          "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/3",
+          "reused": false
+        },
+        "cached_chunk": {
+          "expected_frames": 54786,
+          "decoded_frames": 54786,
+          "missing_timestamps": 0,
+          "duplicate_timestamps": 0,
+          "off_grid_or_unexpected_timestamps": 0,
+          "out_of_order_steps": 0,
+          "missing_timestamp_examples_utc": [],
+          "first_timestamp_utc": "2003-09-09T01:30:00+00:00",
+          "last_timestamp_utc": "2005-04-01T17:45:00+00:00"
+        },
+        "required_window": {
+          "expected_frames": 35361,
+          "decoded_frames": 35361,
+          "missing_timestamps": 0,
+          "duplicate_timestamps": 0,
+          "off_grid_or_unexpected_timestamps": 0,
+          "out_of_order_steps": 0,
+          "missing_timestamp_examples_utc": [],
+          "first_timestamp_utc": "2003-12-31T00:00:00+00:00",
+          "last_timestamp_utc": "2005-01-02T08:00:00+00:00"
+        }
+      },
+      "time_windows": [
+        {
+          "first_utc": "2003-12-31T00:00:00+00:00",
+          "last_utc": "2005-01-02T08:00:00+00:00",
+          "source_timestamps": 35361
+        }
+      ],
+      "shard_sha256": {
+        "02481510": "0f54e422660e21e77c454f78d365bc945d6cc010c7a0dec9a46c1f46d719bbe0",
+        "03049800": "a19b79e0ac1d38501616f6b0817bf85e2d67a093f79072697a66c044916d3bf7",
+        "06623800": "038c91465edd5aa48622009d7dc3f1b6d042abb2c30aefaca0420bd4a82bc422",
+        "09447800": "7b160b3e5e9b50158406c49d555579e06e63318671e84716be84c38b0c3c3acf",
+        "12043000": "c4a7ae76bb10252c856fbd4a662b2aa325ee84dea6cd0e138d5d4090bfd64883"
+      },
+      "resources": {
+        "wall_seconds": 6.091,
+        "peak_rss_bytes_at_start": 22020096,
+        "peak_rss_bytes_at_end": 242372608,
+        "compressed_pardig_bytes_read": 87048858,
+        "total_pardig_bytes_decoded": 1227206400
+      }
+    },
+    {
+      "phase": "rebuild",
+      "status": "passed",
+      "archive_download_bytes": 0,
+      "built_gauges": [
+        "03049800",
+        "12043000",
+        "06623800",
+        "09447800",
+        "02481510"
+      ],
+      "tiles": [
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/540",
+          "generation": "1793778738359958",
+          "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+          "compressed_bytes": 5256456,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/241/541",
+          "generation": "1793778740819504",
+          "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+          "compressed_bytes": 5323762,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/540",
+          "generation": "1793777954372981",
+          "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+          "compressed_bytes": 5213770,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/242/541",
+          "generation": "1793777956127298",
+          "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+          "compressed_bytes": 5242522,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/245/501",
+          "generation": "1793778234382373",
+          "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+          "compressed_bytes": 2504810,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/500",
+          "generation": "1793778259106032",
+          "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+          "compressed_bytes": 2948755,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/246/501",
+          "generation": "1793778264471325",
+          "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+          "compressed_bytes": 3083602,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/506",
+          "generation": "1793779100539846",
+          "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+          "compressed_bytes": 3968424,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/261/560",
+          "generation": "1793778615256041",
+          "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+          "compressed_bytes": 6440832,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/262/506",
+          "generation": "1793778244185240",
+          "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+          "compressed_bytes": 3196031,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/471",
+          "generation": "1793778552707134",
+          "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+          "compressed_bytes": 11760560,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/275/472",
+          "generation": "1793778555187049",
+          "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+          "compressed_bytes": 11064174,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/471",
+          "generation": "1793777990022281",
+          "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+          "compressed_bytes": 11554464,
+          "decoded_bytes": 87657600
+        },
+        {
+          "path": "zarr_chunks/zarr_rechunked_as_timeseries/precipitation/c/0/276/472",
+          "generation": "1793777992952700",
+          "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+          "compressed_bytes": 9490696,
+          "decoded_bytes": 87657600
+        }
+      ],
+      "missing_cache": [],
+      "reused_gauges": [],
+      "coordinates": {
+        "object": {
+          "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+          "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d",
+          "generation": "1793775660159408",
+          "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/3",
+          "reused": false
+        },
+        "cached_chunk": {
+          "expected_frames": 54786,
+          "decoded_frames": 54786,
+          "missing_timestamps": 0,
+          "duplicate_timestamps": 0,
+          "off_grid_or_unexpected_timestamps": 0,
+          "out_of_order_steps": 0,
+          "missing_timestamp_examples_utc": [],
+          "first_timestamp_utc": "2003-09-09T01:30:00+00:00",
+          "last_timestamp_utc": "2005-04-01T17:45:00+00:00"
+        },
+        "required_window": {
+          "expected_frames": 35361,
+          "decoded_frames": 35361,
+          "missing_timestamps": 0,
+          "duplicate_timestamps": 0,
+          "off_grid_or_unexpected_timestamps": 0,
+          "out_of_order_steps": 0,
+          "missing_timestamp_examples_utc": [],
+          "first_timestamp_utc": "2003-12-31T00:00:00+00:00",
+          "last_timestamp_utc": "2005-01-02T08:00:00+00:00"
+        }
+      },
+      "time_windows": [
+        {
+          "first_utc": "2003-12-31T00:00:00+00:00",
+          "last_utc": "2005-01-02T08:00:00+00:00",
+          "source_timestamps": 35361
+        }
+      ],
+      "shard_sha256": {
+        "02481510": "0f54e422660e21e77c454f78d365bc945d6cc010c7a0dec9a46c1f46d719bbe0",
+        "03049800": "a19b79e0ac1d38501616f6b0817bf85e2d67a093f79072697a66c044916d3bf7",
+        "06623800": "038c91465edd5aa48622009d7dc3f1b6d042abb2c30aefaca0420bd4a82bc422",
+        "09447800": "7b160b3e5e9b50158406c49d555579e06e63318671e84716be84c38b0c3c3acf",
+        "12043000": "c4a7ae76bb10252c856fbd4a662b2aa325ee84dea6cd0e138d5d4090bfd64883"
+      },
+      "resources": {
+        "wall_seconds": 4.226,
+        "peak_rss_bytes_at_start": 22020096,
+        "peak_rss_bytes_at_end": 241774592,
+        "compressed_pardig_bytes_read": 87048858,
+        "total_pardig_bytes_decoded": 1227206400
+      }
+    }
+  ],
+  "restart_verification": {
+    "status": "passed",
+    "matched_gauge_payloads": 5,
+    "checkpoint_gauges_reused": [
+      "03049800"
+    ],
+    "gauges_rebuilt_from_cache_for_verification": [
+      "03049800",
+      "12043000",
+      "06623800",
+      "09447800",
+      "02481510"
+    ]
+  },
+  "coordinates": {
+    "object": {
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/time/c/3",
+      "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d",
+      "generation": "1793775660159408",
+      "local_path": "zarr_chunks/zarr_rechunked_as_timeseries/time/c/3",
+      "reused": false
+    },
+    "cached_chunk": {
+      "expected_frames": 54786,
+      "decoded_frames": 54786,
+      "missing_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "off_grid_or_unexpected_timestamps": 0,
+      "out_of_order_steps": 0,
+      "missing_timestamp_examples_utc": [],
+      "first_timestamp_utc": "2003-09-09T01:30:00+00:00",
+      "last_timestamp_utc": "2005-04-01T17:45:00+00:00"
+    },
+    "required_window": {
+      "expected_frames": 35361,
+      "decoded_frames": 35361,
+      "missing_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "off_grid_or_unexpected_timestamps": 0,
+      "out_of_order_steps": 0,
+      "missing_timestamp_examples_utc": [],
+      "first_timestamp_utc": "2003-12-31T00:00:00+00:00",
+      "last_timestamp_utc": "2005-01-02T08:00:00+00:00"
+    }
+  },
+  "counts": {
+    "expected_source_basin_days": 1830,
+    "published_rows": 1830,
+    "eligible_2004_pair_candidates": 1825,
+    "daymet_row_present": 1830,
+    "discharge_row_present": 1830,
+    "common_rain_available": 1830,
+    "eligible_common_2004": 1825,
+    "eligible_with_shift_2004": 1825,
+    "available_daymet_precip_mm": 1830,
+    "available_pardig_right_mm": 1830,
+    "available_pardig_trapezoid_mm": 1830,
+    "available_pardig_local_standard_mm": 1830,
+    "available_discharge_ft3_s": 1830,
+    "available_next_day_targets_within_2004": 1825
+  },
+  "target_qc_on_common_pairs": {
+    "A": 1643,
+    "A:e": 182
+  },
+  "basins": [
+    {
+      "gauge_id": "02481510",
+      "footprint": "CAMELS full resolution, provisional",
+      "cells": 18,
+      "weight_sum": 1.0,
+      "spatial_overlap_fraction": 0.9999999999999893,
+      "decoded_cell_sample_quality": {
+        "above_reported_cap_samples": 0,
+        "max_cell_rate_mm_h": 43.40692237019539,
+        "missing_or_nonfinite_cell_samples": 0,
+        "negative_cell_samples": 0
+      },
+      "counts": {
+        "expected_source_basin_days": 366,
+        "published_rows": 366,
+        "eligible_2004_pair_candidates": 365,
+        "daymet_row_present": 366,
+        "discharge_row_present": 366,
+        "common_rain_available": 366,
+        "eligible_common_2004": 365,
+        "eligible_with_shift_2004": 365,
+        "available_daymet_precip_mm": 366,
+        "available_pardig_right_mm": 366,
+        "available_pardig_trapezoid_mm": 366,
+        "available_pardig_local_standard_mm": 366,
+        "available_discharge_ft3_s": 366,
+        "available_next_day_targets_within_2004": 365
+      },
+      "missing_dates_by_source": {
+        "daymet_precip_mm": [],
+        "pardig_right_mm": [],
+        "pardig_trapezoid_mm": [],
+        "pardig_local_standard_mm": [],
+        "discharge_ft3_s": [],
+        "target_discharge_ft3_s_within_2004": []
+      },
+      "duplicate_daily_keys": 0,
+      "target_qc_on_common_pairs": {
+        "A": 341,
+        "A:e": 24
+      },
+      "boundary_and_leap_checks": {
+        "2003_to_2004": {
+          "predictor_date_label": "2003-12-31",
+          "target_date_label": "2004-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 407.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "2004_to_2005": {
+          "predictor_date_label": "2004-12-31",
+          "target_date_label": "2005-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 208.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "feb28_to_feb29": {
+          "predictor_date_label": "2004-02-28",
+          "target_date_label": "2004-02-29",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 941.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        },
+        "feb29_to_mar1": {
+          "predictor_date_label": "2004-02-29",
+          "target_date_label": "2004-03-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 711.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        }
+      },
+      "shifted_window_sensitivity": {
+        "common_basin_dates": 365,
+        "excluded_dates": {
+          "2004-12-31": "outside_common_2004_support"
+        },
+        "changed_depth_dates": 138,
+        "utc_total_mm": 1632.6781369908363,
+        "local_standard_total_mm": 1632.6781369908363,
+        "mean_absolute_change_mm": 1.7027461904922565,
+        "max_absolute_change_mm": 51.19205827239478,
+        "utc_peak": {
+          "depth_mm": 69.83236608511736,
+          "dates": [
+            "2004-05-12"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 106.40687033115633,
+          "dates": [
+            "2004-05-12"
+          ]
+        }
+      }
+    },
+    {
+      "gauge_id": "03049800",
+      "footprint": "CAMELS simplified",
+      "cells": 2,
+      "weight_sum": 1.0,
+      "spatial_overlap_fraction": 0.9999999999999984,
+      "decoded_cell_sample_quality": {
+        "above_reported_cap_samples": 0,
+        "max_cell_rate_mm_h": 24.151470512151718,
+        "missing_or_nonfinite_cell_samples": 0,
+        "negative_cell_samples": 0
+      },
+      "counts": {
+        "expected_source_basin_days": 366,
+        "published_rows": 366,
+        "eligible_2004_pair_candidates": 365,
+        "daymet_row_present": 366,
+        "discharge_row_present": 366,
+        "common_rain_available": 366,
+        "eligible_common_2004": 365,
+        "eligible_with_shift_2004": 365,
+        "available_daymet_precip_mm": 366,
+        "available_pardig_right_mm": 366,
+        "available_pardig_trapezoid_mm": 366,
+        "available_pardig_local_standard_mm": 366,
+        "available_discharge_ft3_s": 366,
+        "available_next_day_targets_within_2004": 365
+      },
+      "missing_dates_by_source": {
+        "daymet_precip_mm": [],
+        "pardig_right_mm": [],
+        "pardig_trapezoid_mm": [],
+        "pardig_local_standard_mm": [],
+        "discharge_ft3_s": [],
+        "target_discharge_ft3_s_within_2004": []
+      },
+      "duplicate_daily_keys": 0,
+      "target_qc_on_common_pairs": {
+        "A": 331,
+        "A:e": 34
+      },
+      "boundary_and_leap_checks": {
+        "2003_to_2004": {
+          "predictor_date_label": "2003-12-31",
+          "target_date_label": "2004-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 8.5,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "2004_to_2005": {
+          "predictor_date_label": "2004-12-31",
+          "target_date_label": "2005-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 6.2,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "feb28_to_feb29": {
+          "predictor_date_label": "2004-02-28",
+          "target_date_label": "2004-02-29",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 8.9,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        },
+        "feb29_to_mar1": {
+          "predictor_date_label": "2004-02-29",
+          "target_date_label": "2004-03-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 11.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        }
+      },
+      "shifted_window_sensitivity": {
+        "common_basin_dates": 365,
+        "excluded_dates": {
+          "2004-12-31": "outside_common_2004_support"
+        },
+        "changed_depth_dates": 131,
+        "utc_total_mm": 1287.7664030995177,
+        "local_standard_total_mm": 1287.7664030995177,
+        "mean_absolute_change_mm": 1.2524878436280442,
+        "max_absolute_change_mm": 17.91436455133687,
+        "utc_peak": {
+          "depth_mm": 113.17157987427034,
+          "dates": [
+            "2004-09-17"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 126.15276240680889,
+          "dates": [
+            "2004-09-17"
+          ]
+        }
+      }
+    },
+    {
+      "gauge_id": "06623800",
+      "footprint": "CAMELS full resolution, provisional",
+      "cells": 6,
+      "weight_sum": 1.0,
+      "spatial_overlap_fraction": 0.999999999999793,
+      "decoded_cell_sample_quality": {
+        "above_reported_cap_samples": 0,
+        "max_cell_rate_mm_h": 6.173740606755018,
+        "missing_or_nonfinite_cell_samples": 0,
+        "negative_cell_samples": 0
+      },
+      "counts": {
+        "expected_source_basin_days": 366,
+        "published_rows": 366,
+        "eligible_2004_pair_candidates": 365,
+        "daymet_row_present": 366,
+        "discharge_row_present": 366,
+        "common_rain_available": 366,
+        "eligible_common_2004": 365,
+        "eligible_with_shift_2004": 365,
+        "available_daymet_precip_mm": 366,
+        "available_pardig_right_mm": 366,
+        "available_pardig_trapezoid_mm": 366,
+        "available_pardig_local_standard_mm": 366,
+        "available_discharge_ft3_s": 366,
+        "available_next_day_targets_within_2004": 365
+      },
+      "missing_dates_by_source": {
+        "daymet_precip_mm": [],
+        "pardig_right_mm": [],
+        "pardig_trapezoid_mm": [],
+        "pardig_local_standard_mm": [],
+        "discharge_ft3_s": [],
+        "target_discharge_ft3_s_within_2004": []
+      },
+      "duplicate_daily_keys": 0,
+      "target_qc_on_common_pairs": {
+        "A:e": 124,
+        "A": 241
+      },
+      "boundary_and_leap_checks": {
+        "2003_to_2004": {
+          "predictor_date_label": "2003-12-31",
+          "target_date_label": "2004-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A:e",
+          "target_discharge_ft3_s": 17.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "2004_to_2005": {
+          "predictor_date_label": "2004-12-31",
+          "target_date_label": "2005-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 26.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "feb28_to_feb29": {
+          "predictor_date_label": "2004-02-28",
+          "target_date_label": "2004-02-29",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 1.6987531619390777,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 19.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        },
+        "feb29_to_mar1": {
+          "predictor_date_label": "2004-02-29",
+          "target_date_label": "2004-03-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A:e",
+          "target_discharge_ft3_s": 18.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        }
+      },
+      "shifted_window_sensitivity": {
+        "common_basin_dates": 365,
+        "excluded_dates": {
+          "2004-12-31": "outside_common_2004_support"
+        },
+        "changed_depth_dates": 122,
+        "utc_total_mm": 220.57451521357268,
+        "local_standard_total_mm": 220.57451521357268,
+        "mean_absolute_change_mm": 0.39335107832648186,
+        "max_absolute_change_mm": 8.796233025268428,
+        "utc_peak": {
+          "depth_mm": 16.225973498754684,
+          "dates": [
+            "2004-09-21"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 11.434982528570067,
+          "dates": [
+            "2004-06-29"
+          ]
+        }
+      }
+    },
+    {
+      "gauge_id": "09447800",
+      "footprint": "CAMELS full resolution, provisional",
+      "cells": 18,
+      "weight_sum": 1.0,
+      "spatial_overlap_fraction": 0.9999999999999339,
+      "decoded_cell_sample_quality": {
+        "above_reported_cap_samples": 0,
+        "max_cell_rate_mm_h": 26.927486062049866,
+        "missing_or_nonfinite_cell_samples": 0,
+        "negative_cell_samples": 0
+      },
+      "counts": {
+        "expected_source_basin_days": 366,
+        "published_rows": 366,
+        "eligible_2004_pair_candidates": 365,
+        "daymet_row_present": 366,
+        "discharge_row_present": 366,
+        "common_rain_available": 366,
+        "eligible_common_2004": 365,
+        "eligible_with_shift_2004": 365,
+        "available_daymet_precip_mm": 366,
+        "available_pardig_right_mm": 366,
+        "available_pardig_trapezoid_mm": 366,
+        "available_pardig_local_standard_mm": 366,
+        "available_discharge_ft3_s": 366,
+        "available_next_day_targets_within_2004": 365
+      },
+      "missing_dates_by_source": {
+        "daymet_precip_mm": [],
+        "pardig_right_mm": [],
+        "pardig_trapezoid_mm": [],
+        "pardig_local_standard_mm": [],
+        "discharge_ft3_s": [],
+        "target_discharge_ft3_s_within_2004": []
+      },
+      "duplicate_daily_keys": 0,
+      "target_qc_on_common_pairs": {
+        "A": 365
+      },
+      "boundary_and_leap_checks": {
+        "2003_to_2004": {
+          "predictor_date_label": "2003-12-31",
+          "target_date_label": "2004-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.021835698886772434,
+          "predictor_pardig_local_standard_mm": 0.9918407777031879,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 2.4,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "2004_to_2005": {
+          "predictor_date_label": "2004-12-31",
+          "target_date_label": "2005-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 3.3,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "feb28_to_feb29": {
+          "predictor_date_label": "2004-02-28",
+          "target_date_label": "2004-02-29",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 5.4046087003049434,
+          "predictor_pardig_local_standard_mm": 2.0721409226811476,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 3.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        },
+        "feb29_to_mar1": {
+          "predictor_date_label": "2004-02-29",
+          "target_date_label": "2004-03-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 3.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        }
+      },
+      "shifted_window_sensitivity": {
+        "common_basin_dates": 365,
+        "excluded_dates": {
+          "2004-12-31": "outside_common_2004_support"
+        },
+        "changed_depth_dates": 117,
+        "utc_total_mm": 434.36602448986685,
+        "local_standard_total_mm": 433.3960194110505,
+        "mean_absolute_change_mm": 0.7253350053288128,
+        "max_absolute_change_mm": 20.046548350259204,
+        "utc_peak": {
+          "depth_mm": 24.087798062424667,
+          "dates": [
+            "2004-07-24"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 32.436358327125184,
+          "dates": [
+            "2004-07-23"
+          ]
+        }
+      }
+    },
+    {
+      "gauge_id": "12043000",
+      "footprint": "CAMELS full resolution, provisional",
+      "cells": 12,
+      "weight_sum": 1.0,
+      "spatial_overlap_fraction": 0.9999999999999172,
+      "decoded_cell_sample_quality": {
+        "above_reported_cap_samples": 0,
+        "max_cell_rate_mm_h": 15.25186374783516,
+        "missing_or_nonfinite_cell_samples": 0,
+        "negative_cell_samples": 0
+      },
+      "counts": {
+        "expected_source_basin_days": 366,
+        "published_rows": 366,
+        "eligible_2004_pair_candidates": 365,
+        "daymet_row_present": 366,
+        "discharge_row_present": 366,
+        "common_rain_available": 366,
+        "eligible_common_2004": 365,
+        "eligible_with_shift_2004": 365,
+        "available_daymet_precip_mm": 366,
+        "available_pardig_right_mm": 366,
+        "available_pardig_trapezoid_mm": 366,
+        "available_pardig_local_standard_mm": 366,
+        "available_discharge_ft3_s": 366,
+        "available_next_day_targets_within_2004": 365
+      },
+      "missing_dates_by_source": {
+        "daymet_precip_mm": [],
+        "pardig_right_mm": [],
+        "pardig_trapezoid_mm": [],
+        "pardig_local_standard_mm": [],
+        "discharge_ft3_s": [],
+        "target_discharge_ft3_s_within_2004": []
+      },
+      "duplicate_daily_keys": 0,
+      "target_qc_on_common_pairs": {
+        "A": 365
+      },
+      "boundary_and_leap_checks": {
+        "2003_to_2004": {
+          "predictor_date_label": "2003-12-31",
+          "target_date_label": "2004-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 6.398908242742863,
+          "predictor_pardig_local_standard_mm": 6.774676276736004,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 806.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "2004_to_2005": {
+          "predictor_date_label": "2004-12-31",
+          "target_date_label": "2005-01-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 3.1879958539452953,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 697.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": false
+        },
+        "feb28_to_feb29": {
+          "predictor_date_label": "2004-02-28",
+          "target_date_label": "2004-02-29",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 617.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        },
+        "feb29_to_mar1": {
+          "predictor_date_label": "2004-02-29",
+          "target_date_label": "2004-03-01",
+          "predictor_utc_endpoint_count": 96,
+          "predictor_daymet_present": true,
+          "predictor_pardig_utc_mm": 0.0,
+          "predictor_pardig_local_standard_mm": 0.0,
+          "target_daymet_present": true,
+          "target_discharge_present": true,
+          "target_discharge_qc": "A",
+          "target_discharge_ft3_s": 575.0,
+          "eligible_across_boundary": true,
+          "eligible_in_annual_pairs": true
+        }
+      },
+      "shifted_window_sensitivity": {
+        "common_basin_dates": 365,
+        "excluded_dates": {
+          "2004-12-31": "outside_common_2004_support"
+        },
+        "changed_depth_dates": 175,
+        "utc_total_mm": 1245.6543523087437,
+        "local_standard_total_mm": 1242.758204727652,
+        "mean_absolute_change_mm": 1.6976481606077558,
+        "max_absolute_change_mm": 30.790957057891653,
+        "utc_peak": {
+          "depth_mm": 72.00441859097302,
+          "dates": [
+            "2004-12-10"
+          ]
+        },
+        "local_standard_peak": {
+          "depth_mm": 74.40802988757332,
+          "dates": [
+            "2004-11-24"
+          ]
+        }
+      }
+    }
+  ],
+  "sensitivity": {
+    "common_eligible_basin_days": 1825,
+    "changed_depth_dates": 683,
+    "comparison_tolerance_mm": 1e-09,
+    "mean_absolute_change_mm": 1.1543136556766702,
+    "mean_signed_change_mm": -0.0021184398136482358,
+    "largest_absolute_daily_change": {
+      "gauge_id": "02481510",
+      "date_label": "2004-04-26",
+      "utc_right_mm": 53.535330945069205,
+      "local_standard_right_mm": 2.343272672674426,
+      "local_minus_utc_mm": -51.19205827239478,
+      "exclusion_reason": null
+    },
+    "gauges_with_changed_peak_date": 3
+  },
+  "pilot_reproduction": {
+    "matched_basin_dates": 70
+  },
+  "storage": {
+    "daily_csv_path": "data/processed/stage_03_benchmark_2004.csv",
+    "daily_csv_bytes": 455681,
+    "daily_csv_sha256": "9f1d829ab48222b3c6ea82e16fedac3480d4b58c49505ba06323ddc6cc68b246",
+    "checkpoint_directory": "data/interim/stage_03_benchmark_2004/9aa415b570a35b99a3dd22a26b7c1ef3f652d5b600154586b9706b8154d3ae43",
+    "checkpoint_bytes": 1749809,
+    "manifest_bytes": 9841
+  },
+  "wall_seconds": 14.794
+}

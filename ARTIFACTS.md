@@ -2,7 +2,7 @@
 
 | Artifact | Location | Version or verification |
 | --- | --- | --- |
-| Research and path configuration | configs/project.yaml | Framework 3.0, initial Stage 00 settings |
+| Research and path configuration | configs/project.yaml | Framework 3.0 with Stage 03 retrospective scope and nominal label lead |
 | Stage 00 inspection record | PROJECT_STATE.md | Local workspace and directory inspection |
 | Two-way Drive sync record | PROJECT_STATE.md | Both directions verified on 2026-12-01 |
 | Colab startup procedure | notebooks/colab_startup.py and README.md | Passed in Colab on 2026-12-01 |
@@ -37,5 +37,22 @@
 | Stage 03 extraction sizing | docs/stage_02_feasibility.md, Section 02.8 | Pilot measurements, size scenarios, and restart plan recorded. All larger scenarios are estimates. |
 | Stage 02 Master Chat handoff | docs/stage_02_feasibility.md, Stage 02 Master Chat handoff | Stage 02 closed conditionally with Master Chat approval. Gate A pending. |
 | Stage 02A timing audit | docs/stage_02_timing_audit.md | Timing evidence, cutoff examples, four scientific options and recommendation ready for Master Chat review. |
+| Stage 03 daily alignment contract | docs/stage_03_daily_alignment.md | Published-label baseline, cached raw audit and shifted-window sensitivity passed. The source timing limits and test results are documented. |
+| Stage 03 first alignment check | notebooks/colab_stage_03_alignment_check.py and outputs/tables/stage_03_alignment_check.json | Colab passed all 140 endpoint checks. The Mac matched the saved report and rechecked all three input hashes. |
+| Stage 03 cached raw pilot audit | notebooks/colab_stage_03_pilot_raw_audit.py and outputs/tables/stage_03_pilot_raw_audit.json | Colab reproduced all 140 rows without archive downloads. The Mac checked the synced result, alignment receipt and all 24 cached file digests. |
+| Stage 03 daily-window sensitivity | notebooks/colab_stage_03_window_sensitivity.py and outputs/tables/stage_03_window_sensitivity.json | Colab compared 130 common basin-days and found 54 changes above tolerance. The Mac verified the synced counts and the 10.05 mm maximum change. |
+| Stage 03 reusable pilot processing | src/data/pilot_processing.py and tests/test_pilot_processing.py | All ten known-result tests passed locally for integration, spatial weights, date joins and quality checks. |
+| Stage 03 processing verification | notebooks/colab_stage_03_processing_check.py and outputs/tables/stage_03_processing_check.json | Colab passed ten tests and matched all three reference reports in 5.203 s. The Mac verified the three reference hashes. |
+| Stage 03 pilot review and extraction proposal | docs/stage_03_pilot_review.md | Task 03.4 complete. Measured pilot resources, scale estimates, restart and QC plan, and the approval request for a cached 2004 benchmark. |
+| Stage 03 cache-only 2004 benchmark | notebooks/colab_stage_03_benchmark_2004.py, tests/test_benchmark_2004.py, and docs/stage_03_benchmark_2004.md | Colab passed with zero archive downloads. The benchmark review records coverage, boundary sensitivity, measured resources and the Master Chat handoff. |
+| Stage 03 benchmark QC and resume evidence | outputs/tables/stage_03_benchmark_2004.json and manifest-keyed checkpoints under data/interim/stage_03_benchmark_2004/ | Mac verified the manifest and matched all five checkpoint payloads to the resume and independent rebuild receipts. |
+| Stage 03 benchmark daily table | data/processed/stage_03_benchmark_2004.csv | Mac verified the checksum, all 1,830 daily keys, exact successor-date targets, and 1,825 common annual pairs. |
+| Stage 03 bounded rainfall tile inventory | docs/stage_03_tile_inventory.md and outputs/tables/stage_03_tile_inventory.json | All 14 rainfall objects verified in cache. Provider metadata verified nine missing time-object sizes. Two requested objects total 129,335 bytes. Archive payload retrieved was zero. |
+| Stage 03 approved July 2000 test batch | notebooks/colab_stage_03_test_batch_2000.py, tests/test_stage_03_test_batch_2000.py, and docs/stage_03_test_batch_2000.md | Colab passed all 15 expected rows and exact next-day pairs. The review records measured costs, transfer integrity and the wider extraction proposal. |
+| Stage 03 July 2000 QC and transfer evidence | outputs/tables/stage_03_test_batch_2000.json and data/interim/stage_03_test_batch_2000/transfer_ledger.json | Mac verified both provider generations and three checksums, contiguous byte ranges and the 129,335-byte cumulative cap. |
+| Stage 03 July 2000 daily table | data/processed/stage_03_test_batch_2000.csv | Mac verified all 15 daily keys, original Daymet values and exact successor-date discharge joins. |
+| Stage 03 full-month July 2000 benchmark | notebooks/colab_stage_03_monthly_2000.py, tests/test_stage_03_monthly_2000.py, and docs/stage_03_monthly_2000.md | Colab passed 155 expected basin-days. The review records pair counts, window sensitivity, resource measurements and the cache-only annual proposal. |
+| Stage 03 July monthly QC and restart evidence | outputs/tables/stage_03_monthly_2000.json and manifest-keyed checkpoints under data/interim/stage_03_monthly_2000/ | Mac verified the scope manifest, five gauge checkpoint digests and the independent rebuild match. |
+| Stage 03 July monthly daily table | data/processed/stage_03_monthly_2000.csv | Mac verified the checksum, 155 daily keys, 150 within-July pairs and five July-to-August pairs against checkpoints and cached CAMELS sources. |
 
 The comparison artifacts use development catchments. Modeling and final evaluation await later stages.

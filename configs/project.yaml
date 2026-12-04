@@ -1,16 +1,22 @@
 project: HydroShift-US
 framework_version: "3.0"
+research_title: "HydroShift-US: Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction, High-Flow Reliability, and Spatial Generalization."
 paths:
   camels_raw: data/raw/camels
   pardig_raw: data/raw/pardig
+  interim: data/interim
   processed: data/processed
   splits: data/splits
   experiments: experiments
   models: models
   outputs: outputs
 forecast:
+  mode: retrospective
+  time_basis: nominal_calendar_labels
+  issue_time_verified: false
   target: observed_streamflow_depth
   units: mm/day
+  # These offsets refer to calendar labels. The issue label is t.
   lead_days: 1
   last_weather_day_relative_to_issue: 0
 design:
