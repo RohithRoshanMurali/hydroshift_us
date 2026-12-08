@@ -1,0 +1,123 @@
+{
+  "authoritative_daily": {
+    "bytes": 49183682,
+    "path": "data/processed/stage_03_development_1999_2014.csv",
+    "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+  },
+  "comparison_input_schema": {
+    "approved_for_model_families": [
+      "XGBoost",
+      "regional PyTorch LSTM"
+    ],
+    "by_precipitation_source": {
+      "Daymet": [
+        "daymet_precip_mm",
+        "daymet_srad_w_m2",
+        "daymet_tmax_c",
+        "daymet_tmin_c",
+        "daymet_vp_pa",
+        "elev_mean",
+        "slope_mean"
+      ],
+      "PARDIG-LR": [
+        "pardig_right_mm",
+        "daymet_srad_w_m2",
+        "daymet_tmax_c",
+        "daymet_tmin_c",
+        "daymet_vp_pa",
+        "elev_mean",
+        "slope_mean"
+      ]
+    },
+    "metadata_only": [
+      "gauge_id",
+      "date_label",
+      "group_id",
+      "geometry",
+      "stratum"
+    ],
+    "preprocessing_fitted": false,
+    "target": "target_flow_depth_mm_day"
+  },
+  "derived_daily": {
+    "added_fields_in_order": [
+      "elev_mean",
+      "slope_mean"
+    ],
+    "bytes": 51988823,
+    "join": "many daily rows to exactly one static row per gauge",
+    "key": [
+      "gauge_id",
+      "date_label"
+    ],
+    "path": "data/processed/stage_03_development_1999_2014_static_v1.csv",
+    "preserved_daily_field_values": true,
+    "rows": 175320,
+    "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+  },
+  "final_qc_path": "outputs/tables/stage_03_final_integrity.json",
+  "modelling_eligibility": {
+    "candidate_gauges": 27,
+    "held_source_eligible_pairs": 17455,
+    "holds_applied_to_daily_eligibility_fields": false,
+    "manifest_path": "outputs/tables/stage_03_modelling_eligibility_v1.csv",
+    "pairs_after_provisional_holds_before_folds_or_history_filters": 154834,
+    "provisional_primary_hold_gauges": [
+      "10166430",
+      "05057200",
+      "14137000"
+    ]
+  },
+  "period": [
+    "1999-01-01",
+    "2014-12-31"
+  ],
+  "shared_input_sha256_by_arm": {
+    "Daymet": "f900b0c38f638081d83129a4d29a0f4524047d4d73a70a2b82f689abc798b39a",
+    "PARDIG-LR": "f900b0c38f638081d83129a4d29a0f4524047d4d73a70a2b82f689abc798b39a"
+  },
+  "source_eligible_pairs": 172289,
+  "static_provenance_limits": [
+    "Original terrain DEM acquisition dates and resolution unresolved",
+    "Upstream vertical datum and slope operator unresolved",
+    "Verified distributed values and units, with footprint support limits"
+  ],
+  "static_source": {
+    "bytes": 38677,
+    "header": [
+      "gauge_id",
+      "gauge_lat",
+      "gauge_lon",
+      "elev_mean",
+      "slope_mean",
+      "area_gages2",
+      "area_geospa_fabric"
+    ],
+    "matched_development_keys": 30,
+    "md5": "0f6267838c40b1507b64582433bc0b8e",
+    "path": "data/raw/camels/camels_attributes_v2.0/camels_topo.txt",
+    "receipt_sha256": "fa5e91e70f532172f3611abda423b42ac59a702bc7e2ea3f3fe3247afe713239",
+    "release": "CAMELS attributes v2.0",
+    "sha256": "b64ca9923bcaccf21dde33137903797919e8d6732edd7849f8534e0ddcbec8e8",
+    "source_doi": "10.5065/D6G73C3Q",
+    "source_record": 15529996,
+    "source_rows": 671,
+    "unique_source_ids": 671
+  },
+  "static_table": {
+    "columns_in_order": [
+      "gauge_id",
+      "elev_mean",
+      "slope_mean"
+    ],
+    "path": "data/processed/stage_03_development_static_v1.csv",
+    "rows": 30,
+    "schema": {
+      "elev_mean": "m above sea level",
+      "gauge_id": "eight-character USGS text key",
+      "slope_mean": "m/km"
+    },
+    "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+  },
+  "version": "v1"
+}

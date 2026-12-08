@@ -1,0 +1,31 @@
+gauge_id,group_id,stratum,dataset_membership,spatial_support_status,spatial_support_hold_reason,area_definition_disagreement_over_10_percent,archived_station_area_differs_from_gages2,source_eligible_pairs,source_missing_targets,pairs_after_provisional_hold_only
+02108000,camels_02108000,humid_lowland,retained_development,candidate_pending_stage04_review,,False,False,5751,92,5751
+02300700,camels_02300700,humid_lowland,retained_development,candidate_pending_stage04_review,,True,False,5752,91,5752
+02465493,camels_02465493,humid_lowland,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+02481510,camels_02481510,humid_lowland,retained_development,candidate_pending_stage04_review,,False,False,5758,85,5758
+03049800,camels_03049800,continental_or_mixed,retained_development,candidate_pending_stage04_review,,False,False,5780,63,5780
+03237280,camels_03237280,humid_lowland,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+05057200,camels_05057200,semi_arid,retained_development,provisional_primary_hold,"Archived footprint and station area agree closely, while the Daymet header is much smaller.",False,False,5780,63,0
+06154410,camels_06154410,semi_arid,retained_development,candidate_pending_stage04_review,,True,False,3925,1918,3925
+06191500,camels_06188000,snow_dominated_mountain,retained_development,candidate_pending_stage04_review,,False,False,5751,92,5751
+06623800,camels_06623800,snow_dominated_mountain,retained_development,candidate_pending_stage04_review,,False,False,5751,92,5751
+07346045,camels_07346045,humid_lowland,retained_development,candidate_pending_stage04_review,,False,False,5778,65,5778
+08198500,camels_08198500,continental_or_mixed,retained_development,candidate_pending_stage04_review,,False,False,5774,69,5774
+08271000,camels_08271000,snow_dominated_mountain,retained_development,candidate_pending_stage04_review,,False,False,5814,29,5814
+09306242,camels_09306242,continental_or_mixed,retained_development,candidate_pending_stage04_review,,False,False,5816,27,5816
+09447800,camels_09447800,semi_arid,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+10166430,camels_10166430,semi_arid,retained_development,provisional_primary_hold,Large difference between the archived Fabric footprint and the station area and Daymet header.,True,False,5843,0,0
+10258000,camels_10258000,semi_arid,retained_development,candidate_pending_stage04_review,,True,False,5843,0,5843
+11180500,camels_11180500,semi_arid,retained_development,candidate_pending_stage04_review,,True,False,5843,0,5843
+11237500,camels_11237500,snow_dominated_mountain,retained_development,candidate_pending_stage04_review,,False,False,5751,92,5751
+11299600,camels_11299600,continental_or_mixed,retained_development,candidate_pending_stage04_review,,True,False,5843,0,5843
+11473900,camels_11473900,continental_or_mixed,retained_development,candidate_pending_stage04_review,,False,False,5780,63,5780
+11476600,camels_11476600,wet_maritime,retained_development,candidate_pending_stage04_review,,False,False,5760,83,5760
+11528700,camels_11528700,wet_maritime,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+12043000,camels_12043000,wet_maritime,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+12073500,camels_12073500,wet_maritime,retained_development,candidate_pending_stage04_review,,False,False,5805,38,5805
+12114500,camels_12114500,continental_or_mixed,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+12147600,camels_12147600,wet_maritime,retained_development,candidate_pending_stage04_review,,True,False,5843,0,5843
+12178100,camels_12178100,snow_dominated_mountain,retained_development,candidate_pending_stage04_review,,False,False,5843,0,5843
+12189500,camels_12186000,snow_dominated_mountain,retained_development,candidate_pending_stage04_review,,False,False,5815,28,5815
+14137000,camels_14137000,wet_maritime,retained_development,provisional_primary_hold,The published outlet is 331 m outside the accepted PARDIG polygon.,False,False,5832,11,0

@@ -1,0 +1,848 @@
+{
+  "all_671": {
+    "wet_maritime": {
+      "count": 55,
+      "geographic_zone_counts": {
+        "pacific_west": 55
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          8.07,
+          1982.54
+        ],
+        "elev_mean": [
+          42.92,
+          1068.4
+        ],
+        "p_mean": [
+          3.52790691307324,
+          8.93688569472964
+        ],
+        "frac_snow": [
+          0.0016368255310898,
+          0.34634843938274
+        ],
+        "p_seasonality": [
+          -1.19372980931363,
+          -0.6247650645752
+        ],
+        "low_prec_freq": [
+          169.9,
+          279.45
+        ],
+        "gauge_lat": [
+          40.01405,
+          48.26149
+        ],
+        "gauge_lon": [
+          -124.39299,
+          -121.60011
+        ]
+      }
+    },
+    "snow_dominated_mountain": {
+      "count": 85,
+      "geographic_zone_counts": {
+        "intermountain_north": 70,
+        "intermountain_south": 3,
+        "pacific_west": 12
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          4.1,
+          14270.76
+        ],
+        "elev_mean": [
+          1206.01,
+          3571.18
+        ],
+        "p_mean": [
+          1.32029979466119,
+          7.27449555099247
+        ],
+        "frac_snow": [
+          0.455800484484002,
+          0.90632692590849
+        ],
+        "p_seasonality": [
+          -1.19968783347657,
+          0.324674516842352
+        ],
+        "low_prec_freq": [
+          175.8,
+          307.6
+        ],
+        "gauge_lat": [
+          35.77725,
+          48.82292
+        ],
+        "gauge_lon": [
+          -123.13268,
+          -105.53084
+        ]
+      }
+    },
+    "semi_arid": {
+      "count": 89,
+      "geographic_zone_counts": {
+        "central_plains": 40,
+        "intermountain_north": 13,
+        "intermountain_south": 27,
+        "pacific_west": 9
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          17.99,
+          25817.78
+        ],
+        "elev_mean": [
+          47.25,
+          2675.36
+        ],
+        "p_mean": [
+          0.644565366187543,
+          1.97581245722108
+        ],
+        "frac_snow": [
+          0.0,
+          0.343337176611808
+        ],
+        "p_seasonality": [
+          -1.41450490842628,
+          0.922018963591716
+        ],
+        "low_prec_freq": [
+          270.4,
+          348.7
+        ],
+        "gauge_lat": [
+          27.96501,
+          48.58889
+        ],
+        "gauge_lon": [
+          -122.05441,
+          -96.24478
+        ]
+      }
+    },
+    "humid_lowland": {
+      "count": 70,
+      "geographic_zone_counts": {
+        "atlantic_east": 2,
+        "central_east_south": 45,
+        "central_east_north": 4,
+        "central_plains": 19
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          15.84,
+          5915.63
+        ],
+        "elev_mean": [
+          21.75,
+          249.83
+        ],
+        "p_mean": [
+          3.40909787816564,
+          4.79164271047228
+        ],
+        "frac_snow": [
+          0.0,
+          0.0847306381238598
+        ],
+        "p_seasonality": [
+          -0.237572989257509,
+          0.824779155032658
+        ],
+        "low_prec_freq": [
+          238.85,
+          279.35
+        ],
+        "gauge_lat": [
+          27.052,
+          38.87811
+        ],
+        "gauge_lon": [
+          -95.12438,
+          -77.46139
+        ]
+      }
+    },
+    "continental_or_mixed": {
+      "count": 372,
+      "geographic_zone_counts": {
+        "atlantic_east": 84,
+        "central_east_north": 104,
+        "central_east_south": 55,
+        "central_plains": 95,
+        "intermountain_north": 10,
+        "intermountain_south": 4,
+        "pacific_west": 20
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          6.1,
+          8267.52
+        ],
+        "elev_mean": [
+          10.21,
+          2965.23
+        ],
+        "p_mean": [
+          1.26844353182752,
+          7.24188090349076
+        ],
+        "frac_snow": [
+          0.000200356879334815,
+          0.464485512558355
+        ],
+        "p_seasonality": [
+          -1.43546089515177,
+          0.76006319319503
+        ],
+        "low_prec_freq": [
+          178.65,
+          328.1
+        ],
+        "gauge_lat": [
+          28.29195,
+          48.39578
+        ],
+        "gauge_lon": [
+          -123.73779,
+          -67.93524
+        ]
+      }
+    }
+  },
+  "development": {
+    "wet_maritime": {
+      "count": 6,
+      "geographic_zone_counts": {
+        "pacific_west": 6
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          15.82,
+          1982.54
+        ],
+        "elev_mean": [
+          42.92,
+          1067.53
+        ],
+        "p_mean": [
+          3.70608213552361,
+          8.79244216290212
+        ],
+        "frac_snow": [
+          0.0120106292964887,
+          0.324496374801996
+        ],
+        "p_seasonality": [
+          -1.18265333743477,
+          -0.634123619760848
+        ],
+        "low_prec_freq": [
+          172.1,
+          264.95
+        ],
+        "gauge_lat": [
+          40.35125,
+          47.96008
+        ],
+        "gauge_lon": [
+          -124.39299,
+          -121.60011
+        ]
+      }
+    },
+    "snow_dominated_mountain": {
+      "count": 6,
+      "geographic_zone_counts": {
+        "intermountain_north": 3,
+        "intermountain_south": 1,
+        "pacific_west": 2
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          46.39,
+          6808.28
+        ],
+        "elev_mean": [
+          1206.01,
+          2970.51
+        ],
+        "p_mean": [
+          1.69404791238877,
+          6.09532238193018
+        ],
+        "frac_snow": [
+          0.457875714546575,
+          0.753935609059572
+        ],
+        "p_seasonality": [
+          -1.19968783347657,
+          0.296087224205708
+        ],
+        "low_prec_freq": [
+          175.8,
+          302.9
+        ],
+        "gauge_lat": [
+          36.50836,
+          48.65596
+        ],
+        "gauge_lon": [
+          -121.56846,
+          -105.53084
+        ]
+      }
+    },
+    "semi_arid": {
+      "count": 6,
+      "geographic_zone_counts": {
+        "central_plains": 1,
+        "intermountain_north": 2,
+        "intermountain_south": 2,
+        "pacific_west": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          27.03,
+          2534.49
+        ],
+        "elev_mean": [
+          47.25,
+          1578.7
+        ],
+        "p_mean": [
+          1.0724257357974,
+          1.48830663928816
+        ],
+        "frac_snow": [
+          0.0,
+          0.225310323036878
+        ],
+        "p_seasonality": [
+          -1.33327897665893,
+          0.916413868842179
+        ],
+        "low_prec_freq": [
+          278.95,
+          341.5
+        ],
+        "gauge_lat": [
+          32.95562,
+          47.9661
+        ],
+        "gauge_lon": [
+          -122.02385,
+          -98.12482
+        ]
+      }
+    },
+    "humid_lowland": {
+      "count": 6,
+      "geographic_zone_counts": {
+        "atlantic_east": 1,
+        "central_east_south": 3,
+        "central_east_north": 1,
+        "central_plains": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          33.22,
+          1550.74
+        ],
+        "elev_mean": [
+          25.46,
+          248.51
+        ],
+        "p_mean": [
+          3.52835318275154,
+          4.62082546201232
+        ],
+        "frac_snow": [
+          0.0,
+          0.0847306381238598
+        ],
+        "p_seasonality": [
+          -0.139368466372467,
+          0.724640389749514
+        ],
+        "low_prec_freq": [
+          238.85,
+          277.0
+        ],
+        "gauge_lat": [
+          27.79197,
+          38.64369
+        ],
+        "gauge_lon": [
+          -94.35742,
+          -77.83222
+        ]
+      }
+    },
+    "continental_or_mixed": {
+      "count": 6,
+      "geographic_zone_counts": {
+        "central_east_north": 1,
+        "central_plains": 1,
+        "intermountain_north": 1,
+        "pacific_west": 3
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          16.0,
+          1930.41
+        ],
+        "elev_mean": [
+          296.6,
+          2245.09
+        ],
+        "p_mean": [
+          1.26844353182752,
+          7.24188090349076
+        ],
+        "frac_snow": [
+          0.000277967133695573,
+          0.40651703888364
+        ],
+        "p_seasonality": [
+          -1.23057444747983,
+          0.36854225826777
+        ],
+        "low_prec_freq": [
+          191.95,
+          306.75
+        ],
+        "gauge_lat": [
+          29.31431,
+          47.34205
+        ],
+        "gauge_lon": [
+          -123.32529,
+          -79.93811
+        ]
+      }
+    }
+  },
+  "protected_metadata_candidates": {
+    "wet_maritime": {
+      "count": 38,
+      "geographic_zone_counts": {
+        "pacific_west": 38
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          8.07,
+          1590.16
+        ],
+        "elev_mean": [
+          149.3,
+          1068.4
+        ],
+        "p_mean": [
+          3.65558384668036,
+          8.93688569472964
+        ],
+        "frac_snow": [
+          0.0016368255310898,
+          0.34634843938274
+        ],
+        "p_seasonality": [
+          -1.19372980931363,
+          -0.6247650645752
+        ],
+        "low_prec_freq": [
+          170.35,
+          271.5
+        ],
+        "gauge_lat": [
+          40.28431,
+          47.80675
+        ],
+        "gauge_lon": [
+          -124.31575,
+          -121.64788
+        ]
+      }
+    },
+    "snow_dominated_mountain": {
+      "count": 68,
+      "geographic_zone_counts": {
+        "intermountain_north": 56,
+        "intermountain_south": 2,
+        "pacific_west": 10
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          4.1,
+          3354.61
+        ],
+        "elev_mean": [
+          1263.46,
+          3571.18
+        ],
+        "p_mean": [
+          1.32029979466119,
+          7.27449555099247
+        ],
+        "frac_snow": [
+          0.466213354634129,
+          0.902963679881608
+        ],
+        "p_seasonality": [
+          -1.15782138038118,
+          0.324674516842352
+        ],
+        "low_prec_freq": [
+          183.75,
+          307.55
+        ],
+        "gauge_lat": [
+          35.77725,
+          48.82292
+        ],
+        "gauge_lon": [
+          -123.13268,
+          -105.5564
+        ]
+      }
+    },
+    "semi_arid": {
+      "count": 36,
+      "geographic_zone_counts": {
+        "central_plains": 10,
+        "intermountain_north": 5,
+        "intermountain_south": 18,
+        "pacific_west": 3
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          17.99,
+          2263.93
+        ],
+        "elev_mean": [
+          130.05,
+          2675.36
+        ],
+        "p_mean": [
+          0.657341546885695,
+          1.97581245722108
+        ],
+        "frac_snow": [
+          0.0,
+          0.343337176611808
+        ],
+        "p_seasonality": [
+          -1.41450490842628,
+          0.835102017131009
+        ],
+        "low_prec_freq": [
+          270.4,
+          348.7
+        ],
+        "gauge_lat": [
+          29.42857,
+          48.13834
+        ],
+        "gauge_lon": [
+          -122.05441,
+          -96.48756
+        ]
+      }
+    },
+    "humid_lowland": {
+      "count": 44,
+      "geographic_zone_counts": {
+        "central_east_south": 31,
+        "central_east_north": 2,
+        "central_plains": 11
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          15.84,
+          5915.63
+        ],
+        "elev_mean": [
+          22.79,
+          249.83
+        ],
+        "p_mean": [
+          3.40909787816564,
+          4.79164271047228
+        ],
+        "frac_snow": [
+          0.0,
+          0.0673686532615331
+        ],
+        "p_seasonality": [
+          -0.237572989257509,
+          0.773908009142567
+        ],
+        "low_prec_freq": [
+          248.9,
+          279.35
+        ],
+        "gauge_lat": [
+          27.34366,
+          38.87811
+        ],
+        "gauge_lon": [
+          -95.12438,
+          -81.48938
+        ]
+      }
+    },
+    "continental_or_mixed": {
+      "count": 271,
+      "geographic_zone_counts": {
+        "atlantic_east": 66,
+        "central_east_north": 69,
+        "central_east_south": 51,
+        "central_plains": 60,
+        "intermountain_north": 6,
+        "intermountain_south": 4,
+        "pacific_west": 15
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          6.1,
+          4026.17
+        ],
+        "elev_mean": [
+          10.21,
+          2965.23
+        ],
+        "p_mean": [
+          1.35045995893224,
+          7.0616386036961
+        ],
+        "frac_snow": [
+          0.000200356879334815,
+          0.464485512558355
+        ],
+        "p_seasonality": [
+          -1.43546089515177,
+          0.727605612968709
+        ],
+        "low_prec_freq": [
+          185.15,
+          328.1
+        ],
+        "gauge_lat": [
+          28.89138,
+          47.82966
+        ],
+        "gauge_lon": [
+          -123.73779,
+          -69.9551
+        ]
+      }
+    }
+  },
+  "trial": {
+    "wet_maritime": {
+      "count": 1,
+      "geographic_zone_counts": {
+        "pacific_west": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          1982.54,
+          1982.54
+        ],
+        "elev_mean": [
+          1019.07,
+          1019.07
+        ],
+        "p_mean": [
+          3.70608213552361,
+          3.70608213552361
+        ],
+        "frac_snow": [
+          0.271305322327506,
+          0.271305322327506
+        ],
+        "p_seasonality": [
+          -1.15290179155976,
+          -1.15290179155976
+        ],
+        "low_prec_freq": [
+          264.95,
+          264.95
+        ],
+        "gauge_lat": [
+          40.64986,
+          40.64986
+        ],
+        "gauge_lon": [
+          -123.4942,
+          -123.4942
+        ]
+      }
+    },
+    "snow_dominated_mountain": {
+      "count": 1,
+      "geographic_zone_counts": {
+        "intermountain_south": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          46.39,
+          46.39
+        ],
+        "elev_mean": [
+          2722.86,
+          2722.86
+        ],
+        "p_mean": [
+          1.69404791238877,
+          1.69404791238877
+        ],
+        "frac_snow": [
+          0.48400245009705,
+          0.48400245009705
+        ],
+        "p_seasonality": [
+          0.296087224205708,
+          0.296087224205708
+        ],
+        "low_prec_freq": [
+          287.5,
+          287.5
+        ],
+        "gauge_lat": [
+          36.50836,
+          36.50836
+        ],
+        "gauge_lon": [
+          -105.53084,
+          -105.53084
+        ]
+      }
+    },
+    "semi_arid": {
+      "count": 1,
+      "geographic_zone_counts": {
+        "pacific_west": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          27.03,
+          27.03
+        ],
+        "elev_mean": [
+          47.25,
+          47.25
+        ],
+        "p_mean": [
+          1.48830663928816,
+          1.48830663928816
+        ],
+        "frac_snow": [
+          0.0,
+          0.0
+        ],
+        "p_seasonality": [
+          -1.29420218762986,
+          -1.29420218762986
+        ],
+        "low_prec_freq": [
+          304.3,
+          304.3
+        ],
+        "gauge_lat": [
+          37.60605,
+          37.60605
+        ],
+        "gauge_lon": [
+          -122.02385,
+          -122.02385
+        ]
+      }
+    },
+    "humid_lowland": {
+      "count": 1,
+      "geographic_zone_counts": {
+        "central_east_north": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          33.22,
+          33.22
+        ],
+        "elev_mean": [
+          248.51,
+          248.51
+        ],
+        "p_mean": [
+          3.52835318275154,
+          3.52835318275154
+        ],
+        "frac_snow": [
+          0.0847306381238598,
+          0.0847306381238598
+        ],
+        "p_seasonality": [
+          0.046001063387718,
+          0.046001063387718
+        ],
+        "low_prec_freq": [
+          238.85,
+          238.85
+        ],
+        "gauge_lat": [
+          38.64369,
+          38.64369
+        ],
+        "gauge_lon": [
+          -83.21574,
+          -83.21574
+        ]
+      }
+    },
+    "continental_or_mixed": {
+      "count": 1,
+      "geographic_zone_counts": {
+        "pacific_west": 1
+      },
+      "ranges": {
+        "area_geospa_fabric": [
+          1930.41,
+          1930.41
+        ],
+        "elev_mean": [
+          1037.85,
+          1037.85
+        ],
+        "p_mean": [
+          3.6535537303217,
+          3.6535537303217
+        ],
+        "frac_snow": [
+          0.262478357358648,
+          0.262478357358648
+        ],
+        "p_seasonality": [
+          -1.23057444747983,
+          -1.23057444747983
+        ],
+        "low_prec_freq": [
+          277.05,
+          277.05
+        ],
+        "gauge_lat": [
+          39.70627,
+          39.70627
+        ],
+        "gauge_lon": [
+          -123.32529,
+          -123.32529
+        ]
+      }
+    }
+  }
+}

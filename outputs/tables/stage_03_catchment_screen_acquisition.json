@@ -1,0 +1,1418 @@
+{
+  "development_gauges": [
+    "02108000",
+    "02300700",
+    "02465493",
+    "02481510",
+    "03049800",
+    "03237280",
+    "05057200",
+    "06154410",
+    "06191500",
+    "06623800",
+    "07346045",
+    "08198500",
+    "08271000",
+    "09306242",
+    "09447800",
+    "10166430",
+    "10258000",
+    "11180500",
+    "11237500",
+    "11299600",
+    "11473900",
+    "11476600",
+    "11528700",
+    "12043000",
+    "12073500",
+    "12114500",
+    "12147600",
+    "12178100",
+    "12189500",
+    "14137000"
+  ],
+  "additions": [
+    "02108000",
+    "02300700",
+    "02465493",
+    "03237280",
+    "05057200",
+    "06154410",
+    "06191500",
+    "07346045",
+    "08198500",
+    "08271000",
+    "09306242",
+    "10166430",
+    "10258000",
+    "11180500",
+    "11237500",
+    "11299600",
+    "11473900",
+    "11476600",
+    "11528700",
+    "12073500",
+    "12114500",
+    "12147600",
+    "12178100",
+    "12189500",
+    "14137000"
+  ],
+  "rainfall_objects": [
+    {
+      "key": "precipitation/c/0/235/555",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/235/555",
+      "head_utc": "2026-12-08T10:38:35.152941+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778794418434",
+      "compressed_bytes": 4924479,
+      "md5_base64": "3Vl1kSN0ox4mEORN7n0mNg==",
+      "crc32c_base64": "2bPwTw==",
+      "gauge_ids": [
+        "02300700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/238/521",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/238/521",
+      "head_utc": "2026-12-08T10:38:35.153546+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778507168434",
+      "compressed_bytes": 2416971,
+      "md5_base64": "G6PbbLxbvv/bBtBLwZKRIw==",
+      "crc32c_base64": "b+XWBw==",
+      "gauge_ids": [
+        "08198500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/239/520",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/239/520",
+      "head_utc": "2026-12-08T10:38:35.156557+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778295483386",
+      "compressed_bytes": 2543952,
+      "md5_base64": "oxWqfMbaYs4ZXHFRS/Q/xQ==",
+      "crc32c_base64": "wWfzmA==",
+      "gauge_ids": [
+        "08198500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/239/521",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/239/521",
+      "head_utc": "2026-12-08T10:38:35.158776+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778297621157",
+      "compressed_bytes": 2625985,
+      "md5_base64": "M3u3mWLK3wnrLyeG+sAMHw==",
+      "crc32c_base64": "V3qI9w==",
+      "gauge_ids": [
+        "08198500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/241/540",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/241/540",
+      "status": "verified_cached",
+      "compressed_bytes": 5256456,
+      "provider_generation": "1793778738359958",
+      "sha256": "9da2e5ac083949fe83b9881a04743bc5abc9361f6d6e22d1d22efc3d55873caa",
+      "gauge_ids": [
+        "02481510"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/241/541",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/241/541",
+      "status": "verified_cached",
+      "compressed_bytes": 5323762,
+      "provider_generation": "1793778740819504",
+      "sha256": "661485f1b97213f15645709dcb30f074ab9a3f7d214daefdce5bca3ed68b4a3e",
+      "gauge_ids": [
+        "02481510"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/242/540",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/242/540",
+      "status": "verified_cached",
+      "compressed_bytes": 5213770,
+      "provider_generation": "1793777954372981",
+      "sha256": "2265b0ecfaffb4076764720fc5c6e05a94f04d610cfa74b5fa8032fb6aaacaef",
+      "gauge_ids": [
+        "02481510"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/242/541",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/242/541",
+      "status": "verified_cached",
+      "compressed_bytes": 5242522,
+      "provider_generation": "1793777956127298",
+      "sha256": "2dfb24ee600b87aaa1a3f65c814b132f23aa922b04db322e8a95ecd9e72548bb",
+      "gauge_ids": [
+        "02481510"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/245/501",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/501",
+      "status": "verified_cached",
+      "compressed_bytes": 2504810,
+      "provider_generation": "1793778234382373",
+      "sha256": "4a17d49a96eb41537fc081e0160045a0e47e653f491b285ff4bd3c493dd137aa",
+      "gauge_ids": [
+        "09447800"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/245/530",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/530",
+      "head_utc": "2026-12-08T10:38:35.162321+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779039345135",
+      "compressed_bytes": 4356370,
+      "md5_base64": "ge1jgAPfSbvnOEci4AL9YA==",
+      "crc32c_base64": "Gg5u5w==",
+      "gauge_ids": [
+        "07346045"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/245/531",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/531",
+      "head_utc": "2026-12-08T10:38:35.165295+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779041690759",
+      "compressed_bytes": 4453085,
+      "md5_base64": "vKvkP5JTrJOmICnK+j9RvA==",
+      "crc32c_base64": "o/Mo+g==",
+      "gauge_ids": [
+        "07346045"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/245/545",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/545",
+      "head_utc": "2026-12-08T10:38:35.346676+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778740855397",
+      "compressed_bytes": 5068866,
+      "md5_base64": "xdFc6W9hIMNv7ed8qN2uOw==",
+      "crc32c_base64": "154QtQ==",
+      "gauge_ids": [
+        "02465493"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/246/500",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/500",
+      "status": "verified_cached",
+      "compressed_bytes": 2948755,
+      "provider_generation": "1793778259106032",
+      "sha256": "fc58bed8840fd6eebf6199733c82a863a24ed0340e9727e9ddf581001ae1dd24",
+      "gauge_ids": [
+        "09447800"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/246/501",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/501",
+      "status": "verified_cached",
+      "compressed_bytes": 3083602,
+      "provider_generation": "1793778264471325",
+      "sha256": "60aa218e37e06d291fa5310b9bc7a20ce33e59fb2d6c9bafe4d34125e9da00a6",
+      "gauge_ids": [
+        "09447800"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/246/530",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/530",
+      "head_utc": "2026-12-08T10:38:35.385957+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778864780418",
+      "compressed_bytes": 4410932,
+      "md5_base64": "ljy5e4FfmSXcKQpCYCzghg==",
+      "crc32c_base64": "IERuSA==",
+      "gauge_ids": [
+        "07346045"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/246/531",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/531",
+      "head_utc": "2026-12-08T10:38:35.390753+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778866515307",
+      "compressed_bytes": 4563295,
+      "md5_base64": "Yc2tgtTX2ShirQBnGrUqdQ==",
+      "crc32c_base64": "smNzCw==",
+      "gauge_ids": [
+        "07346045"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/246/544",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/544",
+      "head_utc": "2026-12-08T10:38:35.394515+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777946015306",
+      "compressed_bytes": 5196040,
+      "md5_base64": "L1XWc7tNyfocRPfCbLnK6Q==",
+      "crc32c_base64": "vpQPRg==",
+      "gauge_ids": [
+        "02465493"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/246/545",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/545",
+      "head_utc": "2026-12-08T10:38:35.444000+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777947929173",
+      "compressed_bytes": 5284335,
+      "md5_base64": "vJdb/AIP3u+AktOfpszu9g==",
+      "crc32c_base64": "ITcJCA==",
+      "gauge_ids": [
+        "02465493"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/247/486",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/247/486",
+      "head_utc": "2026-12-08T10:38:35.452219+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777922829146",
+      "compressed_bytes": 1411721,
+      "md5_base64": "SXi5QcqZYih3YAyhuGTD9w==",
+      "crc32c_base64": "5Jq49g==",
+      "gauge_ids": [
+        "10258000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/247/487",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/247/487",
+      "head_utc": "2026-12-08T10:38:35.492645+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777924987491",
+      "compressed_bytes": 1004176,
+      "md5_base64": "EoqhiDDxjwyBt98aeRgqHA==",
+      "crc32c_base64": "iMCLxA==",
+      "gauge_ids": [
+        "10258000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/249/563",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/249/563",
+      "head_utc": "2026-12-08T10:38:35.518670+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778938659308",
+      "compressed_bytes": 5279017,
+      "md5_base64": "rdTebwV4edcrTEzikYYpPg==",
+      "crc32c_base64": "DF4d0A==",
+      "gauge_ids": [
+        "02108000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/249/564",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/249/564",
+      "head_utc": "2026-12-08T10:38:35.574208+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778192944542",
+      "compressed_bytes": 5530004,
+      "md5_base64": "TnmXXOFyk3F46c5TTSx3uQ==",
+      "crc32c_base64": "Ze9CRw==",
+      "gauge_ids": [
+        "02108000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/250/563",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/250/563",
+      "head_utc": "2026-12-08T10:38:35.581185+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779061402162",
+      "compressed_bytes": 5252135,
+      "md5_base64": "GfRbUUFW2C8VNxr0O+sxHA==",
+      "crc32c_base64": "UXRNCA==",
+      "gauge_ids": [
+        "02108000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/250/564",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/250/564",
+      "head_utc": "2026-12-08T10:38:35.637833+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777909810891",
+      "compressed_bytes": 5318860,
+      "md5_base64": "hj9NH36ATEExC3iqH82Ijw==",
+      "crc32c_base64": "mUtldg==",
+      "gauge_ids": [
+        "02108000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/253/508",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/253/508",
+      "head_utc": "2026-12-08T10:38:35.685112+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778947898820",
+      "compressed_bytes": 3026891,
+      "md5_base64": "sS7MEhchvaofBB7k3mpcLQ==",
+      "crc32c_base64": "m5TZJA==",
+      "gauge_ids": [
+        "08271000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/253/509",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/253/509",
+      "head_utc": "2026-12-08T10:38:35.718568+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778950862932",
+      "compressed_bytes": 3371708,
+      "md5_base64": "fvjsNRULZPX6Pzp/lzYY0Q==",
+      "crc32c_base64": "gwHnlQ==",
+      "gauge_ids": [
+        "08271000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/254/481",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/254/481",
+      "head_utc": "2026-12-08T10:38:35.726646+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778793042897",
+      "compressed_bytes": 3449279,
+      "md5_base64": "ce1iip4cWuc4UQfaB2MMGg==",
+      "crc32c_base64": "u5cJFg==",
+      "gauge_ids": [
+        "11237500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/255/476",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/255/476",
+      "head_utc": "2026-12-08T10:38:35.783136+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779077219543",
+      "compressed_bytes": 2764269,
+      "md5_base64": "7AqE2EsY5IlE7aRI+6pSCw==",
+      "crc32c_base64": "owRrIw==",
+      "gauge_ids": [
+        "11180500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/256/478",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/256/478",
+      "head_utc": "2026-12-08T10:38:35.794004+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778391056111",
+      "compressed_bytes": 3931366,
+      "md5_base64": "NX2O+WTu7jneAAsbN0WSIw==",
+      "crc32c_base64": "mJ12GA==",
+      "gauge_ids": [
+        "11299600"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/257/553",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/257/553",
+      "head_utc": "2026-12-08T10:38:35.845519+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778187048150",
+      "compressed_bytes": 6317849,
+      "md5_base64": "cKisGIgWlr+ZKQzV1SaVGQ==",
+      "crc32c_base64": "4JiHuw==",
+      "gauge_ids": [
+        "03237280"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/259/473",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/473",
+      "head_utc": "2026-12-08T10:38:35.868032+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778695529884",
+      "compressed_bytes": 4612127,
+      "md5_base64": "uqsORjWpoExucpd56i5ghA==",
+      "crc32c_base64": "+jPLQA==",
+      "gauge_ids": [
+        "11473900"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/259/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/474",
+      "head_utc": "2026-12-08T10:38:35.919572+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778697844788",
+      "compressed_bytes": 3433250,
+      "md5_base64": "HyMNW0vI864mkbdBqVBNAQ==",
+      "crc32c_base64": "GtNyXA==",
+      "gauge_ids": [
+        "11473900"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/259/502",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/502",
+      "head_utc": "2026-12-08T10:38:35.930180+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778765382680",
+      "compressed_bytes": 3189814,
+      "md5_base64": "AT6v9zsIK9JRWhBv3Jz0rQ==",
+      "crc32c_base64": "cNUMNQ==",
+      "gauge_ids": [
+        "09306242"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/259/503",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/503",
+      "head_utc": "2026-12-08T10:38:36.000854+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778768020263",
+      "compressed_bytes": 3522802,
+      "md5_base64": "ij2WRkLzNKNrnawHCbbkXw==",
+      "crc32c_base64": "D5y5Cw==",
+      "gauge_ids": [
+        "09306242"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/471",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/471",
+      "head_utc": "2026-12-08T10:38:36.016516+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778446219516",
+      "compressed_bytes": 5188740,
+      "md5_base64": "13MbKi8UM41YtXubeojyUw==",
+      "crc32c_base64": "n61Cug==",
+      "gauge_ids": [
+        "11476600"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/472",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/472",
+      "head_utc": "2026-12-08T10:38:36.026632+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778448210258",
+      "compressed_bytes": 5455752,
+      "md5_base64": "yHpno4FVwlyTN7rgM+0gxQ==",
+      "crc32c_base64": "uPWDpQ==",
+      "gauge_ids": [
+        "11476600"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/473",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/473",
+      "head_utc": "2026-12-08T10:38:36.060081+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778450493917",
+      "compressed_bytes": 4501118,
+      "md5_base64": "0HiU7YsHErXP73NdEMHKRQ==",
+      "crc32c_base64": "/owB0Q==",
+      "gauge_ids": [
+        "11473900",
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/474",
+      "head_utc": "2026-12-08T10:38:36.086856+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778452308869",
+      "compressed_bytes": 3586029,
+      "md5_base64": "/Z4OPFmaabpd8Aolfaep7w==",
+      "crc32c_base64": "jGpeqQ==",
+      "gauge_ids": [
+        "11473900",
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/494",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/494",
+      "head_utc": "2026-12-08T10:38:36.096522+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778280524250",
+      "compressed_bytes": 2832578,
+      "md5_base64": "f2YPLU7gun8Xc5w5AbfeuQ==",
+      "crc32c_base64": "nBIapA==",
+      "gauge_ids": [
+        "10166430"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/495",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/495",
+      "head_utc": "2026-12-08T10:38:36.222306+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778282354001",
+      "compressed_bytes": 3151474,
+      "md5_base64": "TGMGPUO0GxFFPQocyghMVA==",
+      "crc32c_base64": "ZRjRwg==",
+      "gauge_ids": [
+        "10166430"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/496",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/496",
+      "head_utc": "2026-12-08T10:38:36.260405+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778284218765",
+      "compressed_bytes": 3963729,
+      "md5_base64": "YS37NaFgz9DYB1EyD8SDaw==",
+      "crc32c_base64": "sCnGmQ==",
+      "gauge_ids": [
+        "10166430"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/472",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/472",
+      "head_utc": "2026-12-08T10:38:36.266491+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778487532579",
+      "compressed_bytes": 5779090,
+      "md5_base64": "2GEIomygJ3uA9hcGnvdGrw==",
+      "crc32c_base64": "N4IY3A==",
+      "gauge_ids": [
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/473",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/473",
+      "head_utc": "2026-12-08T10:38:36.294004+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778490710158",
+      "compressed_bytes": 4765627,
+      "md5_base64": "tnxDj9MWVAlJKdSXM6sWhA==",
+      "crc32c_base64": "ViyvRA==",
+      "gauge_ids": [
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/474",
+      "head_utc": "2026-12-08T10:38:36.349066+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778494881371",
+      "compressed_bytes": 4315010,
+      "md5_base64": "SJHCXIHtgquOQ6Q/OyNdTA==",
+      "crc32c_base64": "MIufRg==",
+      "gauge_ids": [
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/494",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/494",
+      "head_utc": "2026-12-08T10:38:36.373872+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778381587971",
+      "compressed_bytes": 3012107,
+      "md5_base64": "7r0lzOtbecF/8qMkTPCCzw==",
+      "crc32c_base64": "vUZI7Q==",
+      "gauge_ids": [
+        "10166430"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/495",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/495",
+      "head_utc": "2026-12-08T10:38:36.383068+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778383377142",
+      "compressed_bytes": 3717831,
+      "md5_base64": "SXmi8J8BQC7MrMvraJrUNA==",
+      "crc32c_base64": "nbNS6Q==",
+      "gauge_ids": [
+        "10166430"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/506",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/506",
+      "status": "verified_cached",
+      "compressed_bytes": 3968424,
+      "provider_generation": "1793779100539846",
+      "sha256": "f339eb123e97e63a8d839cdfb2d4e579c2a010923d1d69934cc6f254223884a1",
+      "gauge_ids": [
+        "06623800"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/560",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/560",
+      "status": "verified_cached",
+      "compressed_bytes": 6440832,
+      "provider_generation": "1793778615256041",
+      "sha256": "b8419d7a19d638370cfe043a74512ddc742522b36bb6aee3af272f52f0e119d0",
+      "gauge_ids": [
+        "03049800"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/262/495",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/262/495",
+      "head_utc": "2026-12-08T10:38:36.423043+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778113787925",
+      "compressed_bytes": 3917138,
+      "md5_base64": "XEaq9Slw2DHvxdHLz2ajdQ==",
+      "crc32c_base64": "+XTzHQ==",
+      "gauge_ids": [
+        "10166430"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/262/506",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/262/506",
+      "status": "verified_cached",
+      "compressed_bytes": 3196031,
+      "provider_generation": "1793778244185240",
+      "sha256": "a3b4bc76695511641163d688b2342c59e2ee9113f23d86d4468cb8ee702fac21",
+      "gauge_ids": [
+        "06623800"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/267/500",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/267/500",
+      "head_utc": "2026-12-08T10:38:36.437875+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777931536445",
+      "compressed_bytes": 2804610,
+      "md5_base64": "jl1FmL6mXGwNagT5+c1SAw==",
+      "crc32c_base64": "B+w5wQ==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/268/498",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/268/498",
+      "head_utc": "2026-12-08T10:38:36.541007+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778010668315",
+      "compressed_bytes": 4372035,
+      "md5_base64": "FR9LfoVOSYrOyBNiki45VA==",
+      "crc32c_base64": "Ri/USw==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/268/499",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/268/499",
+      "head_utc": "2026-12-08T10:38:36.545938+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778016660981",
+      "compressed_bytes": 3712325,
+      "md5_base64": "1b0y+Ubup6mKzjduNYuHWA==",
+      "crc32c_base64": "xKpc4A==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/268/500",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/268/500",
+      "head_utc": "2026-12-08T10:38:36.590266+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778040789617",
+      "compressed_bytes": 2952852,
+      "md5_base64": "uq0Me5JH3uVaIQOvMH370w==",
+      "crc32c_base64": "Eh7zJw==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/269/498",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/269/498",
+      "head_utc": "2026-12-08T10:38:36.599894+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778336034667",
+      "compressed_bytes": 3309306,
+      "md5_base64": "SwzHC132+ube33sZ1UttWQ==",
+      "crc32c_base64": "fcgudA==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/269/499",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/269/499",
+      "head_utc": "2026-12-08T10:38:36.641287+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778338356705",
+      "compressed_bytes": 3353186,
+      "md5_base64": "MTZVOMEx3a2prkGoKu79Gw==",
+      "crc32c_base64": "Px/ZFQ==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/269/500",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/269/500",
+      "head_utc": "2026-12-08T10:38:36.652567+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778340871914",
+      "compressed_bytes": 3256373,
+      "md5_base64": "3yifsproof4JLlrAEbkiwQ==",
+      "crc32c_base64": "c36EgA==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/270/475",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/475",
+      "head_utc": "2026-12-08T10:38:36.702152+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778329335520",
+      "compressed_bytes": 9131125,
+      "md5_base64": "q2qTsmMR0l3s93v6PM5jNw==",
+      "crc32c_base64": "zo2EaA==",
+      "gauge_ids": [
+        "14137000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/270/476",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/476",
+      "head_utc": "2026-12-08T10:38:36.735287+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778331453337",
+      "compressed_bytes": 6844982,
+      "md5_base64": "vhviURrvKPXqLEFebAPGIA==",
+      "crc32c_base64": "x5tepw==",
+      "gauge_ids": [
+        "14137000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/270/498",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/498",
+      "head_utc": "2026-12-08T10:38:36.769321+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779099117122",
+      "compressed_bytes": 3385390,
+      "md5_base64": "IJEpxtNnwO+3iRbbTrDOFQ==",
+      "crc32c_base64": "NSIAZg==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/270/499",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/499",
+      "head_utc": "2026-12-08T10:38:36.822518+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779101823075",
+      "compressed_bytes": 3698863,
+      "md5_base64": "ZsykdAwFOz8dDYZYikHL8Q==",
+      "crc32c_base64": "lHh/Fw==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/270/500",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/500",
+      "head_utc": "2026-12-08T10:38:36.884298+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779104663952",
+      "compressed_bytes": 3459143,
+      "md5_base64": "Z/LS8WlO5xJeV+6JFqVPeA==",
+      "crc32c_base64": "Kx2tWg==",
+      "gauge_ids": [
+        "06191500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/274/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/474",
+      "head_utc": "2026-12-08T10:38:36.930586+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778289504973",
+      "compressed_bytes": 9100739,
+      "md5_base64": "RUNZgjMfhzU7j+lcdg09PA==",
+      "crc32c_base64": "UvvDCQ==",
+      "gauge_ids": [
+        "12073500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/274/476",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/476",
+      "head_utc": "2026-12-08T10:38:36.953521+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778293843524",
+      "compressed_bytes": 9533851,
+      "md5_base64": "Bfa6R/b2QPg4KIyUJyrv7w==",
+      "crc32c_base64": "26BZCA==",
+      "gauge_ids": [
+        "12114500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/274/477",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/477",
+      "head_utc": "2026-12-08T10:38:36.980527+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778296094001",
+      "compressed_bytes": 6501519,
+      "md5_base64": "G7FlsKjs0adwzr5LpIBssQ==",
+      "crc32c_base64": "9HJbag==",
+      "gauge_ids": [
+        "12114500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/274/522",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/522",
+      "head_utc": "2026-12-08T10:38:36.987783+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778894867293",
+      "compressed_bytes": 3563833,
+      "md5_base64": "rSbdvuXDATX0+KSJuvwF1A==",
+      "crc32c_base64": "YWBzhw==",
+      "gauge_ids": [
+        "05057200"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/274/523",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/523",
+      "head_utc": "2026-12-08T10:38:37.016037+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778896755988",
+      "compressed_bytes": 3638759,
+      "md5_base64": "6QWqTdj5iFCZ4gv2XfS4sA==",
+      "crc32c_base64": "U4IOgw==",
+      "gauge_ids": [
+        "05057200"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/471",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/471",
+      "status": "verified_cached",
+      "compressed_bytes": 11760560,
+      "provider_generation": "1793778552707134",
+      "sha256": "2b0d5447a83273b0d20896bc86b77be58a7bd17cc3ad4aa82cc219ce0258ef8e",
+      "gauge_ids": [
+        "12043000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/472",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/472",
+      "status": "verified_cached",
+      "compressed_bytes": 11064174,
+      "provider_generation": "1793778555187049",
+      "sha256": "58a694b951ef77b7a28366b13ebd4f6fddfef6460f0c053a415401daf62276f3",
+      "gauge_ids": [
+        "12043000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/474",
+      "head_utc": "2026-12-08T10:38:37.046006+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778560344845",
+      "compressed_bytes": 7573815,
+      "md5_base64": "/pevJsVScyRTY5usOmd29Q==",
+      "crc32c_base64": "bwlWyA==",
+      "gauge_ids": [
+        "12073500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/476",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/476",
+      "head_utc": "2026-12-08T10:38:37.143778+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778565698825",
+      "compressed_bytes": 10940785,
+      "md5_base64": "RDawWK4aXeDnEdl0B7+ZIw==",
+      "crc32c_base64": "iVFUAg==",
+      "gauge_ids": [
+        "12147600"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/477",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/477",
+      "head_utc": "2026-12-08T10:38:37.168608+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778568029060",
+      "compressed_bytes": 8714860,
+      "md5_base64": "3JN50TjSI5sfhwOSfVrheQ==",
+      "crc32c_base64": "+iHOjw==",
+      "gauge_ids": [
+        "12147600"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/502",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/502",
+      "head_utc": "2026-12-08T10:38:37.188134+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778080804678",
+      "compressed_bytes": 3318858,
+      "md5_base64": "567ehKQtUpMMlhBfoLB+Ww==",
+      "crc32c_base64": "9UcyPA==",
+      "gauge_ids": [
+        "06154410"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/522",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/522",
+      "head_utc": "2026-12-08T10:38:37.196101+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779074758561",
+      "compressed_bytes": 3512220,
+      "md5_base64": "HCqT1fCcTb7rRmtqshUDrQ==",
+      "crc32c_base64": "cyEGtg==",
+      "gauge_ids": [
+        "05057200"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/275/523",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/523",
+      "head_utc": "2026-12-08T10:38:37.216806+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779078015138",
+      "compressed_bytes": 3542913,
+      "md5_base64": "dBE+obIiDOn9KTd5PmSw2Q==",
+      "crc32c_base64": "W30+Eg==",
+      "gauge_ids": [
+        "05057200"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/276/471",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/471",
+      "status": "verified_cached",
+      "compressed_bytes": 11554464,
+      "provider_generation": "1793777990022281",
+      "sha256": "a53b2ea854e29f7e030894c5497cdc9bee6119df23ffb15f357c5f32df9f86e7",
+      "gauge_ids": [
+        "12043000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/276/472",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/472",
+      "status": "verified_cached",
+      "compressed_bytes": 9490696,
+      "provider_generation": "1793777992952700",
+      "sha256": "18e50c3609ffbd0f81f8adbc5c799bf009b6dcc75602a102bd8fa0ac07112a14",
+      "gauge_ids": [
+        "12043000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/276/476",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/476",
+      "head_utc": "2026-12-08T10:38:37.290320+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778003388336",
+      "compressed_bytes": 11677151,
+      "md5_base64": "TrSkH0/TFBYERChT1xrVBg==",
+      "crc32c_base64": "Z5XlRw==",
+      "gauge_ids": [
+        "12189500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/276/477",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/477",
+      "head_utc": "2026-12-08T10:38:37.388156+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778005534275",
+      "compressed_bytes": 9241591,
+      "md5_base64": "iKGRFStSsmNRBhYIHjJPWA==",
+      "crc32c_base64": "ZHb52w==",
+      "gauge_ids": [
+        "12189500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/276/478",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/478",
+      "head_utc": "2026-12-08T10:38:37.395670+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778007699730",
+      "compressed_bytes": 5438644,
+      "md5_base64": "Ut61w39KBd0E63vPyVRa1g==",
+      "crc32c_base64": "wAW4kg==",
+      "gauge_ids": [
+        "12189500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/276/502",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/502",
+      "head_utc": "2026-12-08T10:38:37.410168+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778643226051",
+      "compressed_bytes": 3296327,
+      "md5_base64": "j3HvfYFyuqBlag54Mbahxw==",
+      "crc32c_base64": "fag7OQ==",
+      "gauge_ids": [
+        "06154410"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/277/477",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/277/477",
+      "head_utc": "2026-12-08T10:38:37.424215+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793777750773870",
+      "compressed_bytes": 8081998,
+      "md5_base64": "eguDHxjoBudRppj7EGCKog==",
+      "crc32c_base64": "rhItVg==",
+      "gauge_ids": [
+        "12178100"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    }
+  ],
+  "verified_precipitation_cache_count": 14,
+  "time_cache": {
+    "verified_cached_objects": [
+      "time/c/0",
+      "time/c/1",
+      "time/c/2",
+      "time/c/3",
+      "time/c/4",
+      "time/c/5",
+      "time/c/6",
+      "time/c/7",
+      "time/c/8",
+      "time/c/9",
+      "time/c/10"
+    ],
+    "verified_frames": 561057,
+    "first_utc": "1999-01-01T00:00:00+00:00",
+    "last_utc_inclusive": "2015-01-01T08:00:00+00:00",
+    "new_time_objects_required": 0
+  },
+  "resource_estimates": {
+    "rainfall": {
+      "unique_tiles": 82,
+      "verified_cached_tiles": 14,
+      "additional_unique_tiles": 68,
+      "provider_reported_additional_bytes_known": 319403854,
+      "provider_reported_additional_bytes_total": 319403854,
+      "proposed_rainfall_archive_body_cap_bytes": 319403854,
+      "unresolved_provider_keys": [],
+      "total_compressed_rainfall_storage_bytes": 406452712,
+      "decoded_bytes_per_tile_pass": 7187923200
+    },
+    "camels": {
+      "status": "unavailable_without_archive_body",
+      "member_plan": {
+        "02108000": null,
+        "02300700": null,
+        "02465493": null,
+        "03237280": null,
+        "05057200": null,
+        "06154410": null,
+        "06191500": null,
+        "07346045": null,
+        "08198500": null,
+        "08271000": null,
+        "09306242": null,
+        "10166430": null,
+        "10258000": null,
+        "11180500": null,
+        "11237500": null,
+        "11299600": null,
+        "11473900": null,
+        "11476600": null,
+        "11528700": null,
+        "12073500": null,
+        "12114500": null,
+        "12147600": null,
+        "12178100": null,
+        "12189500": null,
+        "14137000": null
+      },
+      "exact_planned_range_bytes": null,
+      "known_range_bytes": 0,
+      "estimate_from_prior_mean_range_bytes": 7071265,
+      "exact_uncompressed_bytes": null,
+      "body_bytes_transferred_in_screen": 0
+    },
+    "proposed_combined_archive_body_cap_bytes": null,
+    "estimated_peak_bytes_if_candidate_cells_are_held_one_year": 914411552,
+    "candidate_cell_references_before_deduplication": 492,
+    "maximum_candidate_cells_per_gauge": 114,
+    "estimated_daily_csv_bytes": 46459266,
+    "estimated_checkpoint_bytes": 42744002,
+    "estimated_total_rainfall_tile_reads": 1088,
+    "estimated_decoded_rainfall_bytes": 95371468800,
+    "estimated_warm_processing_seconds": 577.6,
+    "estimated_additional_cold_pardig_tile_seconds_from_pilot": 30.9,
+    "persistent_rainfall_cache_bytes": 406452712,
+    "persistent_new_camels_bytes": null,
+    "current_archive_body_budget_bytes": 0
+  },
+  "archive_body_bytes_authorized": 0,
+  "archive_body_bytes_retrieved": 0
+}

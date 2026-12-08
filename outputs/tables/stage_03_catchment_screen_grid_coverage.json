@@ -1,0 +1,3638 @@
+{
+  "02108000": {
+    "gauge_id": "02108000",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 1566.8346934733227,
+    "gages2_area_km2": 1569.48,
+    "relative_area_difference_from_gages2": -0.0016854668595186473,
+    "coverage_fraction": 0.9999999999997934,
+    "intersected_grid_cells": 29,
+    "largest_cell_weight": 0.06471454261735957,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/249/563",
+      "precipitation/c/0/249/564",
+      "precipitation/c/0/250/563",
+      "precipitation/c/0/250/564"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1248,
+        "longitude_index": 2819,
+        "area_m2": 367803.1388015596,
+        "weight": 0.0002347427845028745
+      },
+      {
+        "latitude_index": 1248,
+        "longitude_index": 2820,
+        "area_m2": 7372269.150305365,
+        "weight": 0.004705199074935094
+      },
+      {
+        "latitude_index": 1248,
+        "longitude_index": 2821,
+        "area_m2": 11743852.181298865,
+        "weight": 0.00749527198384138
+      },
+      {
+        "latitude_index": 1248,
+        "longitude_index": 2822,
+        "area_m2": 23306267.0512928,
+        "weight": 0.014874745337450262
+      },
+      {
+        "latitude_index": 1248,
+        "longitude_index": 2823,
+        "area_m2": 14212488.668740425,
+        "weight": 0.00907082842111279
+      },
+      {
+        "latitude_index": 1249,
+        "longitude_index": 2819,
+        "area_m2": 19136065.656749565,
+        "weight": 0.012213200113876171
+      },
+      {
+        "latitude_index": 1249,
+        "longitude_index": 2820,
+        "area_m2": 101396907.24670409,
+        "weight": 0.06471448945386238
+      },
+      {
+        "latitude_index": 1249,
+        "longitude_index": 2821,
+        "area_m2": 101396990.54511425,
+        "weight": 0.06471454261735851
+      },
+      {
+        "latitude_index": 1249,
+        "longitude_index": 2822,
+        "area_m2": 101396990.54511589,
+        "weight": 0.06471454261735957
+      },
+      {
+        "latitude_index": 1249,
+        "longitude_index": 2823,
+        "area_m2": 89314582.02125886,
+        "weight": 0.05700319401486243
+      },
+      {
+        "latitude_index": 1249,
+        "longitude_index": 2824,
+        "area_m2": 28016.015256285835,
+        "weight": 1.7880645209729416e-05
+      },
+      {
+        "latitude_index": 1250,
+        "longitude_index": 2818,
+        "area_m2": 42496.167374213575,
+        "weight": 2.712230431917348e-05
+      },
+      {
+        "latitude_index": 1250,
+        "longitude_index": 2819,
+        "area_m2": 28566472.00646392,
+        "weight": 0.018231962902955853
+      },
+      {
+        "latitude_index": 1250,
+        "longitude_index": 2820,
+        "area_m2": 101275606.71267678,
+        "weight": 0.0646370718842026
+      },
+      {
+        "latitude_index": 1250,
+        "longitude_index": 2821,
+        "area_m2": 101275606.71267599,
+        "weight": 0.0646370718842021
+      },
+      {
+        "latitude_index": 1250,
+        "longitude_index": 2822,
+        "area_m2": 101262203.60005368,
+        "weight": 0.06462851762338688
+      },
+      {
+        "latitude_index": 1250,
+        "longitude_index": 2823,
+        "area_m2": 38077435.64648349,
+        "weight": 0.024302139724824565
+      },
+      {
+        "latitude_index": 1251,
+        "longitude_index": 2818,
+        "area_m2": 24156614.566591635,
+        "weight": 0.01541746214021264
+      },
+      {
+        "latitude_index": 1251,
+        "longitude_index": 2819,
+        "area_m2": 101153093.38314524,
+        "weight": 0.06455888027276976
+      },
+      {
+        "latitude_index": 1251,
+        "longitude_index": 2820,
+        "area_m2": 101153911.83487152,
+        "weight": 0.06455940263274154
+      },
+      {
+        "latitude_index": 1251,
+        "longitude_index": 2821,
+        "area_m2": 101153911.83486637,
+        "weight": 0.06455940263273827
+      },
+      {
+        "latitude_index": 1251,
+        "longitude_index": 2822,
+        "area_m2": 96118396.98249462,
+        "weight": 0.06134558890155889
+      },
+      {
+        "latitude_index": 1251,
+        "longitude_index": 2823,
+        "area_m2": 2016639.5315683729,
+        "weight": 0.0012870786816051093
+      },
+      {
+        "latitude_index": 1252,
+        "longitude_index": 2817,
+        "area_m2": 20788493.08304558,
+        "weight": 0.013267827914230331
+      },
+      {
+        "latitude_index": 1252,
+        "longitude_index": 2818,
+        "area_m2": 63813518.75024438,
+        "weight": 0.04072766515579078
+      },
+      {
+        "latitude_index": 1252,
+        "longitude_index": 2819,
+        "area_m2": 44688275.32185767,
+        "weight": 0.028521372106461964
+      },
+      {
+        "latitude_index": 1252,
+        "longitude_index": 2820,
+        "area_m2": 79662822.86428162,
+        "weight": 0.050843157351656156
+      },
+      {
+        "latitude_index": 1252,
+        "longitude_index": 2821,
+        "area_m2": 73081840.57564741,
+        "weight": 0.04664298083268529
+      },
+      {
+        "latitude_index": 1252,
+        "longitude_index": 2822,
+        "area_m2": 18875121.67801849,
+        "weight": 0.012046657989286964
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "02300700": {
+    "gauge_id": "02300700",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 85.85193491499142,
+    "gages2_area_km2": 73.84,
+    "relative_area_difference_from_gages2": 0.1626751749050841,
+    "coverage_fraction": 1.0000000000002038,
+    "intersected_grid_cells": 5,
+    "largest_cell_weight": 0.5551003090269614,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/235/555"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1177,
+        "longitude_index": 2776,
+        "area_m2": 226489.72536065654,
+        "weight": 0.0026381435151680067
+      },
+      {
+        "latitude_index": 1177,
+        "longitude_index": 2777,
+        "area_m2": 27336664.079214595,
+        "weight": 0.3184164003557654
+      },
+      {
+        "latitude_index": 1178,
+        "longitude_index": 2776,
+        "area_m2": 10631394.802338898,
+        "weight": 0.12383407331312556
+      },
+      {
+        "latitude_index": 1178,
+        "longitude_index": 2777,
+        "area_m2": 47656435.60188402,
+        "weight": 0.5551003090269614
+      },
+      {
+        "latitude_index": 1178,
+        "longitude_index": 2778,
+        "area_m2": 950.7062107455067,
+        "weight": 1.10737889796739e-05
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "02465493": {
+    "gauge_id": "02465493",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 86.62050500112687,
+    "gages2_area_km2": 83.42,
+    "relative_area_difference_from_gages2": 0.03836615920794628,
+    "coverage_fraction": 0.9999999999997878,
+    "intersected_grid_cells": 5,
+    "largest_cell_weight": 0.42509990093063205,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/245/545",
+      "precipitation/c/0/246/544",
+      "precipitation/c/0/246/545"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2725,
+        "area_m2": 14878033.042306203,
+        "weight": 0.17176109793074754
+      },
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2726,
+        "area_m2": 3343611.9223877536,
+        "weight": 0.03860069763325629
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2724,
+        "area_m2": 29678200.89191265,
+        "weight": 0.34262327253267405
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2725,
+        "area_m2": 36822368.09453254,
+        "weight": 0.42509990093063205
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2726,
+        "area_m2": 1898291.0499693512,
+        "weight": 0.021915030972690108
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "02481510": {
+    "gauge_id": "02481510",
+    "geometry_version": "CAMELS full resolution, provisional",
+    "projection": "EPSG:5070 (accepted whole-basin weighting)",
+    "polygon_area_km2": 801.4987708803012,
+    "gages2_area_km2": 800.66,
+    "relative_area_difference_from_gages2": 0.0010475993309284615,
+    "coverage_fraction": 0.9999999999999893,
+    "intersected_grid_cells": 18,
+    "largest_cell_weight": 0.1323796292049413,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/241/540",
+      "precipitation/c/0/241/541",
+      "precipitation/c/0/242/540",
+      "precipitation/c/0/242/541"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1205,
+        "longitude_index": 2706,
+        "area_m2": 5844780.553065765,
+        "weight": 0.007292313806852623
+      },
+      {
+        "latitude_index": 1205,
+        "longitude_index": 2707,
+        "area_m2": 59602851.034274675,
+        "weight": 0.07436424508650509
+      },
+      {
+        "latitude_index": 1206,
+        "longitude_index": 2706,
+        "area_m2": 56957804.42113833,
+        "weight": 0.0710641194852752
+      },
+      {
+        "latitude_index": 1206,
+        "longitude_index": 2707,
+        "area_m2": 63557974.74530568,
+        "weight": 0.07929890481990313
+      },
+      {
+        "latitude_index": 1207,
+        "longitude_index": 2705,
+        "area_m2": 17344517.47067628,
+        "weight": 0.021640104889526723
+      },
+      {
+        "latitude_index": 1207,
+        "longitude_index": 2706,
+        "area_m2": 100163530.39795709,
+        "weight": 0.12497028571603006
+      },
+      {
+        "latitude_index": 1207,
+        "longitude_index": 2707,
+        "area_m2": 37397764.056968,
+        "weight": 0.046659789653693086
+      },
+      {
+        "latitude_index": 1208,
+        "longitude_index": 2705,
+        "area_m2": 63237626.27724099,
+        "weight": 0.07889921803346821
+      },
+      {
+        "latitude_index": 1208,
+        "longitude_index": 2706,
+        "area_m2": 106102110.09734936,
+        "weight": 0.1323796292049413
+      },
+      {
+        "latitude_index": 1208,
+        "longitude_index": 2707,
+        "area_m2": 37987834.55337289,
+        "weight": 0.047395998513697704
+      },
+      {
+        "latitude_index": 1209,
+        "longitude_index": 2704,
+        "area_m2": 3123650.8525960455,
+        "weight": 0.0038972621868968234
+      },
+      {
+        "latitude_index": 1209,
+        "longitude_index": 2705,
+        "area_m2": 101150698.97595973,
+        "weight": 0.12620193898097323
+      },
+      {
+        "latitude_index": 1209,
+        "longitude_index": 2706,
+        "area_m2": 58627599.09123722,
+        "weight": 0.07314745976072558
+      },
+      {
+        "latitude_index": 1209,
+        "longitude_index": 2707,
+        "area_m2": 2768951.1782049257,
+        "weight": 0.0034547166867938722
+      },
+      {
+        "latitude_index": 1210,
+        "longitude_index": 2704,
+        "area_m2": 23832262.01566007,
+        "weight": 0.029734620789854616
+      },
+      {
+        "latitude_index": 1210,
+        "longitude_index": 2705,
+        "area_m2": 53346169.34913549,
+        "weight": 0.0665580176630152
+      },
+      {
+        "latitude_index": 1211,
+        "longitude_index": 2704,
+        "area_m2": 8186491.541188318,
+        "weight": 0.010213978908784884
+      },
+      {
+        "latitude_index": 1211,
+        "longitude_index": 2705,
+        "area_m2": 2266154.268961802,
+        "weight": 0.002827395813062653
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "verified_in_five_gauge_full_period"
+  },
+  "03049800": {
+    "gauge_id": "03049800",
+    "geometry_version": "CAMELS simplified",
+    "projection": "EPSG:5070 (accepted whole-basin weighting)",
+    "polygon_area_km2": 15.957047070806075,
+    "gages2_area_km2": 14.89,
+    "relative_area_difference_from_gages2": 0.07166199266662687,
+    "coverage_fraction": 0.9999999999999984,
+    "intersected_grid_cells": 2,
+    "largest_cell_weight": 0.5529433793826501,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/261/560"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2801,
+        "area_m2": 8823343.532299517,
+        "weight": 0.5529433793826501
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2801,
+        "area_m2": 7133703.538506534,
+        "weight": 0.44705662061734985
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "verified_in_five_gauge_full_period"
+  },
+  "03237280": {
+    "gauge_id": "03237280",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 33.22159400955333,
+    "gages2_area_km2": 32.95,
+    "relative_area_difference_from_gages2": 0.008242610305108533,
+    "coverage_fraction": 0.9999999999996257,
+    "intersected_grid_cells": 3,
+    "largest_cell_weight": 0.5333074530436682,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/257/553"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1286,
+        "longitude_index": 2768,
+        "area_m2": 5059761.5398795605,
+        "weight": 0.15230339454592245
+      },
+      {
+        "latitude_index": 1287,
+        "longitude_index": 2767,
+        "area_m2": 10444508.782382293,
+        "weight": 0.3143891524104093
+      },
+      {
+        "latitude_index": 1287,
+        "longitude_index": 2768,
+        "area_m2": 17717323.687279038,
+        "weight": 0.5333074530436682
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "05057200": {
+    "gauge_id": "05057200",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 1900.4321231614335,
+    "gages2_area_km2": 1897.33,
+    "relative_area_difference_from_gages2": 0.0016349939975828232,
+    "coverage_fraction": 0.9999999999998578,
+    "intersected_grid_cells": 37,
+    "largest_cell_weight": 0.04424365952603069,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/274/522",
+      "precipitation/c/0/274/523",
+      "precipitation/c/0/275/522",
+      "precipitation/c/0/275/523"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1371,
+        "longitude_index": 2614,
+        "area_m2": 262708.31601446855,
+        "weight": 0.00013823609526105132
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2613,
+        "area_m2": 2071864.414174339,
+        "weight": 0.0010902070055141021
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2614,
+        "area_m2": 61497131.1946942,
+        "weight": 0.03235955151736773
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2615,
+        "area_m2": 71279265.68263048,
+        "weight": 0.037506872681180074
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2616,
+        "area_m2": 71135053.38342607,
+        "weight": 0.03743098872960567
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2617,
+        "area_m2": 60702830.31228856,
+        "weight": 0.03194159347891677
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2618,
+        "area_m2": 32436188.80396956,
+        "weight": 0.017067796533567044
+      },
+      {
+        "latitude_index": 1372,
+        "longitude_index": 2619,
+        "area_m2": 12163820.990536345,
+        "weight": 0.006400555348592585
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2612,
+        "area_m2": 4796032.850771562,
+        "weight": 0.0025236538534161804
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2613,
+        "area_m2": 64254021.21159751,
+        "weight": 0.03381021633370304
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2614,
+        "area_m2": 84082071.809474,
+        "weight": 0.044243659526030626
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2615,
+        "area_m2": 84082071.80947329,
+        "weight": 0.04424365952603025
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2616,
+        "area_m2": 84082071.80947405,
+        "weight": 0.044243659526030654
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2617,
+        "area_m2": 84082071.80947413,
+        "weight": 0.04424365952603069
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2618,
+        "area_m2": 82034676.98344237,
+        "weight": 0.0431663283227325
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2619,
+        "area_m2": 8081075.407553738,
+        "weight": 0.004252230484355181
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2612,
+        "area_m2": 10253038.069145862,
+        "weight": 0.005395108798777324
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2613,
+        "area_m2": 83924873.02210037,
+        "weight": 0.04416094213483428
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2614,
+        "area_m2": 83924873.0221011,
+        "weight": 0.044160942134834666
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2615,
+        "area_m2": 83924873.02210309,
+        "weight": 0.04416094213483571
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2616,
+        "area_m2": 83924873.02210015,
+        "weight": 0.04416094213483416
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2617,
+        "area_m2": 83924873.02209945,
+        "weight": 0.04416094213483379
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2618,
+        "area_m2": 47189693.71576677,
+        "weight": 0.024831033500566084
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2612,
+        "area_m2": 1780617.7051410947,
+        "weight": 0.0009369541187186576
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2613,
+        "area_m2": 68262198.2119399,
+        "weight": 0.035919303499455234
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2614,
+        "area_m2": 83767410.63338405,
+        "weight": 0.0440780860376355
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2615,
+        "area_m2": 83767410.63338442,
+        "weight": 0.044078086037635696
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2616,
+        "area_m2": 83767410.6333856,
+        "weight": 0.04407808603763631
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2617,
+        "area_m2": 63465089.76979624,
+        "weight": 0.03339508367403774
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2618,
+        "area_m2": 17428482.463112712,
+        "weight": 0.009170799762173203
+      },
+      {
+        "latitude_index": 1376,
+        "longitude_index": 2613,
+        "area_m2": 5187654.302449001,
+        "weight": 0.0027297235398336143
+      },
+      {
+        "latitude_index": 1376,
+        "longitude_index": 2614,
+        "area_m2": 72204323.88106014,
+        "weight": 0.03799363471132874
+      },
+      {
+        "latitude_index": 1376,
+        "longitude_index": 2615,
+        "area_m2": 63894836.73918182,
+        "weight": 0.033621214859754986
+      },
+      {
+        "latitude_index": 1376,
+        "longitude_index": 2616,
+        "area_m2": 63191398.03946213,
+        "weight": 0.03325106814883242
+      },
+      {
+        "latitude_index": 1376,
+        "longitude_index": 2617,
+        "area_m2": 5822793.161831328,
+        "weight": 0.0030639311401165657
+      },
+      {
+        "latitude_index": 1377,
+        "longitude_index": 2614,
+        "area_m2": 2887206.0800532945,
+        "weight": 0.001519236622484964
+      },
+      {
+        "latitude_index": 1377,
+        "longitude_index": 2616,
+        "area_m2": 895237.2225699474,
+        "weight": 0.0004710703485062214
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "06154410": {
+    "gauge_id": "06154410",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 47.721428145422045,
+    "gages2_area_km2": 33.41,
+    "relative_area_difference_from_gages2": 0.42835762183244697,
+    "coverage_fraction": 1.000000000000002,
+    "intersected_grid_cells": 4,
+    "largest_cell_weight": 0.4062843070653116,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/275/502",
+      "precipitation/c/0/276/502"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2513,
+        "area_m2": 3197862.5419869106,
+        "weight": 0.06701104024468885
+      },
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2514,
+        "area_m2": 14338978.524028447,
+        "weight": 0.30047253574082244
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2513,
+        "area_m2": 10796119.713176891,
+        "weight": 0.22623211694917703
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2514,
+        "area_m2": 19388467.366229896,
+        "weight": 0.4062843070653116
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "06191500": {
+    "gauge_id": "06191500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 6808.406389719602,
+    "gages2_area_km2": 6783.59,
+    "relative_area_difference_from_gages2": 0.003658297408835498,
+    "coverage_fraction": 0.9999999999999242,
+    "intersected_grid_cells": 114,
+    "largest_cell_weight": 0.013067761611557585,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/267/500",
+      "precipitation/c/0/268/498",
+      "precipitation/c/0/268/499",
+      "precipitation/c/0/268/500",
+      "precipitation/c/0/269/498",
+      "precipitation/c/0/269/499",
+      "precipitation/c/0/269/500",
+      "precipitation/c/0/270/498",
+      "precipitation/c/0/270/499",
+      "precipitation/c/0/270/500"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1339,
+        "longitude_index": 2500,
+        "area_m2": 31384.32471909553,
+        "weight": 4.60964327371628e-06
+      },
+      {
+        "latitude_index": 1339,
+        "longitude_index": 2501,
+        "area_m2": 1245200.66962622,
+        "weight": 0.0001828916486986607
+      },
+      {
+        "latitude_index": 1340,
+        "longitude_index": 2498,
+        "area_m2": 22475418.239584524,
+        "weight": 0.0033011275991872537
+      },
+      {
+        "latitude_index": 1340,
+        "longitude_index": 2499,
+        "area_m2": 45907624.99833369,
+        "weight": 0.0067427856638604435
+      },
+      {
+        "latitude_index": 1340,
+        "longitude_index": 2500,
+        "area_m2": 70459587.69945826,
+        "weight": 0.01034891040080312
+      },
+      {
+        "latitude_index": 1340,
+        "longitude_index": 2501,
+        "area_m2": 86389851.4989338,
+        "weight": 0.01268870372211995
+      },
+      {
+        "latitude_index": 1340,
+        "longitude_index": 2502,
+        "area_m2": 42055676.62809747,
+        "weight": 0.006177022084287286
+      },
+      {
+        "latitude_index": 1340,
+        "longitude_index": 2503,
+        "area_m2": 3787305.79315079,
+        "weight": 0.0005562690556882363
+      },
+      {
+        "latitude_index": 1341,
+        "longitude_index": 2498,
+        "area_m2": 42512529.5450443,
+        "weight": 0.006244123383886074
+      },
+      {
+        "latitude_index": 1341,
+        "longitude_index": 2499,
+        "area_m2": 88970631.65545444,
+        "weight": 0.013067761611557585
+      },
+      {
+        "latitude_index": 1341,
+        "longitude_index": 2500,
+        "area_m2": 88970631.65545283,
+        "weight": 0.013067761611557349
+      },
+      {
+        "latitude_index": 1341,
+        "longitude_index": 2501,
+        "area_m2": 88970631.65545161,
+        "weight": 0.01306776161155717
+      },
+      {
+        "latitude_index": 1341,
+        "longitude_index": 2502,
+        "area_m2": 83431252.0324177,
+        "weight": 0.012254152771844171
+      },
+      {
+        "latitude_index": 1341,
+        "longitude_index": 2503,
+        "area_m2": 5174034.894140449,
+        "weight": 0.0007599480110284559
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2496,
+        "area_m2": 9534830.119380169,
+        "weight": 0.0014004496167822871
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2497,
+        "area_m2": 41403496.75078527,
+        "weight": 0.006081231698111601
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2498,
+        "area_m2": 76396480.07735299,
+        "weight": 0.01122090482035769
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2499,
+        "area_m2": 88822097.87723365,
+        "weight": 0.013045945378841942
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2500,
+        "area_m2": 88822097.87723574,
+        "weight": 0.013045945378842249
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2501,
+        "area_m2": 88822097.87723128,
+        "weight": 0.013045945378841593
+      },
+      {
+        "latitude_index": 1342,
+        "longitude_index": 2502,
+        "area_m2": 57075352.999598734,
+        "weight": 0.008383070829288975
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2494,
+        "area_m2": 2014132.3394536932,
+        "weight": 0.0002958302169645893
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2495,
+        "area_m2": 12837883.091812,
+        "weight": 0.0018855929503852208
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2496,
+        "area_m2": 28223913.432715084,
+        "weight": 0.00414545075854081
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2497,
+        "area_m2": 88673286.74178416,
+        "weight": 0.013024088408659578
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2498,
+        "area_m2": 88673286.74178205,
+        "weight": 0.013024088408659271
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2499,
+        "area_m2": 85733890.5328186,
+        "weight": 0.012592357980022983
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2500,
+        "area_m2": 63194152.462814495,
+        "weight": 0.009281783261093185
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2501,
+        "area_m2": 20303684.15852261,
+        "weight": 0.0029821492719914354
+      },
+      {
+        "latitude_index": 1343,
+        "longitude_index": 2502,
+        "area_m2": 32491.57592385764,
+        "weight": 4.772273284526754e-06
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2493,
+        "area_m2": 1679644.7748363398,
+        "weight": 0.00024670160367816144
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2494,
+        "area_m2": 64925396.890193135,
+        "weight": 0.009536063679781598
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2495,
+        "area_m2": 88524198.66315983,
+        "weight": 0.013002190761825592
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2496,
+        "area_m2": 88524198.66316037,
+        "weight": 0.013002190761825672
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2497,
+        "area_m2": 88524198.66316111,
+        "weight": 0.013002190761825782
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2498,
+        "area_m2": 88524198.66316025,
+        "weight": 0.013002190761825653
+      },
+      {
+        "latitude_index": 1344,
+        "longitude_index": 2499,
+        "area_m2": 44997291.91715374,
+        "weight": 0.006609078445302723
+      },
+      {
+        "latitude_index": 1345,
+        "longitude_index": 2494,
+        "area_m2": 47482256.65929406,
+        "weight": 0.006974063230272771
+      },
+      {
+        "latitude_index": 1345,
+        "longitude_index": 2495,
+        "area_m2": 88044566.32462645,
+        "weight": 0.012931743683452356
+      },
+      {
+        "latitude_index": 1345,
+        "longitude_index": 2496,
+        "area_m2": 88374834.05630204,
+        "weight": 0.012980252499285428
+      },
+      {
+        "latitude_index": 1345,
+        "longitude_index": 2497,
+        "area_m2": 88374834.05630156,
+        "weight": 0.012980252499285357
+      },
+      {
+        "latitude_index": 1345,
+        "longitude_index": 2498,
+        "area_m2": 84606645.5947425,
+        "weight": 0.012426791344667863
+      },
+      {
+        "latitude_index": 1345,
+        "longitude_index": 2499,
+        "area_m2": 8220125.15398406,
+        "weight": 0.0012073493683333466
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2494,
+        "area_m2": 52814044.71784252,
+        "weight": 0.007757181592096711
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2495,
+        "area_m2": 88225193.33724308,
+        "weight": 0.012958273682144765
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2496,
+        "area_m2": 88225193.33724232,
+        "weight": 0.012958273682144653
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2497,
+        "area_m2": 88225193.33724642,
+        "weight": 0.012958273682145255
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2498,
+        "area_m2": 88055080.15306166,
+        "weight": 0.012933287925648457
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2499,
+        "area_m2": 66891555.1839526,
+        "weight": 0.00982484760089542
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2500,
+        "area_m2": 26736900.93413461,
+        "weight": 0.003927042453650857
+      },
+      {
+        "latitude_index": 1346,
+        "longitude_index": 2501,
+        "area_m2": 6496927.628403867,
+        "weight": 0.0009542508564433578
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2492,
+        "area_m2": 952751.8358035474,
+        "weight": 0.0001399375685391274
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2494,
+        "area_m2": 22750234.53409091,
+        "weight": 0.00334149186048067
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2495,
+        "area_m2": 84817801.66444956,
+        "weight": 0.012457805367277603
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2496,
+        "area_m2": 88075276.92307398,
+        "weight": 0.012936254371664785
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2497,
+        "area_m2": 88075276.92307223,
+        "weight": 0.012936254371664528
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2498,
+        "area_m2": 88075276.92307487,
+        "weight": 0.012936254371664915
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2499,
+        "area_m2": 88075276.9230743,
+        "weight": 0.012936254371664834
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2500,
+        "area_m2": 88075276.92306967,
+        "weight": 0.012936254371664152
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2501,
+        "area_m2": 76829052.6219387,
+        "weight": 0.011284439885661506
+      },
+      {
+        "latitude_index": 1347,
+        "longitude_index": 2502,
+        "area_m2": 6262038.341543315,
+        "weight": 0.0009197509641902686
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2491,
+        "area_m2": 11996200.13778817,
+        "weight": 0.0017619688736416823
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2492,
+        "area_m2": 79148069.43415004,
+        "weight": 0.011625050695220865
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2493,
+        "area_m2": 34520577.83373372,
+        "weight": 0.005070287503087494
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2494,
+        "area_m2": 59241393.13849014,
+        "weight": 0.008701212845923323
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2495,
+        "area_m2": 85227651.1073423,
+        "weight": 0.012518002925917997
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2496,
+        "area_m2": 87925085.23184417,
+        "weight": 0.012914194629247441
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2497,
+        "area_m2": 87925085.231845,
+        "weight": 0.012914194629247562
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2498,
+        "area_m2": 87925085.23184004,
+        "weight": 0.012914194629246834
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2499,
+        "area_m2": 87925085.23184508,
+        "weight": 0.012914194629247575
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2500,
+        "area_m2": 86668802.31940082,
+        "weight": 0.01272967525121202
+      },
+      {
+        "latitude_index": 1348,
+        "longitude_index": 2501,
+        "area_m2": 18687583.63845785,
+        "weight": 0.0027447808736383167
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2491,
+        "area_m2": 33308855.111802436,
+        "weight": 0.004892313003245501
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2492,
+        "area_m2": 87774618.6826649,
+        "weight": 0.012892094516450637
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2493,
+        "area_m2": 87774618.68267812,
+        "weight": 0.012892094516452578
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2494,
+        "area_m2": 87774618.68266784,
+        "weight": 0.012892094516451067
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2495,
+        "area_m2": 87774618.68266416,
+        "weight": 0.012892094516450528
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2496,
+        "area_m2": 87774618.68266483,
+        "weight": 0.012892094516450625
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2497,
+        "area_m2": 87774618.68266445,
+        "weight": 0.012892094516450571
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2498,
+        "area_m2": 87774618.68266428,
+        "weight": 0.012892094516450545
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2499,
+        "area_m2": 87774618.6826666,
+        "weight": 0.012892094516450887
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2500,
+        "area_m2": 87774618.68266685,
+        "weight": 0.012892094516450923
+      },
+      {
+        "latitude_index": 1349,
+        "longitude_index": 2501,
+        "area_m2": 13779822.815432927,
+        "weight": 0.002023942465632032
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2491,
+        "area_m2": 13104474.110234732,
+        "weight": 0.0019247491057559243
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2492,
+        "area_m2": 83880658.49862178,
+        "weight": 0.0123201603572437
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2493,
+        "area_m2": 87623877.6956937,
+        "weight": 0.012869954094985956
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2494,
+        "area_m2": 87623877.69568546,
+        "weight": 0.012869954094984747
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2495,
+        "area_m2": 87623877.69568443,
+        "weight": 0.012869954094984596
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2496,
+        "area_m2": 87623877.69568451,
+        "weight": 0.012869954094984606
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2497,
+        "area_m2": 87623877.69568482,
+        "weight": 0.012869954094984653
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2498,
+        "area_m2": 87623877.69568399,
+        "weight": 0.01286995409498453
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2499,
+        "area_m2": 87623877.6956845,
+        "weight": 0.012869954094984605
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2500,
+        "area_m2": 86345505.17974393,
+        "weight": 0.012682190256757946
+      },
+      {
+        "latitude_index": 1350,
+        "longitude_index": 2501,
+        "area_m2": 41872673.62902385,
+        "weight": 0.006150143107240623
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2492,
+        "area_m2": 45114789.879628435,
+        "weight": 0.006626336222783826
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2493,
+        "area_m2": 78444052.80116828,
+        "weight": 0.011521646668979887
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2494,
+        "area_m2": 87073438.04597726,
+        "weight": 0.012789107033543265
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2495,
+        "area_m2": 86647732.25300406,
+        "weight": 0.01272658053782526
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2496,
+        "area_m2": 87472862.69203104,
+        "weight": 0.01284777342670348
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2497,
+        "area_m2": 87472862.69203338,
+        "weight": 0.012847773426703823
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2498,
+        "area_m2": 87472862.69203098,
+        "weight": 0.012847773426703471
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2499,
+        "area_m2": 87472862.69203225,
+        "weight": 0.012847773426703657
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2500,
+        "area_m2": 28118194.418547906,
+        "weight": 0.004129923040582197
+      },
+      {
+        "latitude_index": 1351,
+        "longitude_index": 2501,
+        "area_m2": 170218.76080853122,
+        "weight": 2.50012633008463e-05
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2493,
+        "area_m2": 2079712.7508279595,
+        "weight": 0.0003054624873697894
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2494,
+        "area_m2": 9790362.577423694,
+        "weight": 0.0014379815212275605
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2495,
+        "area_m2": 23067907.26829592,
+        "weight": 0.0033881507577352035
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2496,
+        "area_m2": 64747776.150220156,
+        "weight": 0.00950997523414457
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2497,
+        "area_m2": 50490802.67892717,
+        "weight": 0.007415950192863034
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2498,
+        "area_m2": 20123894.977109548,
+        "weight": 0.002955742331641261
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2499,
+        "area_m2": 38992289.590935566,
+        "weight": 0.005727080223914834
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2500,
+        "area_m2": 553406.7415593035,
+        "weight": 8.128285972984303e-05
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2496,
+        "area_m2": 823341.3822943614,
+        "weight": 0.00012093011714718344
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2497,
+        "area_m2": 50020.51012664029,
+        "weight": 7.346874916599116e-06
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "06623800": {
+    "gauge_id": "06623800",
+    "geometry_version": "CAMELS full resolution, provisional",
+    "projection": "EPSG:5070 (accepted whole-basin weighting)",
+    "polygon_area_km2": 188.7017808630912,
+    "gages2_area_km2": 187.66,
+    "relative_area_difference_from_gages2": 0.005551427385117824,
+    "coverage_fraction": 0.999999999999793,
+    "intersected_grid_cells": 6,
+    "largest_cell_weight": 0.33664818044348543,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/261/506",
+      "precipitation/c/0/262/506"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1309,
+        "longitude_index": 2532,
+        "area_m2": 31537939.71979692,
+        "weight": 0.16713111861241609
+      },
+      {
+        "latitude_index": 1309,
+        "longitude_index": 2533,
+        "area_m2": 39012742.52035115,
+        "weight": 0.20674284228755707
+      },
+      {
+        "latitude_index": 1310,
+        "longitude_index": 2532,
+        "area_m2": 63526111.17399183,
+        "weight": 0.33664818044348543
+      },
+      {
+        "latitude_index": 1310,
+        "longitude_index": 2533,
+        "area_m2": 49207839.79107815,
+        "weight": 0.2607704048473718
+      },
+      {
+        "latitude_index": 1311,
+        "longitude_index": 2532,
+        "area_m2": 1613342.0808085003,
+        "weight": 0.008549691865279015
+      },
+      {
+        "latitude_index": 1311,
+        "longitude_index": 2533,
+        "area_m2": 3803805.577025616,
+        "weight": 0.020157761943890597
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "verified_in_five_gauge_full_period"
+  },
+  "07346045": {
+    "gauge_id": "07346045",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 963.1790681388055,
+    "gages2_area_km2": 959.89,
+    "relative_area_difference_from_gages2": 0.0034265052649840033,
+    "coverage_fraction": 0.9999999999998601,
+    "intersected_grid_cells": 19,
+    "largest_cell_weight": 0.10760591717437655,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/245/530",
+      "precipitation/c/0/245/531",
+      "precipitation/c/0/246/530",
+      "precipitation/c/0/246/531"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1228,
+        "longitude_index": 2655,
+        "area_m2": 17128050.464247532,
+        "weight": 0.017782830867937395
+      },
+      {
+        "latitude_index": 1228,
+        "longitude_index": 2656,
+        "area_m2": 59286618.16874148,
+        "weight": 0.06155305916615483
+      },
+      {
+        "latitude_index": 1228,
+        "longitude_index": 2657,
+        "area_m2": 2116884.4699323424,
+        "weight": 0.0021978098776826516
+      },
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2653,
+        "area_m2": 836807.7125617643,
+        "weight": 0.0008687976516961511
+      },
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2654,
+        "area_m2": 37832261.68056392,
+        "weight": 0.03927853390094347
+      },
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2655,
+        "area_m2": 96419254.1292605,
+        "weight": 0.10010522167553876
+      },
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2656,
+        "area_m2": 86553534.69758151,
+        "weight": 0.08986235017009343
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2653,
+        "area_m2": 16641492.160974942,
+        "weight": 0.017277672149929896
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2654,
+        "area_m2": 103643767.030223,
+        "weight": 0.10760591717437655
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2655,
+        "area_m2": 103643767.03022273,
+        "weight": 0.10760591717437627
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2656,
+        "area_m2": 47272856.55933938,
+        "weight": 0.04908002896148218
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2653,
+        "area_m2": 53277295.108623505,
+        "weight": 0.05531400844453678
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2654,
+        "area_m2": 103528352.44496197,
+        "weight": 0.10748609045774735
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2655,
+        "area_m2": 103427589.362407,
+        "weight": 0.10738147534941687
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2656,
+        "area_m2": 25723419.830493424,
+        "weight": 0.026706788676589027
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2653,
+        "area_m2": 27564598.346133422,
+        "weight": 0.0286183527632111
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2654,
+        "area_m2": 42663344.72943397,
+        "weight": 0.04429430221306641
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2655,
+        "area_m2": 35454190.06269169,
+        "weight": 0.03680955207135718
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2656,
+        "area_m2": 164984.15027677373,
+        "weight": 0.00017129125386373183
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "08198500": {
+    "gauge_id": "08198500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 640.7700941259503,
+    "gages2_area_km2": 624.35,
+    "relative_area_difference_from_gages2": 0.026299502083687587,
+    "coverage_fraction": 0.9999999999998882,
+    "intersected_grid_cells": 14,
+    "largest_cell_weight": 0.15976523627370873,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/238/521",
+      "precipitation/c/0/239/520",
+      "precipitation/c/0/239/521"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1193,
+        "longitude_index": 2605,
+        "area_m2": 29409208.46570305,
+        "weight": 0.04589666205602542
+      },
+      {
+        "latitude_index": 1194,
+        "longitude_index": 2605,
+        "area_m2": 48145861.657340094,
+        "weight": 0.07513749798673014
+      },
+      {
+        "latitude_index": 1195,
+        "longitude_index": 2604,
+        "area_m2": 4790630.106510169,
+        "weight": 0.007476363442094496
+      },
+      {
+        "latitude_index": 1195,
+        "longitude_index": 2605,
+        "area_m2": 66428428.13706826,
+        "weight": 0.10366967613819139
+      },
+      {
+        "latitude_index": 1196,
+        "longitude_index": 2604,
+        "area_m2": 57272318.32307012,
+        "weight": 0.08938044838250367
+      },
+      {
+        "latitude_index": 1196,
+        "longitude_index": 2605,
+        "area_m2": 92076462.35048257,
+        "weight": 0.1436965663575339
+      },
+      {
+        "latitude_index": 1196,
+        "longitude_index": 2606,
+        "area_m2": 1288709.6856608002,
+        "weight": 0.0020111888764390968
+      },
+      {
+        "latitude_index": 1197,
+        "longitude_index": 2603,
+        "area_m2": 2967879.2942900406,
+        "weight": 0.004631738156161519
+      },
+      {
+        "latitude_index": 1197,
+        "longitude_index": 2604,
+        "area_m2": 102372785.4851476,
+        "weight": 0.15976523627370873
+      },
+      {
+        "latitude_index": 1197,
+        "longitude_index": 2605,
+        "area_m2": 101795744.69651166,
+        "weight": 0.15886469363926647
+      },
+      {
+        "latitude_index": 1197,
+        "longitude_index": 2606,
+        "area_m2": 931685.3119708701,
+        "weight": 0.0014540087318554561
+      },
+      {
+        "latitude_index": 1198,
+        "longitude_index": 2604,
+        "area_m2": 76241874.29185982,
+        "weight": 0.11898475754532042
+      },
+      {
+        "latitude_index": 1198,
+        "longitude_index": 2605,
+        "area_m2": 52037851.562688984,
+        "weight": 0.08121142362874725
+      },
+      {
+        "latitude_index": 1199,
+        "longitude_index": 2604,
+        "area_m2": 5010654.7575747045,
+        "weight": 0.007819738785422102
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "08271000": {
+    "gauge_id": "08271000",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 46.391507798741614,
+    "gages2_area_km2": 43.77,
+    "relative_area_difference_from_gages2": 0.059892798691834725,
+    "coverage_fraction": 0.9999999999999981,
+    "intersected_grid_cells": 3,
+    "largest_cell_weight": 0.6028693429831505,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/253/508",
+      "precipitation/c/0/253/509"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1265,
+        "longitude_index": 2544,
+        "area_m2": 6993.646304135563,
+        "weight": 0.0001507527268670772
+      },
+      {
+        "latitude_index": 1265,
+        "longitude_index": 2545,
+        "area_m2": 27968017.826625008,
+        "weight": 0.6028693429831505
+      },
+      {
+        "latitude_index": 1265,
+        "longitude_index": 2546,
+        "area_m2": 18416496.325812384,
+        "weight": 0.3969799042899824
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "09306242": {
+    "gauge_id": "09306242",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 87.7065578942929,
+    "gages2_area_km2": 81.99,
+    "relative_area_difference_from_gages2": 0.06972262342106239,
+    "coverage_fraction": 1.0000000000000018,
+    "intersected_grid_cells": 4,
+    "largest_cell_weight": 0.4924641205956139,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/259/502",
+      "precipitation/c/0/259/503"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2514,
+        "area_m2": 1695727.571305126,
+        "weight": 0.019334102398008538
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2514,
+        "area_m2": 41795120.36335005,
+        "weight": 0.4765335838823245
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2515,
+        "area_m2": 43192332.90388133,
+        "weight": 0.4924641205956139
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2516,
+        "area_m2": 1023377.0557565555,
+        "weight": 0.011668193124053101
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "09447800": {
+    "gauge_id": "09447800",
+    "geometry_version": "CAMELS full resolution, provisional",
+    "projection": "EPSG:5070 (accepted whole-basin weighting)",
+    "polygon_area_km2": 777.1548105571633,
+    "gages2_area_km2": 781.96,
+    "relative_area_difference_from_gages2": -0.006145057858249481,
+    "coverage_fraction": 0.9999999999999339,
+    "intersected_grid_cells": 18,
+    "largest_cell_weight": 0.13306566404602158,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/245/501",
+      "precipitation/c/0/246/500",
+      "precipitation/c/0/246/501"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1229,
+        "longitude_index": 2505,
+        "area_m2": 320533.12784503953,
+        "weight": 0.0004124443720746731
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2503,
+        "area_m2": 16640154.19907675,
+        "weight": 0.021411633786514266
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2504,
+        "area_m2": 77545223.31277278,
+        "weight": 0.09978092171517751
+      },
+      {
+        "latitude_index": 1230,
+        "longitude_index": 2505,
+        "area_m2": 39052944.98340933,
+        "weight": 0.05025117834040531
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2501,
+        "area_m2": 330150.89823921147,
+        "weight": 0.0004248199892149406
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2502,
+        "area_m2": 31917928.963148035,
+        "weight": 0.041070232763877924
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2503,
+        "area_m2": 99469216.76301163,
+        "weight": 0.12799150878536805
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2504,
+        "area_m2": 101630652.2188283,
+        "weight": 0.1307727248654271
+      },
+      {
+        "latitude_index": 1231,
+        "longitude_index": 2505,
+        "area_m2": 24813332.43458326,
+        "weight": 0.03192842931358239
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2500,
+        "area_m2": 64534.08141571761,
+        "weight": 8.303890105171665e-05
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2501,
+        "area_m2": 58176563.579759374,
+        "weight": 0.07485839730961052
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2502,
+        "area_m2": 101781251.16206588,
+        "weight": 0.13096650728971604
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2503,
+        "area_m2": 103412620.93334219,
+        "weight": 0.13306566404602158
+      },
+      {
+        "latitude_index": 1232,
+        "longitude_index": 2504,
+        "area_m2": 47471588.86778209,
+        "weight": 0.061083825542753274
+      },
+      {
+        "latitude_index": 1233,
+        "longitude_index": 2501,
+        "area_m2": 3518852.0028054505,
+        "weight": 0.004527864918294623
+      },
+      {
+        "latitude_index": 1233,
+        "longitude_index": 2502,
+        "area_m2": 43620110.99073486,
+        "weight": 0.05612795597245974
+      },
+      {
+        "latitude_index": 1233,
+        "longitude_index": 2503,
+        "area_m2": 27086485.928105593,
+        "weight": 0.034853398010479215
+      },
+      {
+        "latitude_index": 1233,
+        "longitude_index": 2504,
+        "area_m2": 302666.1101863979,
+        "weight": 0.00038945407797119397
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "verified_in_five_gauge_full_period"
+  },
+  "10166430": {
+    "gauge_id": "10166430",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 2534.5359584756015,
+    "gages2_area_km2": 70.17,
+    "relative_area_difference_from_gages2": 35.119936703371835,
+    "coverage_fraction": 0.9999999999998231,
+    "intersected_grid_cells": 50,
+    "largest_cell_weight": 0.0372476103205584,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/260/494",
+      "precipitation/c/0/260/495",
+      "precipitation/c/0/260/496",
+      "precipitation/c/0/261/494",
+      "precipitation/c/0/261/495",
+      "precipitation/c/0/262/495"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2477,
+        "area_m2": 290442.5443856568,
+        "weight": 0.00011459397268145093
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2474,
+        "area_m2": 21119.64191940509,
+        "weight": 8.33274503318203e-06
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2475,
+        "area_m2": 19312419.176445637,
+        "weight": 0.007619706128795474
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2476,
+        "area_m2": 27201468.124484837,
+        "weight": 0.010732326773083145
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2477,
+        "area_m2": 43605441.08440726,
+        "weight": 0.017204506781052533
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2478,
+        "area_m2": 61277965.13686685,
+        "weight": 0.0241771930407858
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2479,
+        "area_m2": 26610251.497537903,
+        "weight": 0.010499062524071413
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2480,
+        "area_m2": 8477144.812163837,
+        "weight": 0.003344653597759142
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2474,
+        "area_m2": 24671997.023139983,
+        "weight": 0.009734325110141004
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2475,
+        "area_m2": 94375429.3287853,
+        "weight": 0.03723578235818921
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2476,
+        "area_m2": 94405407.72472154,
+        "weight": 0.03724761032055684
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2477,
+        "area_m2": 94405407.72471938,
+        "weight": 0.037247610320555985
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2478,
+        "area_m2": 94405407.7247255,
+        "weight": 0.0372476103205584
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2479,
+        "area_m2": 94405407.7247233,
+        "weight": 0.03724761032055753
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2480,
+        "area_m2": 18277426.07736506,
+        "weight": 0.007211350076232993
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2474,
+        "area_m2": 17340745.243584078,
+        "weight": 0.006841783082855431
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2475,
+        "area_m2": 79643898.22821854,
+        "weight": 0.03142346351879517
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2476,
+        "area_m2": 93167000.30450304,
+        "weight": 0.03675899724088147
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2477,
+        "area_m2": 94267710.10469086,
+        "weight": 0.03719328178772611
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2478,
+        "area_m2": 94267710.10468446,
+        "weight": 0.03719328178772358
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2479,
+        "area_m2": 81250622.36841978,
+        "weight": 0.03205739579141832
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2480,
+        "area_m2": 11790755.219438286,
+        "weight": 0.00465203706422533
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2474,
+        "area_m2": 5287841.227986482,
+        "weight": 0.0020863153313349686
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2475,
+        "area_m2": 1336954.11710681,
+        "weight": 0.0005274946337360935
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2476,
+        "area_m2": 77017367.88762747,
+        "weight": 0.030387167177522798
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2477,
+        "area_m2": 90223674.16392583,
+        "weight": 0.03559770926201689
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2478,
+        "area_m2": 32944495.93491669,
+        "weight": 0.012998235761759326
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2479,
+        "area_m2": 4295197.136780021,
+        "weight": 0.001694668060406659
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2474,
+        "area_m2": 31637562.637950525,
+        "weight": 0.01248258582884125
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2475,
+        "area_m2": 78100718.42140798,
+        "weight": 0.030814602633767927
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2476,
+        "area_m2": 83554821.83315538,
+        "weight": 0.0329665166334528
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2477,
+        "area_m2": 89744293.68571572,
+        "weight": 0.03540856991419777
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2478,
+        "area_m2": 51666881.90111159,
+        "weight": 0.020385144558057802
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2479,
+        "area_m2": 2859794.217484732,
+        "weight": 0.0011283304969187586
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2474,
+        "area_m2": 5890549.44712546,
+        "weight": 0.0023241135827756715
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2475,
+        "area_m2": 81420569.1969856,
+        "weight": 0.032124448234686104
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2476,
+        "area_m2": 93852864.79231863,
+        "weight": 0.0370296047599905
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2477,
+        "area_m2": 93852864.7923231,
+        "weight": 0.037029604759992264
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2478,
+        "area_m2": 84617158.50932953,
+        "weight": 0.03338566108181694
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2479,
+        "area_m2": 10073623.209489666,
+        "weight": 0.003974543417229809
+      },
+      {
+        "latitude_index": 1308,
+        "longitude_index": 2475,
+        "area_m2": 50627883.97855812,
+        "weight": 0.019975208404230827
+      },
+      {
+        "latitude_index": 1308,
+        "longitude_index": 2476,
+        "area_m2": 93714000.12376997,
+        "weight": 0.03697481576870225
+      },
+      {
+        "latitude_index": 1308,
+        "longitude_index": 2477,
+        "area_m2": 86989115.58244716,
+        "weight": 0.03432151565716282
+      },
+      {
+        "latitude_index": 1308,
+        "longitude_index": 2478,
+        "area_m2": 46558915.20231977,
+        "weight": 0.018369798639720582
+      },
+      {
+        "latitude_index": 1308,
+        "longitude_index": 2479,
+        "area_m2": 333348.24153047334,
+        "weight": 0.0001315223958120621
+      },
+      {
+        "latitude_index": 1309,
+        "longitude_index": 2475,
+        "area_m2": 29235804.611524414,
+        "weight": 0.011534973301035145
+      },
+      {
+        "latitude_index": 1309,
+        "longitude_index": 2476,
+        "area_m2": 85411832.11722277,
+        "weight": 0.03369919918934939
+      },
+      {
+        "latitude_index": 1309,
+        "longitude_index": 2477,
+        "area_m2": 12482935.372180637,
+        "weight": 0.004925136426034656
+      },
+      {
+        "latitude_index": 1310,
+        "longitude_index": 2475,
+        "area_m2": 18095588.474152647,
+        "weight": 0.00713960613328187
+      },
+      {
+        "latitude_index": 1310,
+        "longitude_index": 2476,
+        "area_m2": 19238124.738775812,
+        "weight": 0.007590393292486565
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "10258000": {
+    "gauge_id": "10258000",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 75.71303551475255,
+    "gages2_area_km2": 43.69,
+    "relative_area_difference_from_gages2": 0.7329603001774445,
+    "coverage_fraction": 0.9999999999998966,
+    "intersected_grid_cells": 5,
+    "largest_cell_weight": 0.6149997137016426,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/247/486",
+      "precipitation/c/0/247/487"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1238,
+        "longitude_index": 2433,
+        "area_m2": 16576537.516212936,
+        "weight": 0.21893901629376278
+      },
+      {
+        "latitude_index": 1238,
+        "longitude_index": 2434,
+        "area_m2": 46563495.16505031,
+        "weight": 0.6149997137016426
+      },
+      {
+        "latitude_index": 1238,
+        "longitude_index": 2435,
+        "area_m2": 12179378.57284461,
+        "weight": 0.16086237317050558
+      },
+      {
+        "latitude_index": 1239,
+        "longitude_index": 2434,
+        "area_m2": 331819.3557707524,
+        "weight": 0.004382592158864536
+      },
+      {
+        "latitude_index": 1239,
+        "longitude_index": 2435,
+        "area_m2": 61804.9048661236,
+        "weight": 0.0008163046752244851
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "11180500": {
+    "gauge_id": "11180500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 27.026030997259753,
+    "gages2_area_km2": 24.32,
+    "relative_area_difference_from_gages2": 0.11126772192679901,
+    "coverage_fraction": 0.9999999999999354,
+    "intersected_grid_cells": 2,
+    "largest_cell_weight": 0.9801939338614288,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/255/476"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1276,
+        "longitude_index": 2380,
+        "area_m2": 26490751.639863238,
+        "weight": 0.9801939338614288
+      },
+      {
+        "latitude_index": 1277,
+        "longitude_index": 2380,
+        "area_m2": 535279.3573947673,
+        "weight": 0.019806066138571197
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "11237500": {
+    "gauge_id": "11237500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 65.2068945874539,
+    "gages2_area_km2": 59.82,
+    "relative_area_difference_from_gages2": 0.09005173165252267,
+    "coverage_fraction": 0.9999999999998093,
+    "intersected_grid_cells": 3,
+    "largest_cell_weight": 0.6565836512581219,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/254/481"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1271,
+        "longitude_index": 2408,
+        "area_m2": 3177453.101113974,
+        "weight": 0.048728790432629135
+      },
+      {
+        "latitude_index": 1272,
+        "longitude_index": 2408,
+        "area_m2": 42813780.93542579,
+        "weight": 0.6565836512581219
+      },
+      {
+        "latitude_index": 1272,
+        "longitude_index": 2409,
+        "area_m2": 19215660.550901707,
+        "weight": 0.294687558309249
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "11299600": {
+    "gauge_id": "11299600",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 41.11649029731401,
+    "gages2_area_km2": 37.32,
+    "relative_area_difference_from_gages2": 0.10172803583370871,
+    "coverage_fraction": 0.9999999999999982,
+    "intersected_grid_cells": 2,
+    "largest_cell_weight": 0.8749232340310157,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/256/478"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1280,
+        "longitude_index": 2393,
+        "area_m2": 5142717.634383149,
+        "weight": 0.12507676596898432
+      },
+      {
+        "latitude_index": 1280,
+        "longitude_index": 2394,
+        "area_m2": 35973772.66293079,
+        "weight": 0.8749232340310157
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "11473900": {
+    "gauge_id": "11473900",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 1930.4414467415522,
+    "gages2_area_km2": 1925.01,
+    "relative_area_difference_from_gages2": 0.002821516117605727,
+    "coverage_fraction": 0.9999999999998838,
+    "intersected_grid_cells": 35,
+    "largest_cell_weight": 0.0493804419103922,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/259/473",
+      "precipitation/c/0/259/474",
+      "precipitation/c/0/260/473",
+      "precipitation/c/0/260/474"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1295,
+        "longitude_index": 2369,
+        "area_m2": 26051156.264974203,
+        "weight": 0.013494921749089945
+      },
+      {
+        "latitude_index": 1295,
+        "longitude_index": 2370,
+        "area_m2": 31106573.746317618,
+        "weight": 0.01611371005260321
+      },
+      {
+        "latitude_index": 1295,
+        "longitude_index": 2371,
+        "area_m2": 54257.42122604014,
+        "weight": 2.810622477963738e-05
+      },
+      {
+        "latitude_index": 1296,
+        "longitude_index": 2367,
+        "area_m2": 6651992.711302948,
+        "weight": 0.0034458401846540394
+      },
+      {
+        "latitude_index": 1296,
+        "longitude_index": 2368,
+        "area_m2": 72491644.29053032,
+        "weight": 0.037551848263981016
+      },
+      {
+        "latitude_index": 1296,
+        "longitude_index": 2369,
+        "area_m2": 95326051.72222362,
+        "weight": 0.0493804419103922
+      },
+      {
+        "latitude_index": 1296,
+        "longitude_index": 2370,
+        "area_m2": 90853850.86283498,
+        "weight": 0.04706376928251327
+      },
+      {
+        "latitude_index": 1296,
+        "longitude_index": 2371,
+        "area_m2": 56358207.49209795,
+        "weight": 0.029194466160697673
+      },
+      {
+        "latitude_index": 1296,
+        "longitude_index": 2372,
+        "area_m2": 52800748.59234257,
+        "weight": 0.027351644713944894
+      },
+      {
+        "latitude_index": 1297,
+        "longitude_index": 2367,
+        "area_m2": 58184781.30404232,
+        "weight": 0.030140661040126783
+      },
+      {
+        "latitude_index": 1297,
+        "longitude_index": 2368,
+        "area_m2": 95225433.74890476,
+        "weight": 0.04932832016720817
+      },
+      {
+        "latitude_index": 1297,
+        "longitude_index": 2369,
+        "area_m2": 95225433.74890941,
+        "weight": 0.04932832016721058
+      },
+      {
+        "latitude_index": 1297,
+        "longitude_index": 2370,
+        "area_m2": 95225433.74890505,
+        "weight": 0.04932832016720832
+      },
+      {
+        "latitude_index": 1297,
+        "longitude_index": 2371,
+        "area_m2": 92354194.57508737,
+        "weight": 0.047840971675667976
+      },
+      {
+        "latitude_index": 1297,
+        "longitude_index": 2372,
+        "area_m2": 35676973.2620219,
+        "weight": 0.01848125117819359
+      },
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2366,
+        "area_m2": 212872.27828549253,
+        "weight": 0.00011027129501639666
+      },
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2367,
+        "area_m2": 82481284.93055633,
+        "weight": 0.042726644244915304
+      },
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2368,
+        "area_m2": 95089497.89576705,
+        "weight": 0.04925790318907751
+      },
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2369,
+        "area_m2": 95089497.8957763,
+        "weight": 0.049257903189082304
+      },
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2370,
+        "area_m2": 94196087.8982726,
+        "weight": 0.04879510231055174
+      },
+      {
+        "latitude_index": 1298,
+        "longitude_index": 2371,
+        "area_m2": 18056661.94831836,
+        "weight": 0.009353643944393558
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2366,
+        "area_m2": 628374.221535277,
+        "weight": 0.0003255080451137231
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2367,
+        "area_m2": 40952154.905871026,
+        "weight": 0.021213880884602902
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2368,
+        "area_m2": 44302376.75905829,
+        "weight": 0.022949350177827305
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2369,
+        "area_m2": 88506640.24443819,
+        "weight": 0.045847876087534996
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2370,
+        "area_m2": 93995228.2357773,
+        "weight": 0.04869105374547645
+      },
+      {
+        "latitude_index": 1299,
+        "longitude_index": 2371,
+        "area_m2": 11633735.90072311,
+        "weight": 0.006026464009235495
+      },
+      {
+        "latitude_index": 1300,
+        "longitude_index": 2368,
+        "area_m2": 5065813.832960446,
+        "weight": 0.002624173782381107
+      },
+      {
+        "latitude_index": 1300,
+        "longitude_index": 2369,
+        "area_m2": 89243838.47889099,
+        "weight": 0.046229756737526856
+      },
+      {
+        "latitude_index": 1300,
+        "longitude_index": 2370,
+        "area_m2": 93756516.29034783,
+        "weight": 0.04856739708350805
+      },
+      {
+        "latitude_index": 1300,
+        "longitude_index": 2371,
+        "area_m2": 8039488.896297784,
+        "weight": 0.004164585727201829
+      },
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2368,
+        "area_m2": 12319167.596599815,
+        "weight": 0.0063815287520867965
+      },
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2369,
+        "area_m2": 80730142.34438823,
+        "weight": 0.041819523964668474
+      },
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2370,
+        "area_m2": 72548703.95269045,
+        "weight": 0.037581406095044186
+      },
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2371,
+        "area_m2": 6628.743051852802,
+        "weight": 3.433796483722632e-06
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "11476600": {
+    "gauge_id": "11476600",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 72.28522615304487,
+    "gages2_area_km2": 71.85,
+    "relative_area_difference_from_gages2": 0.006057427321431774,
+    "coverage_fraction": 1.0000000000000018,
+    "intersected_grid_cells": 4,
+    "largest_cell_weight": 0.6355496940434807,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/260/471",
+      "precipitation/c/0/260/472"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2359,
+        "area_m2": 11631508.785185318,
+        "weight": 0.16091128719108727
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2360,
+        "area_m2": 45940853.36543157,
+        "weight": 0.6355496940434807
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2359,
+        "area_m2": 2043793.3946480174,
+        "weight": 0.028274012594507496
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2360,
+        "area_m2": 12669070.60778011,
+        "weight": 0.17526500617092453
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "11528700": {
+    "gauge_id": "11528700",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 1982.5795963405722,
+    "gages2_area_km2": 1980.08,
+    "relative_area_difference_from_gages2": 0.0012623713893238353,
+    "coverage_fraction": 0.9999999999998949,
+    "intersected_grid_cells": 35,
+    "largest_cell_weight": 0.047548007796863544,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/260/473",
+      "precipitation/c/0/260/474",
+      "precipitation/c/0/261/472",
+      "precipitation/c/0/261/473",
+      "precipitation/c/0/261/474"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2369,
+        "area_m2": 8222395.250381793,
+        "weight": 0.004147321633673363
+      },
+      {
+        "latitude_index": 1301,
+        "longitude_index": 2370,
+        "area_m2": 5735267.23021438,
+        "weight": 0.0028928307548413633
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2368,
+        "area_m2": 21260939.010580186,
+        "weight": 0.010723876635180587
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2369,
+        "area_m2": 89143130.19626193,
+        "weight": 0.044963203677073495
+      },
+      {
+        "latitude_index": 1302,
+        "longitude_index": 2370,
+        "area_m2": 67310059.8594318,
+        "weight": 0.0339507477952861
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2366,
+        "area_m2": 1211882.2168430167,
+        "weight": 0.000611265353017869
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2367,
+        "area_m2": 50099090.21027834,
+        "weight": 0.025269648846763106
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2368,
+        "area_m2": 93561357.70860238,
+        "weight": 0.047191728332777634
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2369,
+        "area_m2": 83800119.97481996,
+        "weight": 0.04226822475602306
+      },
+      {
+        "latitude_index": 1303,
+        "longitude_index": 2370,
+        "area_m2": 5712656.862528113,
+        "weight": 0.002881426235331527
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2365,
+        "area_m2": 742571.6559538329,
+        "weight": 0.00037454821855553396
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2366,
+        "area_m2": 73525884.16767944,
+        "weight": 0.03708596835325079
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2367,
+        "area_m2": 94267710.10468826,
+        "weight": 0.04754800779686055
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2368,
+        "area_m2": 94267710.10468392,
+        "weight": 0.04754800779685836
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2369,
+        "area_m2": 94267710.10469419,
+        "weight": 0.047548007796863544
+      },
+      {
+        "latitude_index": 1304,
+        "longitude_index": 2370,
+        "area_m2": 36935838.57945318,
+        "weight": 0.018630192022369697
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2365,
+        "area_m2": 39303670.67717903,
+        "weight": 0.01982451082908829
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2366,
+        "area_m2": 94129720.15916991,
+        "weight": 0.04747840658348528
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2367,
+        "area_m2": 94129720.15916494,
+        "weight": 0.04747840658348277
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2368,
+        "area_m2": 94129720.1591658,
+        "weight": 0.04747840658348321
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2369,
+        "area_m2": 94129720.15916589,
+        "weight": 0.04747840658348325
+      },
+      {
+        "latitude_index": 1305,
+        "longitude_index": 2370,
+        "area_m2": 70623979.64293839,
+        "weight": 0.035622266956294175
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2364,
+        "area_m2": 9156973.229729353,
+        "weight": 0.004618716568369903
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2365,
+        "area_m2": 86397667.45940374,
+        "weight": 0.04357841048040889
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2366,
+        "area_m2": 93991438.26308271,
+        "weight": 0.04740865811217928
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2367,
+        "area_m2": 93991438.26307663,
+        "weight": 0.04740865811217622
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2368,
+        "area_m2": 93991438.2630773,
+        "weight": 0.04740865811217655
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2369,
+        "area_m2": 87300456.33965765,
+        "weight": 0.04403377120434672
+      },
+      {
+        "latitude_index": 1306,
+        "longitude_index": 2370,
+        "area_m2": 30396244.026301794,
+        "weight": 0.015331663900107772
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2364,
+        "area_m2": 3681337.144939313,
+        "weight": 0.0018568420414164857
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2365,
+        "area_m2": 9724218.756520426,
+        "weight": 0.004904831450132103
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2366,
+        "area_m2": 58356718.49624541,
+        "weight": 0.0294347417899215
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2367,
+        "area_m2": 63816632.02876113,
+        "weight": 0.03218868596577914
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2368,
+        "area_m2": 22943568.89182779,
+        "weight": 0.011572583988143143
+      },
+      {
+        "latitude_index": 1307,
+        "longitude_index": 2369,
+        "area_m2": 22320610.983861793,
+        "weight": 0.01125836815079875
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "12043000": {
+    "gauge_id": "12043000",
+    "geometry_version": "CAMELS full resolution, provisional",
+    "projection": "EPSG:5070 (accepted whole-basin weighting)",
+    "polygon_area_km2": 348.4125299294694,
+    "gages2_area_km2": 337.19,
+    "relative_area_difference_from_gages2": 0.03328251113458092,
+    "coverage_fraction": 0.9999999999999172,
+    "intersected_grid_cells": 12,
+    "largest_cell_weight": 0.22818092329758302,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/275/471",
+      "precipitation/c/0/275/472",
+      "precipitation/c/0/276/471",
+      "precipitation/c/0/276/472"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2356,
+        "area_m2": 5219357.023117281,
+        "weight": 0.014980394144189618
+      },
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2357,
+        "area_m2": 19457044.617214132,
+        "weight": 0.05584484754654064
+      },
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2358,
+        "area_m2": 37074659.72329968,
+        "weight": 0.10641023654002321
+      },
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2359,
+        "area_m2": 36298605.24138901,
+        "weight": 0.10418283535537627
+      },
+      {
+        "latitude_index": 1379,
+        "longitude_index": 2360,
+        "area_m2": 15555700.528806558,
+        "weight": 0.044647362515799455
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2356,
+        "area_m2": 14284554.6612622,
+        "weight": 0.040998969423272656
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2357,
+        "area_m2": 44644299.9117498,
+        "weight": 0.1281363213911711
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2358,
+        "area_m2": 73157359.61338073,
+        "weight": 0.20997338881066174
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2359,
+        "area_m2": 79501092.76774651,
+        "weight": 0.22818092329758302
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2360,
+        "area_m2": 23088845.652098063,
+        "weight": 0.06626870066003065
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2358,
+        "area_m2": 25394.51843985826,
+        "weight": 7.288635240816708e-05
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2359,
+        "area_m2": 105615.67093667487,
+        "weight": 0.00030313396294347927
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "verified_in_five_gauge_full_period"
+  },
+  "12073500": {
+    "gauge_id": "12073500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 15.820013663710059,
+    "gages2_area_km2": 15.67,
+    "relative_area_difference_from_gages2": 0.00957330336375617,
+    "coverage_fraction": 1.0000000000000002,
+    "intersected_grid_cells": 2,
+    "largest_cell_weight": 0.8619544301856317,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": false,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/274/474",
+      "precipitation/c/0/275/474"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2373,
+        "area_m2": 13636130.863032114,
+        "weight": 0.8619544301856317
+      },
+      {
+        "latitude_index": 1375,
+        "longitude_index": 2373,
+        "area_m2": 2183882.8006779472,
+        "weight": 0.13804556981436827
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "12114500": {
+    "gauge_id": "12114500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 66.57128455230115,
+    "gages2_area_km2": 66.56,
+    "relative_area_difference_from_gages2": 0.0001695395477936401,
+    "coverage_fraction": 0.9999999999999988,
+    "intersected_grid_cells": 4,
+    "largest_cell_weight": 0.8650437138601156,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/274/476",
+      "precipitation/c/0/274/477"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2384,
+        "area_m2": 2239769.9592749337,
+        "weight": 0.033644685908310525
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2385,
+        "area_m2": 57587071.22556105,
+        "weight": 0.8650437138601156
+      },
+      {
+        "latitude_index": 1373,
+        "longitude_index": 2386,
+        "area_m2": 4854098.259060003,
+        "weight": 0.07291579682898305
+      },
+      {
+        "latitude_index": 1374,
+        "longitude_index": 2385,
+        "area_m2": 1890345.108405075,
+        "weight": 0.02839580340259086
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "12147600": {
+    "gauge_id": "12147600",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 16.065852194170937,
+    "gages2_area_km2": 14.13,
+    "relative_area_difference_from_gages2": 0.13700298614090123,
+    "coverage_fraction": 1.0000000000000002,
+    "intersected_grid_cells": 2,
+    "largest_cell_weight": 0.6625467510270956,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/275/476",
+      "precipitation/c/0/275/477"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1377,
+        "longitude_index": 2384,
+        "area_m2": 10644378.173729489,
+        "weight": 0.6625467510270956
+      },
+      {
+        "latitude_index": 1377,
+        "longitude_index": 2385,
+        "area_m2": 5421474.020441447,
+        "weight": 0.3374532489729044
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "12178100": {
+    "gauge_id": "12178100",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 72.59796654871775,
+    "gages2_area_km2": 69.68,
+    "relative_area_difference_from_gages2": 0.04187667262798134,
+    "coverage_fraction": 0.9999999999996892,
+    "intersected_grid_cells": 5,
+    "largest_cell_weight": 0.7462028924978585,
+    "small_basin_or_dominant_cell": true,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/277/477"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1386,
+        "longitude_index": 2387,
+        "area_m2": 12446958.846206844,
+        "weight": 0.17145051628764324
+      },
+      {
+        "latitude_index": 1386,
+        "longitude_index": 2388,
+        "area_m2": 54172812.62809913,
+        "weight": 0.7462028924978585
+      },
+      {
+        "latitude_index": 1386,
+        "longitude_index": 2389,
+        "area_m2": 548603.0240202552,
+        "weight": 0.007556727138525001
+      },
+      {
+        "latitude_index": 1387,
+        "longitude_index": 2387,
+        "area_m2": 878743.7032687612,
+        "weight": 0.01210424678602179
+      },
+      {
+        "latitude_index": 1387,
+        "longitude_index": 2388,
+        "area_m2": 4550848.347100197,
+        "weight": 0.06268561728995135
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "12189500": {
+    "gauge_id": "12189500",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 1858.6200664780004,
+    "gages2_area_km2": 1855.32,
+    "relative_area_difference_from_gages2": 0.0017787047398833966,
+    "coverage_fraction": 0.9999999999998668,
+    "intersected_grid_cells": 36,
+    "largest_cell_weight": 0.04455839429221576,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": false,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/276/476",
+      "precipitation/c/0/276/477",
+      "precipitation/c/0/276/478"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2385,
+        "area_m2": 6780781.164322747,
+        "weight": 0.0036482879350231696
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2386,
+        "area_m2": 66879022.211568244,
+        "weight": 0.035983159451361046
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2387,
+        "area_m2": 64236304.00877641,
+        "weight": 0.03456128832747933
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2388,
+        "area_m2": 61715661.78702582,
+        "weight": 0.033205098180168896
+      },
+      {
+        "latitude_index": 1380,
+        "longitude_index": 2389,
+        "area_m2": 10013371.624766933,
+        "weight": 0.005387530138821295
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2383,
+        "area_m2": 6487481.220815969,
+        "weight": 0.003490482717702662
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2384,
+        "area_m2": 27076772.219261397,
+        "weight": 0.014568212572123061
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2385,
+        "area_m2": 36162033.81684062,
+        "weight": 0.019456388354490775
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2386,
+        "area_m2": 81417744.79680027,
+        "weight": 0.04380548034816713
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2387,
+        "area_m2": 82817125.76153888,
+        "weight": 0.04455839429221517
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2388,
+        "area_m2": 82817125.76153997,
+        "weight": 0.04455839429221576
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2389,
+        "area_m2": 74389044.30193457,
+        "weight": 0.0400238034892781
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2390,
+        "area_m2": 47848469.07817259,
+        "weight": 0.025744082903855447
+      },
+      {
+        "latitude_index": 1381,
+        "longitude_index": 2391,
+        "area_m2": 92848.54705494776,
+        "weight": 4.9955635758793814e-05
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2383,
+        "area_m2": 3192539.514558673,
+        "weight": 0.0017176934501782358
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2384,
+        "area_m2": 54909463.031257704,
+        "weight": 0.029543134727537904
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2385,
+        "area_m2": 82657830.72913343,
+        "weight": 0.04447268821635894
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2386,
+        "area_m2": 82657830.72913603,
+        "weight": 0.04447268821636034
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2387,
+        "area_m2": 82657830.7291312,
+        "weight": 0.04447268821635775
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2388,
+        "area_m2": 82657830.72913344,
+        "weight": 0.04447268821635895
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2389,
+        "area_m2": 82657830.72913255,
+        "weight": 0.04447268821635847
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2390,
+        "area_m2": 76095450.55553184,
+        "weight": 0.040941907347282314
+      },
+      {
+        "latitude_index": 1382,
+        "longitude_index": 2391,
+        "area_m2": 11487135.256701808,
+        "weight": 0.006180464455261657
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2384,
+        "area_m2": 47474692.761648834,
+        "weight": 0.025542978695811416
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2385,
+        "area_m2": 82498275.69783181,
+        "weight": 0.04438684225236696
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2386,
+        "area_m2": 82498275.69783339,
+        "weight": 0.04438684225236782
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2387,
+        "area_m2": 82498275.69782925,
+        "weight": 0.04438684225236558
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2388,
+        "area_m2": 82498275.69783235,
+        "weight": 0.044386842252367255
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2389,
+        "area_m2": 77571853.43668664,
+        "weight": 0.0417362616684173
+      },
+      {
+        "latitude_index": 1383,
+        "longitude_index": 2390,
+        "area_m2": 21960855.92401735,
+        "weight": 0.011815677835457297
+      },
+      {
+        "latitude_index": 1384,
+        "longitude_index": 2384,
+        "area_m2": 36162956.13494601,
+        "weight": 0.019456884592598835
+      },
+      {
+        "latitude_index": 1384,
+        "longitude_index": 2385,
+        "area_m2": 59295626.42116778,
+        "weight": 0.031903037899261556
+      },
+      {
+        "latitude_index": 1384,
+        "longitude_index": 2386,
+        "area_m2": 32198730.48664259,
+        "weight": 0.017323998092661292
+      },
+      {
+        "latitude_index": 1384,
+        "longitude_index": 2387,
+        "area_m2": 28001102.551783144,
+        "weight": 0.015065533325940938
+      },
+      {
+        "latitude_index": 1384,
+        "longitude_index": 2388,
+        "area_m2": 9516704.370263927,
+        "weight": 0.005120306480010685
+      },
+      {
+        "latitude_index": 1384,
+        "longitude_index": 2389,
+        "area_m2": 8736913.29513358,
+        "weight": 0.004700752699657866
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  },
+  "14137000": {
+    "gauge_id": "14137000",
+    "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+    "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+    "polygon_area_km2": 676.4553083246795,
+    "gages2_area_km2": 674.24,
+    "relative_area_difference_from_gages2": 0.0032856376433902934,
+    "coverage_fraction": 0.9999999999997858,
+    "intersected_grid_cells": 14,
+    "largest_cell_weight": 0.12886292893543447,
+    "small_basin_or_dominant_cell": false,
+    "steep_mean_slope": true,
+    "potential_coastal_region_geographic_proxy": true,
+    "rainfall_tile_keys": [
+      "precipitation/c/0/270/475",
+      "precipitation/c/0/270/476"
+    ],
+    "cell_weights": [
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2380,
+        "area_m2": 16339758.256855883,
+        "weight": 0.02415497085435947
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2381,
+        "area_m2": 59875321.8296606,
+        "weight": 0.08851334462576936
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2382,
+        "area_m2": 59113262.252030015,
+        "weight": 0.08738679632575219
+      },
+      {
+        "latitude_index": 1352,
+        "longitude_index": 2383,
+        "area_m2": 19515803.342383794,
+        "weight": 0.028850100076413233
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2379,
+        "area_m2": 10222798.97282616,
+        "weight": 0.01511230505108505
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2380,
+        "area_m2": 71911716.83310384,
+        "weight": 0.10630667828036858
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2381,
+        "area_m2": 87170012.3246199,
+        "weight": 0.1288629289354315
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2382,
+        "area_m2": 87170012.32462192,
+        "weight": 0.12886292893543447
+      },
+      {
+        "latitude_index": 1353,
+        "longitude_index": 2383,
+        "area_m2": 50217068.71526267,
+        "weight": 0.07423560447717063
+      },
+      {
+        "latitude_index": 1354,
+        "longitude_index": 2379,
+        "area_m2": 34153440.4958432,
+        "weight": 0.0504888350723945
+      },
+      {
+        "latitude_index": 1354,
+        "longitude_index": 2380,
+        "area_m2": 44238652.96449465,
+        "weight": 0.06539774678399127
+      },
+      {
+        "latitude_index": 1354,
+        "longitude_index": 2381,
+        "area_m2": 57598421.6037818,
+        "weight": 0.08514741608938414
+      },
+      {
+        "latitude_index": 1354,
+        "longitude_index": 2382,
+        "area_m2": 61311861.18751636,
+        "weight": 0.09063697251393513
+      },
+      {
+        "latitude_index": 1354,
+        "longitude_index": 2383,
+        "area_m2": 17617177.221533854,
+        "weight": 0.02604337197851048
+      }
+    ],
+    "geometric_coverage_verified": true,
+    "rainfall_frame_validity": "not_evaluated_metadata_only"
+  }
+}

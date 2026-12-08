@@ -1,0 +1,127 @@
+{
+  "operation": "stage_03_camels_index",
+  "schema_version": 1,
+  "status": "stopped",
+  "gate_a": "CONDITIONAL PASS",
+  "gate_b": "PENDING",
+  "archive_body_cap_bytes": 4194304,
+  "archive_body_bytes_observed_this_run": 0,
+  "rainfall_archive_body_bytes": 0,
+  "archive_members_opened": 0,
+  "protected_outcomes_accessed": false,
+  "outputs": {
+    "outputs/tables/stage_03_camels_index_native_geometry.json": {
+      "sha256": "5fed62685ead0f993cb1c7b16dd4ac81fe994446e5ebe129017510c318c068cf",
+      "bytes": 57231
+    }
+  },
+  "native_geometry": {
+    "failed_native_geometry_count": 163,
+    "affected_group_count": 151,
+    "counts_by_reason": {
+      "Ring Self-intersection": 163
+    }
+  },
+  "cache_inspection": [
+    {
+      "source": "colab_memory_tail",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/interim/stage_02/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/interim/stage_02_data_feasibility/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/interim/stage_03_catchment_screen/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/raw/camels/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/raw/camels/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+      "status": "unavailable"
+    }
+  ],
+  "catalog_attempts": [
+    {
+      "url": "https://zenodo.org/api/records/15529996/files",
+      "http_status": 200
+    }
+  ],
+  "provider_catalog": {
+    "method": "zenodo_files_api",
+    "size_bytes": 3406626583,
+    "checksum": "md5:8e9a466710e8270b58f01d332a87184f",
+    "metadata_url": "https://zenodo.org/api/records/15529996/files"
+  },
+  "head_attempts": [
+    {
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "status_code": 200,
+      "headers": {
+        "Content-Length": "3406626583",
+        "Last-Modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "Retry-After": "60"
+      }
+    }
+  ],
+  "range_support_evidence": {
+    "method": "verified_stage_02_exact_get",
+    "source_doi": "10.5065/D6MW2F4D",
+    "source_record": 15529996,
+    "release": "CAMELS-US v1.2",
+    "source_url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+    "retrieved_at_utc": "2026-12-04T13:14:29.759557+00:00",
+    "content_range": "bytes 3402432279-3406626582/3406626583",
+    "transfer_bytes": 4194304,
+    "receipt_path": "outputs/tables/stage_02_camels_pilot_audit.json",
+    "receipt_sha256": "c963bdeef7982afe3188e26099d841ebd973a4056ca90ed53968aeea7466d699"
+  },
+  "transfer": {
+    "source": {
+      "record": "15529996",
+      "file": "basin_timeseries_v1p2_metForcing_obsFlow.zip",
+      "archive_bytes": 3406626583,
+      "provider_archive_md5": "8e9a466710e8270b58f01d332a87184f",
+      "archive_url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1"
+    },
+    "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+    "archive_bytes_charged": 4194304,
+    "archive_bytes_observed": 0,
+    "content_range_expected": "bytes 3402432279-3406626582/3406626583",
+    "reserved_at_utc": "2026-12-08T11:05:48.831382+00:00",
+    "request_headers": {
+      "Range": "bytes=3402432279-3406626582",
+      "Accept-Encoding": "identity",
+      "If-Unmodified-Since": "Mon, 30 Nov 2026 22:46:25 GMT"
+    },
+    "preflight_headers": {
+      "Content-Length": "3406626583",
+      "Last-Modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+      "Retry-After": "60"
+    },
+    "status": "stopped",
+    "http_status": 206,
+    "response_headers": {
+      "Content-Range": "bytes 3402432279-3406626582/3406626583",
+      "Content-Length": "4194304",
+      "Accept-Ranges": "bytes",
+      "Retry-After": "59"
+    },
+    "issue": "Archive version validator changed or disappeared before body read: Last-Modified."
+  },
+  "archive_body_request_started_this_run": true,
+  "error": "ValueError: Archive version validator changed or disappeared before body read: Last-Modified.",
+  "wall_seconds": 4.243,
+  "peak_rss_bytes": 838316032,
+  "transfer_ledger": "data/interim/stage_03_camels_index/transfer_ledger.json",
+  "transfer_ledger_sha256": "5feac6b6b24b1c6afbc38782bc70f95002165ea36c42ede7095952ff6df3a70f",
+  "archive_body_bytes_charged_cumulative": 4194304,
+  "archive_body_bytes_observed_cumulative": 0
+}

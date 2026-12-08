@@ -1,0 +1,28 @@
+{
+  "protocol": "HydroShift-US Stage 03 native geometry validation",
+  "source_crs": "EPSG:4269",
+  "area_crs": "EPSG:5070",
+  "native_failure_count": 163,
+  "valid_held_count": 18,
+  "relative_area_reference_max": 0.02,
+  "reference_iou_min": 0.98,
+  "same_reach_outlet_distance_m_max": 100,
+  "grid_coverage_absolute_error_max": 0.001,
+  "grid_weight_sum_absolute_error_max": 1e-9,
+  "grid_weight_reference_tv_max": 0.02,
+  "between_method_iou_min": 0.99,
+  "between_method_weight_tv_max": 0.02,
+  "material_overlap_min": 0.05,
+  "geometric_nesting_min": 0.95,
+  "rank_decimals": 12,
+  "rank_ascending": [
+    "one_minus_iou_to_proxy",
+    "grid_weight_tv_to_proxy",
+    "one_minus_iou_to_reference",
+    "grid_weight_tv_to_reference",
+    "stable_method_order"
+  ],
+  "stable_method_order": ["linework", "structure"],
+  "diagnostic_method": "buffer_zero",
+  "rank_without_reference_is_diagnostic_only": true
+}

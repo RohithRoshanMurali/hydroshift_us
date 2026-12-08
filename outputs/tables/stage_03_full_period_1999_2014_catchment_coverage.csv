@@ -1,0 +1,6 @@
+group,basin_days,daymet_precip_mm,pardig_right_mm,pardig_trapezoid_mm,pardig_local_standard_mm,all_rainfall_variants_basin_days,daymet_weather_complete_basin_days,discharge_available_basin_days,eligible_within_period_pairs,eligible_within_period_pairs_all_windows
+02481510,5844,5844,5844,5844,5844,5844,5844,5759,5758,5758
+03049800,5844,5844,5844,5844,5844,5844,5844,5781,5780,5780
+06623800,5844,5844,5844,5844,5844,5844,5844,5752,5751,5751
+09447800,5844,5844,5844,5844,5844,5844,5844,5844,5843,5843
+12043000,5844,5844,5844,5844,5844,5844,5844,5844,5843,5843

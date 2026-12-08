@@ -1,0 +1,2656 @@
+{
+  "status": "passed",
+  "scope": [
+    "11528700",
+    "08271000",
+    "11180500",
+    "03237280",
+    "11473900"
+  ],
+  "year": 2004,
+  "acquisition": {
+    "archive_body_cap_bytes": 46472968,
+    "archive_bytes_observed_this_run": 46472968,
+    "archive_bytes_observed_cumulative": 46472968,
+    "archive_bytes_charged_cumulative": 46472968,
+    "reused_tiles": {},
+    "acquired_tiles": {
+      "precipitation/c/0/253/508": "51d78208db5bdae1dc628014b3b387f612f19897f29694c36de2601956b96df8",
+      "precipitation/c/0/253/509": "a5f2300d53116df3de58e2f02fff5f97dbe039f5219b0c6da55a164a14e9d49a",
+      "precipitation/c/0/255/476": "61963d3826e0bde95c09b63efdfcd7fdad13e617a9c02deb34ecc7550f950bfc",
+      "precipitation/c/0/257/553": "69088caa2b8f5e57bffc360db074c8afd74c15e0d642db0727f7dada7a81b99d",
+      "precipitation/c/0/259/473": "d31e536b89979273b5b177173eb34d55a112955f4fd882dfae22cbb3575043f4",
+      "precipitation/c/0/259/474": "0a95f0e684f22322a4b5fcde19f71394e8ba4140c94f7cf1550b5c083de6eda6",
+      "precipitation/c/0/260/473": "292daff709db5510a40a3d2b4df9f6137b5edba45544546a8718ae21ebf8fbb7",
+      "precipitation/c/0/260/474": "1c772571bdc225c253e87affd0993c2b7e1c628a7b3f729519d5c7c874136888",
+      "precipitation/c/0/261/472": "cf18dbc87120218394663c9540117cabeab3f811befd065dc9da27e12a37b540",
+      "precipitation/c/0/261/473": "d9eabedb6fde782c42cb7731df01a1ba24f3a21ce043dc4bf1dd90a2aae1e14d",
+      "precipitation/c/0/261/474": "cbbe9b88ad211ea177e6ce8c08b54b756ae80bbeb8a35557305732558fd2ad24"
+    },
+    "wall_seconds": 85.75727531700068,
+    "max_object_staging_bytes": 6317849
+  },
+  "benchmarks": {
+    "interrupt": {
+      "exit_code": 75,
+      "phase": "interrupt",
+      "built_checkpoints": [
+        "11528700"
+      ],
+      "reused_checkpoints": [],
+      "checkpoint_sha256": {
+        "11528700": "2b72dffc10b50967ee74d2f0feeb19918328989bdcd7601c65c38b5863280c06"
+      },
+      "checkpoint_bytes": 494377,
+      "archive_body_bytes": 0,
+      "tiles_decoded": 5,
+      "compressed_rainfall_bytes_read": 22946874,
+      "decoded_rainfall_bytes": 438288000,
+      "wall_seconds": 2.994392003998655,
+      "peak_rss_bytes": 901648384
+    },
+    "resume": {
+      "exit_code": 0,
+      "phase": "resume",
+      "built_checkpoints": [
+        "08271000",
+        "11180500",
+        "03237280",
+        "11473900"
+      ],
+      "reused_checkpoints": [
+        "11528700"
+      ],
+      "checkpoint_sha256": {
+        "11528700": "2b72dffc10b50967ee74d2f0feeb19918328989bdcd7601c65c38b5863280c06",
+        "08271000": "41d3279a5fdf0991862c7205a43cb92242c63c5b07b40a5192e09d0bc5bb6a53",
+        "11180500": "4e55556d87b3d2ffe0ab3b70c76e0a605b7a385e81d1c5781a5d9381d1c43d16",
+        "03237280": "8c19c74414976fb011c4b4acd48c98b5ea86b614b5809e398bf3fbf08cda1368",
+        "11473900": "1ef5caa087a48a97c46a223e2d8abcb910734b0fd0b1478ccc6a21909323133e"
+      },
+      "checkpoint_bytes": 2459608,
+      "archive_body_bytes": 0,
+      "tiles_decoded": 8,
+      "compressed_rainfall_bytes_read": 31613241,
+      "decoded_rainfall_bytes": 701260800,
+      "dataset_sha256": "1a3871fc6219848ed493861d615f29a36ce27bfc530c251dfa94d47b48151b21",
+      "dataset_bytes": 504668,
+      "wall_seconds": 3.755533736999496,
+      "peak_rss_bytes": 901648384
+    },
+    "warm": {
+      "exit_code": 0,
+      "phase": "warm",
+      "built_checkpoints": [
+        "11528700",
+        "08271000",
+        "11180500",
+        "03237280",
+        "11473900"
+      ],
+      "reused_checkpoints": [],
+      "checkpoint_sha256": {
+        "11528700": "2b72dffc10b50967ee74d2f0feeb19918328989bdcd7601c65c38b5863280c06",
+        "08271000": "41d3279a5fdf0991862c7205a43cb92242c63c5b07b40a5192e09d0bc5bb6a53",
+        "11180500": "4e55556d87b3d2ffe0ab3b70c76e0a605b7a385e81d1c5781a5d9381d1c43d16",
+        "03237280": "8c19c74414976fb011c4b4acd48c98b5ea86b614b5809e398bf3fbf08cda1368",
+        "11473900": "1ef5caa087a48a97c46a223e2d8abcb910734b0fd0b1478ccc6a21909323133e"
+      },
+      "checkpoint_bytes": 2459608,
+      "archive_body_bytes": 0,
+      "tiles_decoded": 11,
+      "compressed_rainfall_bytes_read": 46472968,
+      "decoded_rainfall_bytes": 964233600,
+      "dataset_sha256": "1a3871fc6219848ed493861d615f29a36ce27bfc530c251dfa94d47b48151b21",
+      "dataset_bytes": 504668,
+      "wall_seconds": 4.850777788000414,
+      "peak_rss_bytes": 901648384
+    }
+  },
+  "geometry_verification_wall_seconds": 1.1883877660002327,
+  "coordinate_verification_wall_seconds": 0.03113901500000793,
+  "archive_verification_wall_seconds": 26.759221434998835,
+  "local_camels_extraction_and_integrity_wall_seconds": 1.024688335000974,
+  "dataset": "data/processed/stage_03_expansion_trial_2004.csv",
+  "artifacts": {
+    "input_sha256": "bde223a245cff72780e4c36fbe40d2e1c49532d62f281b0b897c3f7b711c037f",
+    "dataset_sha256": "1a3871fc6219848ed493861d615f29a36ce27bfc530c251dfa94d47b48151b21",
+    "checkpoint_sha256": {
+      "11528700": "2b72dffc10b50967ee74d2f0feeb19918328989bdcd7601c65c38b5863280c06",
+      "08271000": "41d3279a5fdf0991862c7205a43cb92242c63c5b07b40a5192e09d0bc5bb6a53",
+      "11180500": "4e55556d87b3d2ffe0ab3b70c76e0a605b7a385e81d1c5781a5d9381d1c43d16",
+      "03237280": "8c19c74414976fb011c4b4acd48c98b5ea86b614b5809e398bf3fbf08cda1368",
+      "11473900": "1ef5caa087a48a97c46a223e2d8abcb910734b0fd0b1478ccc6a21909323133e"
+    }
+  },
+  "verified_archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+  "coverage": {
+    "common_daymet_input_fields": [
+      "daymet_precip_mm",
+      "daymet_srad_w_m2",
+      "daymet_tmax_c",
+      "daymet_tmin_c",
+      "daymet_vp_pa"
+    ],
+    "all": {
+      "basin_days": 1830,
+      "daymet_rows_present": 1830,
+      "daymet_weather_complete_basin_days": 1830,
+      "discharge_rows_present": 1830,
+      "discharge_available_basin_days": 1830,
+      "discharge_quality_flags": {
+        "A": 1652,
+        "A:e": 178
+      },
+      "eligible_target_quality_flags": {
+        "A": 1649,
+        "A:e": 176
+      },
+      "depths_available_basin_days": {
+        "daymet_precip_mm": 1830,
+        "pardig_right_mm": 1830,
+        "pardig_trapezoid_mm": 1830,
+        "pardig_local_standard_mm": 1830
+      },
+      "common_rain_basin_days": 1830,
+      "within_block_pair_candidates": 1825,
+      "eligible_within_block_pairs": 1825,
+      "eligible_within_block_pairs_all_windows": 1825,
+      "history_counts": {
+        "daymet_history_days": {
+          "30": {
+            "basin_days": 1685,
+            "eligible_within_block_pairs": 1680
+          },
+          "90": {
+            "basin_days": 1385,
+            "eligible_within_block_pairs": 1380
+          },
+          "180": {
+            "basin_days": 935,
+            "eligible_within_block_pairs": 930
+          },
+          "365": {
+            "basin_days": 10,
+            "eligible_within_block_pairs": 5
+          }
+        },
+        "common_utc_history_days": {
+          "30": {
+            "basin_days": 1685,
+            "eligible_within_block_pairs": 1680
+          },
+          "90": {
+            "basin_days": 1385,
+            "eligible_within_block_pairs": 1380
+          },
+          "180": {
+            "basin_days": 935,
+            "eligible_within_block_pairs": 930
+          },
+          "365": {
+            "basin_days": 10,
+            "eligible_within_block_pairs": 5
+          }
+        },
+        "common_all_windows_history_days": {
+          "30": {
+            "basin_days": 1685,
+            "eligible_within_block_pairs": 1680
+          },
+          "90": {
+            "basin_days": 1385,
+            "eligible_within_block_pairs": 1380
+          },
+          "180": {
+            "basin_days": 935,
+            "eligible_within_block_pairs": 930
+          },
+          "365": {
+            "basin_days": 10,
+            "eligible_within_block_pairs": 5
+          }
+        }
+      },
+      "eligible_pairs_by_variant": {
+        "pardig_right_mm": 1825,
+        "pardig_trapezoid_mm": 1825,
+        "pardig_local_standard_mm": 1825
+      },
+      "rain_and_target_pairs_by_variant": {
+        "pardig_right_mm": 1825,
+        "pardig_trapezoid_mm": 1825,
+        "pardig_local_standard_mm": 1825
+      },
+      "daymet_field_availability_basin_days": {
+        "daymet_day_length_s": 1830,
+        "daymet_precip_mm": 1830,
+        "daymet_srad_w_m2": 1830,
+        "daymet_swe_mm": 1830,
+        "daymet_tmax_c": 1830,
+        "daymet_tmin_c": 1830,
+        "daymet_vp_pa": 1830
+      },
+      "leap_days": 5,
+      "source_hours": [
+        12
+      ]
+    },
+    "by_gauge": {
+      "11528700": {
+        "basin_days": 366,
+        "daymet_rows_present": 366,
+        "daymet_weather_complete_basin_days": 366,
+        "discharge_rows_present": 366,
+        "discharge_available_basin_days": 366,
+        "discharge_quality_flags": {
+          "A": 366
+        },
+        "eligible_target_quality_flags": {
+          "A": 365
+        },
+        "depths_available_basin_days": {
+          "daymet_precip_mm": 366,
+          "pardig_right_mm": 366,
+          "pardig_trapezoid_mm": 366,
+          "pardig_local_standard_mm": 366
+        },
+        "common_rain_basin_days": 366,
+        "within_block_pair_candidates": 365,
+        "eligible_within_block_pairs": 365,
+        "eligible_within_block_pairs_all_windows": 365,
+        "history_counts": {
+          "daymet_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_utc_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_all_windows_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          }
+        },
+        "eligible_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "rain_and_target_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "daymet_field_availability_basin_days": {
+          "daymet_day_length_s": 366,
+          "daymet_precip_mm": 366,
+          "daymet_srad_w_m2": 366,
+          "daymet_swe_mm": 366,
+          "daymet_tmax_c": 366,
+          "daymet_tmin_c": 366,
+          "daymet_vp_pa": 366
+        },
+        "leap_days": 1,
+        "source_hours": [
+          12
+        ]
+      },
+      "08271000": {
+        "basin_days": 366,
+        "daymet_rows_present": 366,
+        "daymet_weather_complete_basin_days": 366,
+        "discharge_rows_present": 366,
+        "discharge_available_basin_days": 366,
+        "discharge_quality_flags": {
+          "A:e": 128,
+          "A": 238
+        },
+        "eligible_target_quality_flags": {
+          "A:e": 127,
+          "A": 238
+        },
+        "depths_available_basin_days": {
+          "daymet_precip_mm": 366,
+          "pardig_right_mm": 366,
+          "pardig_trapezoid_mm": 366,
+          "pardig_local_standard_mm": 366
+        },
+        "common_rain_basin_days": 366,
+        "within_block_pair_candidates": 365,
+        "eligible_within_block_pairs": 365,
+        "eligible_within_block_pairs_all_windows": 365,
+        "history_counts": {
+          "daymet_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_utc_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_all_windows_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          }
+        },
+        "eligible_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "rain_and_target_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "daymet_field_availability_basin_days": {
+          "daymet_day_length_s": 366,
+          "daymet_precip_mm": 366,
+          "daymet_srad_w_m2": 366,
+          "daymet_swe_mm": 366,
+          "daymet_tmax_c": 366,
+          "daymet_tmin_c": 366,
+          "daymet_vp_pa": 366
+        },
+        "leap_days": 1,
+        "source_hours": [
+          12
+        ]
+      },
+      "11180500": {
+        "basin_days": 366,
+        "daymet_rows_present": 366,
+        "daymet_weather_complete_basin_days": 366,
+        "discharge_rows_present": 366,
+        "discharge_available_basin_days": 366,
+        "discharge_quality_flags": {
+          "A": 336,
+          "A:e": 30
+        },
+        "eligible_target_quality_flags": {
+          "A": 335,
+          "A:e": 30
+        },
+        "depths_available_basin_days": {
+          "daymet_precip_mm": 366,
+          "pardig_right_mm": 366,
+          "pardig_trapezoid_mm": 366,
+          "pardig_local_standard_mm": 366
+        },
+        "common_rain_basin_days": 366,
+        "within_block_pair_candidates": 365,
+        "eligible_within_block_pairs": 365,
+        "eligible_within_block_pairs_all_windows": 365,
+        "history_counts": {
+          "daymet_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_utc_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_all_windows_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          }
+        },
+        "eligible_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "rain_and_target_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "daymet_field_availability_basin_days": {
+          "daymet_day_length_s": 366,
+          "daymet_precip_mm": 366,
+          "daymet_srad_w_m2": 366,
+          "daymet_swe_mm": 366,
+          "daymet_tmax_c": 366,
+          "daymet_tmin_c": 366,
+          "daymet_vp_pa": 366
+        },
+        "leap_days": 1,
+        "source_hours": [
+          12
+        ]
+      },
+      "03237280": {
+        "basin_days": 366,
+        "daymet_rows_present": 366,
+        "daymet_weather_complete_basin_days": 366,
+        "discharge_rows_present": 366,
+        "discharge_available_basin_days": 366,
+        "discharge_quality_flags": {
+          "A": 351,
+          "A:e": 15
+        },
+        "eligible_target_quality_flags": {
+          "A": 350,
+          "A:e": 15
+        },
+        "depths_available_basin_days": {
+          "daymet_precip_mm": 366,
+          "pardig_right_mm": 366,
+          "pardig_trapezoid_mm": 366,
+          "pardig_local_standard_mm": 366
+        },
+        "common_rain_basin_days": 366,
+        "within_block_pair_candidates": 365,
+        "eligible_within_block_pairs": 365,
+        "eligible_within_block_pairs_all_windows": 365,
+        "history_counts": {
+          "daymet_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_utc_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_all_windows_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          }
+        },
+        "eligible_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "rain_and_target_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "daymet_field_availability_basin_days": {
+          "daymet_day_length_s": 366,
+          "daymet_precip_mm": 366,
+          "daymet_srad_w_m2": 366,
+          "daymet_swe_mm": 366,
+          "daymet_tmax_c": 366,
+          "daymet_tmin_c": 366,
+          "daymet_vp_pa": 366
+        },
+        "leap_days": 1,
+        "source_hours": [
+          12
+        ]
+      },
+      "11473900": {
+        "basin_days": 366,
+        "daymet_rows_present": 366,
+        "daymet_weather_complete_basin_days": 366,
+        "discharge_rows_present": 366,
+        "discharge_available_basin_days": 366,
+        "discharge_quality_flags": {
+          "A:e": 5,
+          "A": 361
+        },
+        "eligible_target_quality_flags": {
+          "A:e": 4,
+          "A": 361
+        },
+        "depths_available_basin_days": {
+          "daymet_precip_mm": 366,
+          "pardig_right_mm": 366,
+          "pardig_trapezoid_mm": 366,
+          "pardig_local_standard_mm": 366
+        },
+        "common_rain_basin_days": 366,
+        "within_block_pair_candidates": 365,
+        "eligible_within_block_pairs": 365,
+        "eligible_within_block_pairs_all_windows": 365,
+        "history_counts": {
+          "daymet_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_utc_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          },
+          "common_all_windows_history_days": {
+            "30": {
+              "basin_days": 337,
+              "eligible_within_block_pairs": 336
+            },
+            "90": {
+              "basin_days": 277,
+              "eligible_within_block_pairs": 276
+            },
+            "180": {
+              "basin_days": 187,
+              "eligible_within_block_pairs": 186
+            },
+            "365": {
+              "basin_days": 2,
+              "eligible_within_block_pairs": 1
+            }
+          }
+        },
+        "eligible_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "rain_and_target_pairs_by_variant": {
+          "pardig_right_mm": 365,
+          "pardig_trapezoid_mm": 365,
+          "pardig_local_standard_mm": 365
+        },
+        "daymet_field_availability_basin_days": {
+          "daymet_day_length_s": 366,
+          "daymet_precip_mm": 366,
+          "daymet_srad_w_m2": 366,
+          "daymet_swe_mm": 366,
+          "daymet_tmax_c": 366,
+          "daymet_tmin_c": 366,
+          "daymet_vp_pa": 366
+        },
+        "leap_days": 1,
+        "source_hours": [
+          12
+        ]
+      }
+    }
+  },
+  "spatial": {
+    "11528700": {
+      "gauge_id": "11528700",
+      "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+      "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+      "polygon_area_km2": 1982.5795963405722,
+      "gages2_area_km2": 1980.08,
+      "relative_area_difference_from_gages2": 0.0012623713893238353,
+      "coverage_fraction": 0.9999999999998949,
+      "intersected_grid_cells": 35,
+      "largest_cell_weight": 0.047548007796863544,
+      "small_basin_or_dominant_cell": false,
+      "steep_mean_slope": true,
+      "potential_coastal_region_geographic_proxy": true,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/260/473",
+        "precipitation/c/0/260/474",
+        "precipitation/c/0/261/472",
+        "precipitation/c/0/261/473",
+        "precipitation/c/0/261/474"
+      ],
+      "cell_weights": [
+        {
+          "latitude_index": 1301,
+          "longitude_index": 2369,
+          "area_m2": 8222395.250381793,
+          "weight": 0.004147321633673363
+        },
+        {
+          "latitude_index": 1301,
+          "longitude_index": 2370,
+          "area_m2": 5735267.23021438,
+          "weight": 0.0028928307548413633
+        },
+        {
+          "latitude_index": 1302,
+          "longitude_index": 2368,
+          "area_m2": 21260939.010580186,
+          "weight": 0.010723876635180587
+        },
+        {
+          "latitude_index": 1302,
+          "longitude_index": 2369,
+          "area_m2": 89143130.19626193,
+          "weight": 0.044963203677073495
+        },
+        {
+          "latitude_index": 1302,
+          "longitude_index": 2370,
+          "area_m2": 67310059.8594318,
+          "weight": 0.0339507477952861
+        },
+        {
+          "latitude_index": 1303,
+          "longitude_index": 2366,
+          "area_m2": 1211882.2168430167,
+          "weight": 0.000611265353017869
+        },
+        {
+          "latitude_index": 1303,
+          "longitude_index": 2367,
+          "area_m2": 50099090.21027834,
+          "weight": 0.025269648846763106
+        },
+        {
+          "latitude_index": 1303,
+          "longitude_index": 2368,
+          "area_m2": 93561357.70860238,
+          "weight": 0.047191728332777634
+        },
+        {
+          "latitude_index": 1303,
+          "longitude_index": 2369,
+          "area_m2": 83800119.97481996,
+          "weight": 0.04226822475602306
+        },
+        {
+          "latitude_index": 1303,
+          "longitude_index": 2370,
+          "area_m2": 5712656.862528113,
+          "weight": 0.002881426235331527
+        },
+        {
+          "latitude_index": 1304,
+          "longitude_index": 2365,
+          "area_m2": 742571.6559538329,
+          "weight": 0.00037454821855553396
+        },
+        {
+          "latitude_index": 1304,
+          "longitude_index": 2366,
+          "area_m2": 73525884.16767944,
+          "weight": 0.03708596835325079
+        },
+        {
+          "latitude_index": 1304,
+          "longitude_index": 2367,
+          "area_m2": 94267710.10468826,
+          "weight": 0.04754800779686055
+        },
+        {
+          "latitude_index": 1304,
+          "longitude_index": 2368,
+          "area_m2": 94267710.10468392,
+          "weight": 0.04754800779685836
+        },
+        {
+          "latitude_index": 1304,
+          "longitude_index": 2369,
+          "area_m2": 94267710.10469419,
+          "weight": 0.047548007796863544
+        },
+        {
+          "latitude_index": 1304,
+          "longitude_index": 2370,
+          "area_m2": 36935838.57945318,
+          "weight": 0.018630192022369697
+        },
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2365,
+          "area_m2": 39303670.67717903,
+          "weight": 0.01982451082908829
+        },
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2366,
+          "area_m2": 94129720.15916991,
+          "weight": 0.04747840658348528
+        },
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2367,
+          "area_m2": 94129720.15916494,
+          "weight": 0.04747840658348277
+        },
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2368,
+          "area_m2": 94129720.1591658,
+          "weight": 0.04747840658348321
+        },
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2369,
+          "area_m2": 94129720.15916589,
+          "weight": 0.04747840658348325
+        },
+        {
+          "latitude_index": 1305,
+          "longitude_index": 2370,
+          "area_m2": 70623979.64293839,
+          "weight": 0.035622266956294175
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2364,
+          "area_m2": 9156973.229729353,
+          "weight": 0.004618716568369903
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2365,
+          "area_m2": 86397667.45940374,
+          "weight": 0.04357841048040889
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2366,
+          "area_m2": 93991438.26308271,
+          "weight": 0.04740865811217928
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2367,
+          "area_m2": 93991438.26307663,
+          "weight": 0.04740865811217622
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2368,
+          "area_m2": 93991438.2630773,
+          "weight": 0.04740865811217655
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2369,
+          "area_m2": 87300456.33965765,
+          "weight": 0.04403377120434672
+        },
+        {
+          "latitude_index": 1306,
+          "longitude_index": 2370,
+          "area_m2": 30396244.026301794,
+          "weight": 0.015331663900107772
+        },
+        {
+          "latitude_index": 1307,
+          "longitude_index": 2364,
+          "area_m2": 3681337.144939313,
+          "weight": 0.0018568420414164857
+        },
+        {
+          "latitude_index": 1307,
+          "longitude_index": 2365,
+          "area_m2": 9724218.756520426,
+          "weight": 0.004904831450132103
+        },
+        {
+          "latitude_index": 1307,
+          "longitude_index": 2366,
+          "area_m2": 58356718.49624541,
+          "weight": 0.0294347417899215
+        },
+        {
+          "latitude_index": 1307,
+          "longitude_index": 2367,
+          "area_m2": 63816632.02876113,
+          "weight": 0.03218868596577914
+        },
+        {
+          "latitude_index": 1307,
+          "longitude_index": 2368,
+          "area_m2": 22943568.89182779,
+          "weight": 0.011572583988143143
+        },
+        {
+          "latitude_index": 1307,
+          "longitude_index": 2369,
+          "area_m2": 22320610.983861793,
+          "weight": 0.01125836815079875
+        }
+      ],
+      "geometric_coverage_verified": true,
+      "rainfall_frame_validity": "not_evaluated_metadata_only",
+      "outlet_lon": -123.4942,
+      "outlet_lat": 40.64986,
+      "outlet_covered_by_polygon": true,
+      "outlet_distance_to_polygon_m": 0.0,
+      "fixed_standard_zone": "America/Los_Angeles",
+      "fixed_utc_offset_hours": -8,
+      "weight_sum": 1.0,
+      "effective_cell_count": 24.883374757449005,
+      "station_metadata_url": "https://waterdata.usgs.gov/monitoring-location/USGS-11528700/"
+    },
+    "08271000": {
+      "gauge_id": "08271000",
+      "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+      "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+      "polygon_area_km2": 46.391507798741614,
+      "gages2_area_km2": 43.77,
+      "relative_area_difference_from_gages2": 0.059892798691834725,
+      "coverage_fraction": 0.9999999999999981,
+      "intersected_grid_cells": 3,
+      "largest_cell_weight": 0.6028693429831505,
+      "small_basin_or_dominant_cell": true,
+      "steep_mean_slope": true,
+      "potential_coastal_region_geographic_proxy": false,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/253/508",
+        "precipitation/c/0/253/509"
+      ],
+      "cell_weights": [
+        {
+          "latitude_index": 1265,
+          "longitude_index": 2544,
+          "area_m2": 6993.646304135563,
+          "weight": 0.0001507527268670772
+        },
+        {
+          "latitude_index": 1265,
+          "longitude_index": 2545,
+          "area_m2": 27968017.826625008,
+          "weight": 0.6028693429831505
+        },
+        {
+          "latitude_index": 1265,
+          "longitude_index": 2546,
+          "area_m2": 18416496.325812384,
+          "weight": 0.3969799042899824
+        }
+      ],
+      "geometric_coverage_verified": true,
+      "rainfall_frame_validity": "not_evaluated_metadata_only",
+      "outlet_lon": -105.53084,
+      "outlet_lat": 36.50836,
+      "outlet_covered_by_polygon": true,
+      "outlet_distance_to_polygon_m": 0.0,
+      "fixed_standard_zone": "America/Denver",
+      "fixed_utc_offset_hours": -7,
+      "weight_sum": 1.0,
+      "effective_cell_count": 1.919221827053241,
+      "station_metadata_url": "https://waterdata.usgs.gov/monitoring-location/USGS-08271000/"
+    },
+    "11180500": {
+      "gauge_id": "11180500",
+      "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+      "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+      "polygon_area_km2": 27.026030997259753,
+      "gages2_area_km2": 24.32,
+      "relative_area_difference_from_gages2": 0.11126772192679901,
+      "coverage_fraction": 0.9999999999999354,
+      "intersected_grid_cells": 2,
+      "largest_cell_weight": 0.9801939338614288,
+      "small_basin_or_dominant_cell": true,
+      "steep_mean_slope": false,
+      "potential_coastal_region_geographic_proxy": true,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/255/476"
+      ],
+      "cell_weights": [
+        {
+          "latitude_index": 1276,
+          "longitude_index": 2380,
+          "area_m2": 26490751.639863238,
+          "weight": 0.9801939338614288
+        },
+        {
+          "latitude_index": 1277,
+          "longitude_index": 2380,
+          "area_m2": 535279.3573947673,
+          "weight": 0.019806066138571197
+        }
+      ],
+      "geometric_coverage_verified": true,
+      "rainfall_frame_validity": "not_evaluated_metadata_only",
+      "outlet_lon": -122.02385,
+      "outlet_lat": 37.60605,
+      "outlet_covered_by_polygon": true,
+      "outlet_distance_to_polygon_m": 0.0,
+      "fixed_standard_zone": "America/Los_Angeles",
+      "fixed_utc_offset_hours": -8,
+      "weight_sum": 1.0,
+      "effective_cell_count": 1.0403960523885245,
+      "station_metadata_url": "https://waterdata.usgs.gov/monitoring-location/USGS-11180500/"
+    },
+    "03237280": {
+      "gauge_id": "03237280",
+      "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+      "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+      "polygon_area_km2": 33.22159400955333,
+      "gages2_area_km2": 32.95,
+      "relative_area_difference_from_gages2": 0.008242610305108533,
+      "coverage_fraction": 0.9999999999996257,
+      "intersected_grid_cells": 3,
+      "largest_cell_weight": 0.5333074530436682,
+      "small_basin_or_dominant_cell": true,
+      "steep_mean_slope": false,
+      "potential_coastal_region_geographic_proxy": false,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/257/553"
+      ],
+      "cell_weights": [
+        {
+          "latitude_index": 1286,
+          "longitude_index": 2768,
+          "area_m2": 5059761.5398795605,
+          "weight": 0.15230339454592245
+        },
+        {
+          "latitude_index": 1287,
+          "longitude_index": 2767,
+          "area_m2": 10444508.782382293,
+          "weight": 0.3143891524104093
+        },
+        {
+          "latitude_index": 1287,
+          "longitude_index": 2768,
+          "area_m2": 17717323.687279038,
+          "weight": 0.5333074530436682
+        }
+      ],
+      "geometric_coverage_verified": true,
+      "rainfall_frame_validity": "not_evaluated_metadata_only",
+      "outlet_lon": -83.21574,
+      "outlet_lat": 38.64369,
+      "outlet_covered_by_polygon": true,
+      "outlet_distance_to_polygon_m": 0.0,
+      "fixed_standard_zone": "America/New_York",
+      "fixed_utc_offset_hours": -5,
+      "weight_sum": 1.0,
+      "effective_cell_count": 2.4603048110157304,
+      "station_metadata_url": "https://waterdata.usgs.gov/monitoring-location/USGS-03237280/"
+    },
+    "11473900": {
+      "gauge_id": "11473900",
+      "geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+      "projection": "EPSG:4269 source, EPSG:5070 area intersections",
+      "polygon_area_km2": 1930.4414467415522,
+      "gages2_area_km2": 1925.01,
+      "relative_area_difference_from_gages2": 0.002821516117605727,
+      "coverage_fraction": 0.9999999999998838,
+      "intersected_grid_cells": 35,
+      "largest_cell_weight": 0.0493804419103922,
+      "small_basin_or_dominant_cell": false,
+      "steep_mean_slope": true,
+      "potential_coastal_region_geographic_proxy": true,
+      "rainfall_tile_keys": [
+        "precipitation/c/0/259/473",
+        "precipitation/c/0/259/474",
+        "precipitation/c/0/260/473",
+        "precipitation/c/0/260/474"
+      ],
+      "cell_weights": [
+        {
+          "latitude_index": 1295,
+          "longitude_index": 2369,
+          "area_m2": 26051156.264974203,
+          "weight": 0.013494921749089945
+        },
+        {
+          "latitude_index": 1295,
+          "longitude_index": 2370,
+          "area_m2": 31106573.746317618,
+          "weight": 0.01611371005260321
+        },
+        {
+          "latitude_index": 1295,
+          "longitude_index": 2371,
+          "area_m2": 54257.42122604014,
+          "weight": 2.810622477963738e-05
+        },
+        {
+          "latitude_index": 1296,
+          "longitude_index": 2367,
+          "area_m2": 6651992.711302948,
+          "weight": 0.0034458401846540394
+        },
+        {
+          "latitude_index": 1296,
+          "longitude_index": 2368,
+          "area_m2": 72491644.29053032,
+          "weight": 0.037551848263981016
+        },
+        {
+          "latitude_index": 1296,
+          "longitude_index": 2369,
+          "area_m2": 95326051.72222362,
+          "weight": 0.0493804419103922
+        },
+        {
+          "latitude_index": 1296,
+          "longitude_index": 2370,
+          "area_m2": 90853850.86283498,
+          "weight": 0.04706376928251327
+        },
+        {
+          "latitude_index": 1296,
+          "longitude_index": 2371,
+          "area_m2": 56358207.49209795,
+          "weight": 0.029194466160697673
+        },
+        {
+          "latitude_index": 1296,
+          "longitude_index": 2372,
+          "area_m2": 52800748.59234257,
+          "weight": 0.027351644713944894
+        },
+        {
+          "latitude_index": 1297,
+          "longitude_index": 2367,
+          "area_m2": 58184781.30404232,
+          "weight": 0.030140661040126783
+        },
+        {
+          "latitude_index": 1297,
+          "longitude_index": 2368,
+          "area_m2": 95225433.74890476,
+          "weight": 0.04932832016720817
+        },
+        {
+          "latitude_index": 1297,
+          "longitude_index": 2369,
+          "area_m2": 95225433.74890941,
+          "weight": 0.04932832016721058
+        },
+        {
+          "latitude_index": 1297,
+          "longitude_index": 2370,
+          "area_m2": 95225433.74890505,
+          "weight": 0.04932832016720832
+        },
+        {
+          "latitude_index": 1297,
+          "longitude_index": 2371,
+          "area_m2": 92354194.57508737,
+          "weight": 0.047840971675667976
+        },
+        {
+          "latitude_index": 1297,
+          "longitude_index": 2372,
+          "area_m2": 35676973.2620219,
+          "weight": 0.01848125117819359
+        },
+        {
+          "latitude_index": 1298,
+          "longitude_index": 2366,
+          "area_m2": 212872.27828549253,
+          "weight": 0.00011027129501639666
+        },
+        {
+          "latitude_index": 1298,
+          "longitude_index": 2367,
+          "area_m2": 82481284.93055633,
+          "weight": 0.042726644244915304
+        },
+        {
+          "latitude_index": 1298,
+          "longitude_index": 2368,
+          "area_m2": 95089497.89576705,
+          "weight": 0.04925790318907751
+        },
+        {
+          "latitude_index": 1298,
+          "longitude_index": 2369,
+          "area_m2": 95089497.8957763,
+          "weight": 0.049257903189082304
+        },
+        {
+          "latitude_index": 1298,
+          "longitude_index": 2370,
+          "area_m2": 94196087.8982726,
+          "weight": 0.04879510231055174
+        },
+        {
+          "latitude_index": 1298,
+          "longitude_index": 2371,
+          "area_m2": 18056661.94831836,
+          "weight": 0.009353643944393558
+        },
+        {
+          "latitude_index": 1299,
+          "longitude_index": 2366,
+          "area_m2": 628374.221535277,
+          "weight": 0.0003255080451137231
+        },
+        {
+          "latitude_index": 1299,
+          "longitude_index": 2367,
+          "area_m2": 40952154.905871026,
+          "weight": 0.021213880884602902
+        },
+        {
+          "latitude_index": 1299,
+          "longitude_index": 2368,
+          "area_m2": 44302376.75905829,
+          "weight": 0.022949350177827305
+        },
+        {
+          "latitude_index": 1299,
+          "longitude_index": 2369,
+          "area_m2": 88506640.24443819,
+          "weight": 0.045847876087534996
+        },
+        {
+          "latitude_index": 1299,
+          "longitude_index": 2370,
+          "area_m2": 93995228.2357773,
+          "weight": 0.04869105374547645
+        },
+        {
+          "latitude_index": 1299,
+          "longitude_index": 2371,
+          "area_m2": 11633735.90072311,
+          "weight": 0.006026464009235495
+        },
+        {
+          "latitude_index": 1300,
+          "longitude_index": 2368,
+          "area_m2": 5065813.832960446,
+          "weight": 0.002624173782381107
+        },
+        {
+          "latitude_index": 1300,
+          "longitude_index": 2369,
+          "area_m2": 89243838.47889099,
+          "weight": 0.046229756737526856
+        },
+        {
+          "latitude_index": 1300,
+          "longitude_index": 2370,
+          "area_m2": 93756516.29034783,
+          "weight": 0.04856739708350805
+        },
+        {
+          "latitude_index": 1300,
+          "longitude_index": 2371,
+          "area_m2": 8039488.896297784,
+          "weight": 0.004164585727201829
+        },
+        {
+          "latitude_index": 1301,
+          "longitude_index": 2368,
+          "area_m2": 12319167.596599815,
+          "weight": 0.0063815287520867965
+        },
+        {
+          "latitude_index": 1301,
+          "longitude_index": 2369,
+          "area_m2": 80730142.34438823,
+          "weight": 0.041819523964668474
+        },
+        {
+          "latitude_index": 1301,
+          "longitude_index": 2370,
+          "area_m2": 72548703.95269045,
+          "weight": 0.037581406095044186
+        },
+        {
+          "latitude_index": 1301,
+          "longitude_index": 2371,
+          "area_m2": 6628.743051852802,
+          "weight": 3.433796483722632e-06
+        }
+      ],
+      "geometric_coverage_verified": true,
+      "rainfall_frame_validity": "not_evaluated_metadata_only",
+      "outlet_lon": -123.32529,
+      "outlet_lat": 39.70627,
+      "outlet_covered_by_polygon": true,
+      "outlet_distance_to_polygon_m": 0.0,
+      "fixed_standard_zone": "America/Los_Angeles",
+      "fixed_utc_offset_hours": -8,
+      "weight_sum": 1.0,
+      "effective_cell_count": 24.206559440276887,
+      "station_metadata_url": "https://waterdata.usgs.gov/monitoring-location/USGS-11473900/"
+    }
+  },
+  "coordinates": {
+    "first_utc": "2004-01-01T00:00:00+00:00",
+    "last_utc": "2005-01-01T08:00:00+00:00",
+    "verified_frames": 35169,
+    "cadence_minutes": 15,
+    "objects": [
+      {
+        "key": "time/c/3",
+        "sha256": "124027fcb5765069bed90a84ace8544f0ce178ec2ac71646fc420f8ac4bdc02d",
+        "compressed_bytes": 62615,
+        "decoded_bytes": 438288
+      }
+    ]
+  },
+  "rainfall_frame_diagnostics": {
+    "11528700": {
+      "daily_minimum_valid_local_area_fraction": 1.0,
+      "daily_minimum_valid_utc_area_fraction": 1.0,
+      "dominant_cell_utc_max_absolute_change_mm": 4.220462498393008,
+      "dominant_cell_utc_mean_absolute_change_mm": 0.17941562111539175,
+      "dominant_cell_vs_area_weighted_utc_comparable_days": 366,
+      "invalid_source_cell_frames": 0,
+      "source_cell_frame_observations": 1230915,
+      "source_frames_per_cell": 35169,
+      "utc_valid_right_endpoint_frames": 35136
+    },
+    "08271000": {
+      "daily_minimum_valid_local_area_fraction": 1.0,
+      "daily_minimum_valid_utc_area_fraction": 1.0,
+      "dominant_cell_utc_max_absolute_change_mm": 0.9882922653454305,
+      "dominant_cell_utc_mean_absolute_change_mm": 0.05003720292054238,
+      "dominant_cell_vs_area_weighted_utc_comparable_days": 366,
+      "invalid_source_cell_frames": 0,
+      "source_cell_frame_observations": 105507,
+      "source_frames_per_cell": 35169,
+      "utc_valid_right_endpoint_frames": 35136
+    },
+    "11180500": {
+      "daily_minimum_valid_local_area_fraction": 1.0,
+      "daily_minimum_valid_utc_area_fraction": 1.0,
+      "dominant_cell_utc_max_absolute_change_mm": 0.06969455156031046,
+      "dominant_cell_utc_mean_absolute_change_mm": 0.0014795413976626726,
+      "dominant_cell_vs_area_weighted_utc_comparable_days": 366,
+      "invalid_source_cell_frames": 0,
+      "source_cell_frame_observations": 70338,
+      "source_frames_per_cell": 35169,
+      "utc_valid_right_endpoint_frames": 35136
+    },
+    "03237280": {
+      "daily_minimum_valid_local_area_fraction": 1.0,
+      "daily_minimum_valid_utc_area_fraction": 1.0,
+      "dominant_cell_utc_max_absolute_change_mm": 2.143333499768076,
+      "dominant_cell_utc_mean_absolute_change_mm": 0.08629474090578887,
+      "dominant_cell_vs_area_weighted_utc_comparable_days": 366,
+      "invalid_source_cell_frames": 0,
+      "source_cell_frame_observations": 105507,
+      "source_frames_per_cell": 35169,
+      "utc_valid_right_endpoint_frames": 35136
+    },
+    "11473900": {
+      "daily_minimum_valid_local_area_fraction": 1.0,
+      "daily_minimum_valid_utc_area_fraction": 1.0,
+      "dominant_cell_utc_max_absolute_change_mm": 8.039110164099341,
+      "dominant_cell_utc_mean_absolute_change_mm": 0.17579525002624596,
+      "dominant_cell_vs_area_weighted_utc_comparable_days": 366,
+      "invalid_source_cell_frames": 0,
+      "source_cell_frame_observations": 1230915,
+      "source_frames_per_cell": 35169,
+      "utc_valid_right_endpoint_frames": 35136
+    }
+  },
+  "sensitivity": {
+    "all": {
+      "common_pardig_basin_days": 1830,
+      "changed_basin_days": 477,
+      "utc_right_total_mm": 2800.895511185057,
+      "local_standard_total_mm": 2803.464821247178,
+      "mean_absolute_change_mm": 0.6995754735879005,
+      "mean_signed_change_mm": 0.0014039945694650842,
+      "largest_absolute_daily_change": {
+        "gauge_id": "03237280",
+        "date_label": "2004-03-05",
+        "utc_right_mm": 8.222647955166211,
+        "local_standard_right_mm": 39.164455322961174,
+        "local_minus_utc_mm": 30.941807367794965
+      },
+      "comparison_tolerance_mm": 1e-09,
+      "utc_integration_common_days": 1830,
+      "utc_integration_changed_days": 280,
+      "utc_integration_max_difference_mm": 1.9621382101111617
+    },
+    "11528700": {
+      "common_pardig_basin_days": 366,
+      "changed_basin_days": 102,
+      "utc_right_total_mm": 433.26899958680514,
+      "local_standard_total_mm": 430.907925151118,
+      "mean_absolute_change_mm": 0.5248116299226914,
+      "mean_signed_change_mm": -0.006451023048325604,
+      "largest_absolute_daily_change": {
+        "gauge_id": "11528700",
+        "date_label": "2004-10-26",
+        "utc_right_mm": 11.875401257402313,
+        "local_standard_right_mm": 0.07142308461841554,
+        "local_minus_utc_mm": -11.803978172783898
+      },
+      "comparison_tolerance_mm": 1e-09,
+      "utc_integration_common_days": 366,
+      "utc_integration_changed_days": 66,
+      "utc_integration_max_difference_mm": 0.3206981451600033
+    },
+    "08271000": {
+      "common_pardig_basin_days": 366,
+      "changed_basin_days": 100,
+      "utc_right_total_mm": 221.57776661103983,
+      "local_standard_total_mm": 221.57776661103983,
+      "mean_absolute_change_mm": 0.3373752298033792,
+      "mean_signed_change_mm": 7.592969968619795e-18,
+      "largest_absolute_daily_change": {
+        "gauge_id": "08271000",
+        "date_label": "2004-04-23",
+        "utc_right_mm": 12.115064536545095,
+        "local_standard_right_mm": 5.067818239783239,
+        "local_minus_utc_mm": -7.047246296761855
+      },
+      "comparison_tolerance_mm": 1e-09,
+      "utc_integration_common_days": 366,
+      "utc_integration_changed_days": 58,
+      "utc_integration_max_difference_mm": 1.9621382101111617
+    },
+    "11180500": {
+      "common_pardig_basin_days": 366,
+      "changed_basin_days": 50,
+      "utc_right_total_mm": 367.08515864427443,
+      "local_standard_total_mm": 370.57605434876865,
+      "mean_absolute_change_mm": 0.35703076663632144,
+      "mean_signed_change_mm": 0.009537966405721882,
+      "largest_absolute_daily_change": {
+        "gauge_id": "11180500",
+        "date_label": "2004-02-18",
+        "utc_right_mm": 17.334049514412555,
+        "local_standard_right_mm": 4.84983738962183,
+        "local_minus_utc_mm": -12.484212124790727
+      },
+      "comparison_tolerance_mm": 1e-09,
+      "utc_integration_common_days": 366,
+      "utc_integration_changed_days": 21,
+      "utc_integration_max_difference_mm": 0.6915364768958447
+    },
+    "03237280": {
+      "common_pardig_basin_days": 366,
+      "changed_basin_days": 137,
+      "utc_right_total_mm": 1357.461548074694,
+      "local_standard_total_mm": 1357.461548074694,
+      "mean_absolute_change_mm": 1.8107252744411915,
+      "mean_signed_change_mm": -2.8817264300379747e-18,
+      "largest_absolute_daily_change": {
+        "gauge_id": "03237280",
+        "date_label": "2004-03-05",
+        "utc_right_mm": 8.222647955166211,
+        "local_standard_right_mm": 39.164455322961174,
+        "local_minus_utc_mm": 30.941807367794965
+      },
+      "comparison_tolerance_mm": 1e-09,
+      "utc_integration_common_days": 366,
+      "utc_integration_changed_days": 70,
+      "utc_integration_max_difference_mm": 0.8925405993177584
+    },
+    "11473900": {
+      "common_pardig_basin_days": 366,
+      "changed_basin_days": 88,
+      "utc_right_total_mm": 421.5020382682432,
+      "local_standard_total_mm": 422.9415270615573,
+      "mean_absolute_change_mm": 0.46793446713591924,
+      "mean_signed_change_mm": 0.003933029489929138,
+      "largest_absolute_daily_change": {
+        "gauge_id": "11473900",
+        "date_label": "2004-12-06",
+        "utc_right_mm": 6.250994961397516,
+        "local_standard_right_mm": 18.661745838018703,
+        "local_minus_utc_mm": 12.410750876621186
+      },
+      "comparison_tolerance_mm": 1e-09,
+      "utc_integration_common_days": 366,
+      "utc_integration_changed_days": 65,
+      "utc_integration_max_difference_mm": 0.3051598598874783
+    }
+  },
+  "camels": {
+    "11528700/daymet": {
+      "gauge_id": "11528700",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/18/11528700_lump_cida_forcing_leap.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/basin_mean_forcing/daymet/18/11528700_lump_cida_forcing_leap.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 747403,
+      "compressed_bytes": 220330,
+      "crc32": "162eaad3",
+      "sha256": "3be00bda0bcdcefdd492c25c1b4eb401ebe92b92e0364f71adbb3ae8970aefec",
+      "reused": false
+    },
+    "11528700/discharge": {
+      "gauge_id": "11528700",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/18/11528700_streamflow_qc.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/usgs_streamflow/18/11528700_streamflow_qc.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 396808,
+      "compressed_bytes": 63298,
+      "crc32": "5eb811ab",
+      "sha256": "9881aacb866f4886c768588bf512d0ee9f73932895a945c0e0003e52ab898096",
+      "reused": false
+    },
+    "08271000/daymet": {
+      "gauge_id": "08271000",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/13/08271000_lump_cida_forcing_leap.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/basin_mean_forcing/daymet/13/08271000_lump_cida_forcing_leap.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 749731,
+      "compressed_bytes": 214138,
+      "crc32": "f704b40a",
+      "sha256": "8e2581bbff2cb7179c880c1494a27082e6c9031e5aa96c12cb68f963a7dd3238",
+      "reused": false
+    },
+    "08271000/discharge": {
+      "gauge_id": "08271000",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/13/08271000_streamflow_qc.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/usgs_streamflow/13/08271000_streamflow_qc.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 400250,
+      "compressed_bytes": 51971,
+      "crc32": "002b097c",
+      "sha256": "c8fa776bcb5cc58b625858b74fd0358450a5f9bf005625675a5b324bd2079dfa",
+      "reused": false
+    },
+    "11180500/daymet": {
+      "gauge_id": "11180500",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/18/11180500_lump_cida_forcing_leap.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/basin_mean_forcing/daymet/18/11180500_lump_cida_forcing_leap.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 749819,
+      "compressed_bytes": 206841,
+      "crc32": "158271d9",
+      "sha256": "d0d213fa5cbbfd27a2965880b0f40b51eb280baf1500a0e65048b1c5ae77fb19",
+      "reused": false
+    },
+    "11180500/discharge": {
+      "gauge_id": "11180500",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/18/11180500_streamflow_qc.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/usgs_streamflow/18/11180500_streamflow_qc.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 396532,
+      "compressed_bytes": 47211,
+      "crc32": "704dbe67",
+      "sha256": "67826e72854df9784779e959525ac539c78eca62e86ab6d2c36aa1af8de4fa33",
+      "reused": false
+    },
+    "03237280/daymet": {
+      "gauge_id": "03237280",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/05/03237280_lump_cida_forcing_leap.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/basin_mean_forcing/daymet/05/03237280_lump_cida_forcing_leap.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 755814,
+      "compressed_bytes": 208272,
+      "crc32": "2c4d8754",
+      "sha256": "59f9d5b90f719736559c4abfdfdb030cadbc2d5c6eeba972c694b5d6602f9c5f",
+      "reused": false
+    },
+    "03237280/discharge": {
+      "gauge_id": "03237280",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/05/03237280_streamflow_qc.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/usgs_streamflow/05/03237280_streamflow_qc.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 400170,
+      "compressed_bytes": 57526,
+      "crc32": "944f1cf4",
+      "sha256": "0c0fe2edb20c150f8aab4bc85cbb4277f0d5b05405435998ed5dd0ebdd979c8a",
+      "reused": false
+    },
+    "11473900/daymet": {
+      "gauge_id": "11473900",
+      "kind": "daymet",
+      "member": "basin_dataset_public_v1p2/basin_mean_forcing/daymet/18/11473900_lump_cida_forcing_leap.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/basin_mean_forcing/daymet/18/11473900_lump_cida_forcing_leap.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 748880,
+      "compressed_bytes": 220260,
+      "crc32": "0731b744",
+      "sha256": "f9ded998e2baa7e3e431e68c463f577b08005fa4971440b52a43d0354fad3b46",
+      "reused": false
+    },
+    "11473900/discharge": {
+      "gauge_id": "11473900",
+      "kind": "discharge",
+      "member": "basin_dataset_public_v1p2/usgs_streamflow/18/11473900_streamflow_qc.txt",
+      "path": "data/interim/stage_03_expansion_trial_2004/camels/basin_dataset_public_v1p2/usgs_streamflow/18/11473900_streamflow_qc.txt",
+      "archive_sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 397946,
+      "compressed_bytes": 63518,
+      "crc32": "34265f25",
+      "sha256": "51ac2389ed0bee2c20061da1fefb068ad14afb751a63357a50f77e3cb53fa651",
+      "reused": false
+    }
+  },
+  "checkpoint_folder": "data/interim/stage_03_expansion_trial_2004/benchmarks/20261208T125131377380Z",
+  "restart_verified": true,
+  "source_bundle": "data/interim/stage_03_expansion_trial_2004/benchmarks/20261208T125131377380Z/inputs.json",
+  "cold_pipeline_wall_seconds": 94.75141617400004,
+  "cold_pipeline_was_uncached": true,
+  "persistent_storage_bytes": {
+    "dataset": 504668,
+    "camels_members": 5743353,
+    "verified_rainfall_tiles": 46472968,
+    "resumed_and_warm_checkpoints": 4919216
+  },
+  "max_staged_file_bytes": 6317849,
+  "benchmark_working_storage_bytes": 5957901,
+  "remaining_expansion": {
+    "status": "proposal_pending_approval",
+    "full_development_gauges": 30,
+    "target_calendar": "1999\u20132014",
+    "full_basin_days": 175320,
+    "already_accepted_basin_days": 29220,
+    "reusable_trial_basin_days": 1830,
+    "remaining_basin_days_to_build": 144270,
+    "reusable_rainfall_tiles": 25,
+    "remaining_rainfall_objects": [
+      {
+        "key": "precipitation/c/0/235/555",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/235/555",
+        "head_utc": "2026-12-08T10:38:35.152941+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778794418434",
+        "compressed_bytes": 4924479,
+        "md5_base64": "3Vl1kSN0ox4mEORN7n0mNg==",
+        "crc32c_base64": "2bPwTw==",
+        "gauge_ids": [
+          "02300700"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/238/521",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/238/521",
+        "head_utc": "2026-12-08T10:38:35.153546+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778507168434",
+        "compressed_bytes": 2416971,
+        "md5_base64": "G6PbbLxbvv/bBtBLwZKRIw==",
+        "crc32c_base64": "b+XWBw==",
+        "gauge_ids": [
+          "08198500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/239/520",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/239/520",
+        "head_utc": "2026-12-08T10:38:35.156557+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778295483386",
+        "compressed_bytes": 2543952,
+        "md5_base64": "oxWqfMbaYs4ZXHFRS/Q/xQ==",
+        "crc32c_base64": "wWfzmA==",
+        "gauge_ids": [
+          "08198500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/239/521",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/239/521",
+        "head_utc": "2026-12-08T10:38:35.158776+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778297621157",
+        "compressed_bytes": 2625985,
+        "md5_base64": "M3u3mWLK3wnrLyeG+sAMHw==",
+        "crc32c_base64": "V3qI9w==",
+        "gauge_ids": [
+          "08198500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/245/530",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/530",
+        "head_utc": "2026-12-08T10:38:35.162321+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779039345135",
+        "compressed_bytes": 4356370,
+        "md5_base64": "ge1jgAPfSbvnOEci4AL9YA==",
+        "crc32c_base64": "Gg5u5w==",
+        "gauge_ids": [
+          "07346045"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/245/531",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/531",
+        "head_utc": "2026-12-08T10:38:35.165295+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779041690759",
+        "compressed_bytes": 4453085,
+        "md5_base64": "vKvkP5JTrJOmICnK+j9RvA==",
+        "crc32c_base64": "o/Mo+g==",
+        "gauge_ids": [
+          "07346045"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/245/545",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/245/545",
+        "head_utc": "2026-12-08T10:38:35.346676+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778740855397",
+        "compressed_bytes": 5068866,
+        "md5_base64": "xdFc6W9hIMNv7ed8qN2uOw==",
+        "crc32c_base64": "154QtQ==",
+        "gauge_ids": [
+          "02465493"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/246/530",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/530",
+        "head_utc": "2026-12-08T10:38:35.385957+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778864780418",
+        "compressed_bytes": 4410932,
+        "md5_base64": "ljy5e4FfmSXcKQpCYCzghg==",
+        "crc32c_base64": "IERuSA==",
+        "gauge_ids": [
+          "07346045"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/246/531",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/531",
+        "head_utc": "2026-12-08T10:38:35.390753+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778866515307",
+        "compressed_bytes": 4563295,
+        "md5_base64": "Yc2tgtTX2ShirQBnGrUqdQ==",
+        "crc32c_base64": "smNzCw==",
+        "gauge_ids": [
+          "07346045"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/246/544",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/544",
+        "head_utc": "2026-12-08T10:38:35.394515+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777946015306",
+        "compressed_bytes": 5196040,
+        "md5_base64": "L1XWc7tNyfocRPfCbLnK6Q==",
+        "crc32c_base64": "vpQPRg==",
+        "gauge_ids": [
+          "02465493"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/246/545",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/246/545",
+        "head_utc": "2026-12-08T10:38:35.444000+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777947929173",
+        "compressed_bytes": 5284335,
+        "md5_base64": "vJdb/AIP3u+AktOfpszu9g==",
+        "crc32c_base64": "ITcJCA==",
+        "gauge_ids": [
+          "02465493"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/247/486",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/247/486",
+        "head_utc": "2026-12-08T10:38:35.452219+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777922829146",
+        "compressed_bytes": 1411721,
+        "md5_base64": "SXi5QcqZYih3YAyhuGTD9w==",
+        "crc32c_base64": "5Jq49g==",
+        "gauge_ids": [
+          "10258000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/247/487",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/247/487",
+        "head_utc": "2026-12-08T10:38:35.492645+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777924987491",
+        "compressed_bytes": 1004176,
+        "md5_base64": "EoqhiDDxjwyBt98aeRgqHA==",
+        "crc32c_base64": "iMCLxA==",
+        "gauge_ids": [
+          "10258000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/249/563",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/249/563",
+        "head_utc": "2026-12-08T10:38:35.518670+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778938659308",
+        "compressed_bytes": 5279017,
+        "md5_base64": "rdTebwV4edcrTEzikYYpPg==",
+        "crc32c_base64": "DF4d0A==",
+        "gauge_ids": [
+          "02108000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/249/564",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/249/564",
+        "head_utc": "2026-12-08T10:38:35.574208+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778192944542",
+        "compressed_bytes": 5530004,
+        "md5_base64": "TnmXXOFyk3F46c5TTSx3uQ==",
+        "crc32c_base64": "Ze9CRw==",
+        "gauge_ids": [
+          "02108000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/250/563",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/250/563",
+        "head_utc": "2026-12-08T10:38:35.581185+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779061402162",
+        "compressed_bytes": 5252135,
+        "md5_base64": "GfRbUUFW2C8VNxr0O+sxHA==",
+        "crc32c_base64": "UXRNCA==",
+        "gauge_ids": [
+          "02108000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/250/564",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/250/564",
+        "head_utc": "2026-12-08T10:38:35.637833+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777909810891",
+        "compressed_bytes": 5318860,
+        "md5_base64": "hj9NH36ATEExC3iqH82Ijw==",
+        "crc32c_base64": "mUtldg==",
+        "gauge_ids": [
+          "02108000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/254/481",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/254/481",
+        "head_utc": "2026-12-08T10:38:35.726646+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778793042897",
+        "compressed_bytes": 3449279,
+        "md5_base64": "ce1iip4cWuc4UQfaB2MMGg==",
+        "crc32c_base64": "u5cJFg==",
+        "gauge_ids": [
+          "11237500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/256/478",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/256/478",
+        "head_utc": "2026-12-08T10:38:35.794004+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778391056111",
+        "compressed_bytes": 3931366,
+        "md5_base64": "NX2O+WTu7jneAAsbN0WSIw==",
+        "crc32c_base64": "mJ12GA==",
+        "gauge_ids": [
+          "11299600"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/259/502",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/502",
+        "head_utc": "2026-12-08T10:38:35.930180+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778765382680",
+        "compressed_bytes": 3189814,
+        "md5_base64": "AT6v9zsIK9JRWhBv3Jz0rQ==",
+        "crc32c_base64": "cNUMNQ==",
+        "gauge_ids": [
+          "09306242"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/259/503",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/503",
+        "head_utc": "2026-12-08T10:38:36.000854+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778768020263",
+        "compressed_bytes": 3522802,
+        "md5_base64": "ij2WRkLzNKNrnawHCbbkXw==",
+        "crc32c_base64": "D5y5Cw==",
+        "gauge_ids": [
+          "09306242"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/260/471",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/471",
+        "head_utc": "2026-12-08T10:38:36.016516+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778446219516",
+        "compressed_bytes": 5188740,
+        "md5_base64": "13MbKi8UM41YtXubeojyUw==",
+        "crc32c_base64": "n61Cug==",
+        "gauge_ids": [
+          "11476600"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/260/472",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/472",
+        "head_utc": "2026-12-08T10:38:36.026632+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778448210258",
+        "compressed_bytes": 5455752,
+        "md5_base64": "yHpno4FVwlyTN7rgM+0gxQ==",
+        "crc32c_base64": "uPWDpQ==",
+        "gauge_ids": [
+          "11476600"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/260/494",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/494",
+        "head_utc": "2026-12-08T10:38:36.096522+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778280524250",
+        "compressed_bytes": 2832578,
+        "md5_base64": "f2YPLU7gun8Xc5w5AbfeuQ==",
+        "crc32c_base64": "nBIapA==",
+        "gauge_ids": [
+          "10166430"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/260/495",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/495",
+        "head_utc": "2026-12-08T10:38:36.222306+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778282354001",
+        "compressed_bytes": 3151474,
+        "md5_base64": "TGMGPUO0GxFFPQocyghMVA==",
+        "crc32c_base64": "ZRjRwg==",
+        "gauge_ids": [
+          "10166430"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/260/496",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/496",
+        "head_utc": "2026-12-08T10:38:36.260405+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778284218765",
+        "compressed_bytes": 3963729,
+        "md5_base64": "YS37NaFgz9DYB1EyD8SDaw==",
+        "crc32c_base64": "sCnGmQ==",
+        "gauge_ids": [
+          "10166430"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/261/494",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/494",
+        "head_utc": "2026-12-08T10:38:36.373872+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778381587971",
+        "compressed_bytes": 3012107,
+        "md5_base64": "7r0lzOtbecF/8qMkTPCCzw==",
+        "crc32c_base64": "vUZI7Q==",
+        "gauge_ids": [
+          "10166430"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/261/495",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/495",
+        "head_utc": "2026-12-08T10:38:36.383068+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778383377142",
+        "compressed_bytes": 3717831,
+        "md5_base64": "SXmi8J8BQC7MrMvraJrUNA==",
+        "crc32c_base64": "nbNS6Q==",
+        "gauge_ids": [
+          "10166430"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/262/495",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/262/495",
+        "head_utc": "2026-12-08T10:38:36.423043+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778113787925",
+        "compressed_bytes": 3917138,
+        "md5_base64": "XEaq9Slw2DHvxdHLz2ajdQ==",
+        "crc32c_base64": "+XTzHQ==",
+        "gauge_ids": [
+          "10166430"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/267/500",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/267/500",
+        "head_utc": "2026-12-08T10:38:36.437875+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777931536445",
+        "compressed_bytes": 2804610,
+        "md5_base64": "jl1FmL6mXGwNagT5+c1SAw==",
+        "crc32c_base64": "B+w5wQ==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/268/498",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/268/498",
+        "head_utc": "2026-12-08T10:38:36.541007+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778010668315",
+        "compressed_bytes": 4372035,
+        "md5_base64": "FR9LfoVOSYrOyBNiki45VA==",
+        "crc32c_base64": "Ri/USw==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/268/499",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/268/499",
+        "head_utc": "2026-12-08T10:38:36.545938+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778016660981",
+        "compressed_bytes": 3712325,
+        "md5_base64": "1b0y+Ubup6mKzjduNYuHWA==",
+        "crc32c_base64": "xKpc4A==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/268/500",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/268/500",
+        "head_utc": "2026-12-08T10:38:36.590266+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778040789617",
+        "compressed_bytes": 2952852,
+        "md5_base64": "uq0Me5JH3uVaIQOvMH370w==",
+        "crc32c_base64": "Eh7zJw==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/269/498",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/269/498",
+        "head_utc": "2026-12-08T10:38:36.599894+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778336034667",
+        "compressed_bytes": 3309306,
+        "md5_base64": "SwzHC132+ube33sZ1UttWQ==",
+        "crc32c_base64": "fcgudA==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/269/499",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/269/499",
+        "head_utc": "2026-12-08T10:38:36.641287+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778338356705",
+        "compressed_bytes": 3353186,
+        "md5_base64": "MTZVOMEx3a2prkGoKu79Gw==",
+        "crc32c_base64": "Px/ZFQ==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/269/500",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/269/500",
+        "head_utc": "2026-12-08T10:38:36.652567+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778340871914",
+        "compressed_bytes": 3256373,
+        "md5_base64": "3yifsproof4JLlrAEbkiwQ==",
+        "crc32c_base64": "c36EgA==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/270/475",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/475",
+        "head_utc": "2026-12-08T10:38:36.702152+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778329335520",
+        "compressed_bytes": 9131125,
+        "md5_base64": "q2qTsmMR0l3s93v6PM5jNw==",
+        "crc32c_base64": "zo2EaA==",
+        "gauge_ids": [
+          "14137000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/270/476",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/476",
+        "head_utc": "2026-12-08T10:38:36.735287+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778331453337",
+        "compressed_bytes": 6844982,
+        "md5_base64": "vhviURrvKPXqLEFebAPGIA==",
+        "crc32c_base64": "x5tepw==",
+        "gauge_ids": [
+          "14137000"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/270/498",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/498",
+        "head_utc": "2026-12-08T10:38:36.769321+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779099117122",
+        "compressed_bytes": 3385390,
+        "md5_base64": "IJEpxtNnwO+3iRbbTrDOFQ==",
+        "crc32c_base64": "NSIAZg==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/270/499",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/499",
+        "head_utc": "2026-12-08T10:38:36.822518+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779101823075",
+        "compressed_bytes": 3698863,
+        "md5_base64": "ZsykdAwFOz8dDYZYikHL8Q==",
+        "crc32c_base64": "lHh/Fw==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/270/500",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/270/500",
+        "head_utc": "2026-12-08T10:38:36.884298+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779104663952",
+        "compressed_bytes": 3459143,
+        "md5_base64": "Z/LS8WlO5xJeV+6JFqVPeA==",
+        "crc32c_base64": "Kx2tWg==",
+        "gauge_ids": [
+          "06191500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/274/474",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/474",
+        "head_utc": "2026-12-08T10:38:36.930586+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778289504973",
+        "compressed_bytes": 9100739,
+        "md5_base64": "RUNZgjMfhzU7j+lcdg09PA==",
+        "crc32c_base64": "UvvDCQ==",
+        "gauge_ids": [
+          "12073500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/274/476",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/476",
+        "head_utc": "2026-12-08T10:38:36.953521+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778293843524",
+        "compressed_bytes": 9533851,
+        "md5_base64": "Bfa6R/b2QPg4KIyUJyrv7w==",
+        "crc32c_base64": "26BZCA==",
+        "gauge_ids": [
+          "12114500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/274/477",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/477",
+        "head_utc": "2026-12-08T10:38:36.980527+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778296094001",
+        "compressed_bytes": 6501519,
+        "md5_base64": "G7FlsKjs0adwzr5LpIBssQ==",
+        "crc32c_base64": "9HJbag==",
+        "gauge_ids": [
+          "12114500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/274/522",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/522",
+        "head_utc": "2026-12-08T10:38:36.987783+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778894867293",
+        "compressed_bytes": 3563833,
+        "md5_base64": "rSbdvuXDATX0+KSJuvwF1A==",
+        "crc32c_base64": "YWBzhw==",
+        "gauge_ids": [
+          "05057200"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/274/523",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/274/523",
+        "head_utc": "2026-12-08T10:38:37.016037+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778896755988",
+        "compressed_bytes": 3638759,
+        "md5_base64": "6QWqTdj5iFCZ4gv2XfS4sA==",
+        "crc32c_base64": "U4IOgw==",
+        "gauge_ids": [
+          "05057200"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/275/474",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/474",
+        "head_utc": "2026-12-08T10:38:37.046006+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778560344845",
+        "compressed_bytes": 7573815,
+        "md5_base64": "/pevJsVScyRTY5usOmd29Q==",
+        "crc32c_base64": "bwlWyA==",
+        "gauge_ids": [
+          "12073500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/275/476",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/476",
+        "head_utc": "2026-12-08T10:38:37.143778+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778565698825",
+        "compressed_bytes": 10940785,
+        "md5_base64": "RDawWK4aXeDnEdl0B7+ZIw==",
+        "crc32c_base64": "iVFUAg==",
+        "gauge_ids": [
+          "12147600"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/275/477",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/477",
+        "head_utc": "2026-12-08T10:38:37.168608+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778568029060",
+        "compressed_bytes": 8714860,
+        "md5_base64": "3JN50TjSI5sfhwOSfVrheQ==",
+        "crc32c_base64": "+iHOjw==",
+        "gauge_ids": [
+          "12147600"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/275/502",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/502",
+        "head_utc": "2026-12-08T10:38:37.188134+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778080804678",
+        "compressed_bytes": 3318858,
+        "md5_base64": "567ehKQtUpMMlhBfoLB+Ww==",
+        "crc32c_base64": "9UcyPA==",
+        "gauge_ids": [
+          "06154410"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/275/522",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/522",
+        "head_utc": "2026-12-08T10:38:37.196101+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779074758561",
+        "compressed_bytes": 3512220,
+        "md5_base64": "HCqT1fCcTb7rRmtqshUDrQ==",
+        "crc32c_base64": "cyEGtg==",
+        "gauge_ids": [
+          "05057200"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/275/523",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/275/523",
+        "head_utc": "2026-12-08T10:38:37.216806+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793779078015138",
+        "compressed_bytes": 3542913,
+        "md5_base64": "dBE+obIiDOn9KTd5PmSw2Q==",
+        "crc32c_base64": "W30+Eg==",
+        "gauge_ids": [
+          "05057200"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/276/476",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/476",
+        "head_utc": "2026-12-08T10:38:37.290320+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778003388336",
+        "compressed_bytes": 11677151,
+        "md5_base64": "TrSkH0/TFBYERChT1xrVBg==",
+        "crc32c_base64": "Z5XlRw==",
+        "gauge_ids": [
+          "12189500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/276/477",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/477",
+        "head_utc": "2026-12-08T10:38:37.388156+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778005534275",
+        "compressed_bytes": 9241591,
+        "md5_base64": "iKGRFStSsmNRBhYIHjJPWA==",
+        "crc32c_base64": "ZHb52w==",
+        "gauge_ids": [
+          "12189500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/276/478",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/478",
+        "head_utc": "2026-12-08T10:38:37.395670+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778007699730",
+        "compressed_bytes": 5438644,
+        "md5_base64": "Ut61w39KBd0E63vPyVRa1g==",
+        "crc32c_base64": "wAW4kg==",
+        "gauge_ids": [
+          "12189500"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/276/502",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/276/502",
+        "head_utc": "2026-12-08T10:38:37.410168+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793778643226051",
+        "compressed_bytes": 3296327,
+        "md5_base64": "j3HvfYFyuqBlag54Mbahxw==",
+        "crc32c_base64": "fag7OQ==",
+        "gauge_ids": [
+          "06154410"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      },
+      {
+        "key": "precipitation/c/0/277/477",
+        "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/277/477",
+        "head_utc": "2026-12-08T10:38:37.424215+00:00",
+        "status": "verified_metadata",
+        "http_status": 200,
+        "provider_generation": "1793777750773870",
+        "compressed_bytes": 8081998,
+        "md5_base64": "eguDHxjoBudRppj7EGCKog==",
+        "crc32c_base64": "rhItVg==",
+        "gauge_ids": [
+          "12178100"
+        ],
+        "unverified_local_path_present": false,
+        "decoded_bytes_per_read": 87657600
+      }
+    ],
+    "remaining_external_rainfall_bytes": 272930886,
+    "remaining_external_camels_or_coordinate_bytes": 0,
+    "remaining_local_camels_members": 40,
+    "remaining_camels_decoded_bytes": 22803520,
+    "reusable_trial_camels_members": 10,
+    "remaining_tile_decode_passes_year_batched": 1077,
+    "remaining_decoded_rainfall_bytes_year_batched": 94407235200,
+    "remaining_estimated_daily_table_bytes": 39786040,
+    "remaining_estimated_checkpoint_bytes": 193905818,
+    "estimated_warm_seconds_scaled_by_decode_volume": 474.9,
+    "estimated_cold_acquisition_seconds_scaled_by_body_volume": 503.6,
+    "estimation_limits": "Volume-scaled estimates omit runtime variation and differences in cells per year.",
+    "processing_plan": [
+      "Reuse accepted five-gauge daily outputs, trial gauge-year rows and raw source receipts.",
+      "Verify existing caches and pin remaining rainfall generations and provider checksums.",
+      "Extract only remaining approved local CAMELS members with CRC and SHA-256 checks.",
+      "Batch missing years with verified UTC and local-standard endpoint padding.",
+      "Checkpoint by gauge-year and verify dataset and checkpoint hashes on an independent rebuild.",
+      "Rebuild only exact successor pairs across validated adjacent date labels and recompute eligibility on the full calendar."
+    ]
+  },
+  "wall_seconds": 128.21763169400037,
+  "peak_rss_bytes": 901648384
+}

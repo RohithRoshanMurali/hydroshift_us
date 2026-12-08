@@ -1,0 +1,448 @@
+{
+  "operation": "stage_03_camels_recovery_investigation",
+  "retrieval_method": "Allowlisted JSON metadata and HEAD requests. No archive data GET used.",
+  "archive_body_bytes_authorized": 0,
+  "archive_body_bytes_read_this_investigation": 0,
+  "published_record": {
+    "record_id": 15529996,
+    "doi": "10.5065/D6MW2F4D",
+    "revision": 6,
+    "status": "published",
+    "metadata_url": "https://zenodo.org/api/records/15529996"
+  },
+  "file_metadata": {
+    "created": "2025-07-09T06:45:10.269863+00:00",
+    "updated": "2025-08-20T12:02:47.024181+00:00",
+    "mimetype": "application/zip",
+    "version_id": "35cd9aed-7587-44b2-aad1-157e3296a5ec",
+    "file_id": "c0e9d42c-1e36-40a5-b8c3-78c444f26526",
+    "bucket_id": "e8610151-2ad9-4dba-8484-020f574deebe",
+    "metadata": {},
+    "access": {
+      "hidden": false
+    },
+    "links": {
+      "self": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+      "content": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "container": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/container"
+    },
+    "key": "basin_timeseries_v1p2_metForcing_obsFlow.zip",
+    "transfer": {
+      "type": "L"
+    },
+    "status": "completed",
+    "checksum": "md5:8e9a466710e8270b58f01d332a87184f",
+    "size": 3406626583,
+    "storage_class": "L"
+  },
+  "head_probes": [
+    {
+      "route": "zenodo_web",
+      "probe": "baseline",
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:32 GMT",
+        "retry-after": "1",
+        "x-source": "ui"
+      }
+    },
+    {
+      "route": "zenodo_content",
+      "probe": "baseline",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:32 GMT",
+        "retry-after": "22",
+        "x-source": "api"
+      }
+    },
+    {
+      "route": "zenodo_bucket",
+      "probe": "baseline",
+      "url": "https://zenodo.org/api/files/e8610151-2ad9-4dba-8484-020f574deebe/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:32 GMT",
+        "retry-after": "1",
+        "x-source": "api-files-upload"
+      }
+    },
+    {
+      "route": "zenodo_bucket_version",
+      "probe": "baseline",
+      "url": "https://zenodo.org/api/files/e8610151-2ad9-4dba-8484-020f574deebe/basin_timeseries_v1p2_metForcing_obsFlow.zip?versionId=35cd9aed-7587-44b2-aad1-157e3296a5ec",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:32 GMT",
+        "retry-after": "1",
+        "x-source": "api-files-upload"
+      }
+    },
+    {
+      "route": "zenodo_bucket_wrong_version",
+      "probe": "baseline",
+      "url": "https://zenodo.org/api/files/e8610151-2ad9-4dba-8484-020f574deebe/basin_timeseries_v1p2_metForcing_obsFlow.zip?versionId=00000000-0000-0000-0000-000000000001",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:39 GMT",
+        "retry-after": "17",
+        "x-source": "api-files-upload"
+      }
+    },
+    {
+      "route": "zenodo_content_version",
+      "probe": "baseline",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content?versionId=35cd9aed-7587-44b2-aad1-157e3296a5ec",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:39 GMT",
+        "retry-after": "17",
+        "x-source": "api"
+      }
+    },
+    {
+      "route": "zenodo_content_wrong_version",
+      "probe": "baseline",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content?versionId=00000000-0000-0000-0000-000000000001",
+      "request_headers": {},
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:38 GMT",
+        "retry-after": "16",
+        "x-source": "api"
+      }
+    },
+    {
+      "route": "ucar_legacy_file",
+      "probe": "baseline",
+      "url": "https://gdex.ucar.edu/dataset/camels/file/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+      "request_headers": {},
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:11:38 GMT",
+        "content-length": "29862"
+      }
+    },
+    {
+      "route": "ucar_legacy_catalog",
+      "probe": "baseline",
+      "url": "https://gdex.ucar.edu/dataset/camels.html",
+      "request_headers": {},
+      "status": 301,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:11:45 GMT",
+        "location": "/dataset/camels.html/"
+      }
+    },
+    {
+      "route": "doi",
+      "probe": "baseline",
+      "url": "https://doi.org/10.5065/D6MW2F4D",
+      "request_headers": {},
+      "status": 302,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 11:11:43 GMT",
+        "content-type": "text/html;charset=utf-8",
+        "location": "https://zenodo.org/records/15529996"
+      }
+    },
+    {
+      "route": "zenodo_web",
+      "probe": "stale_last_modified",
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "request_headers": {
+        "If-Unmodified-Since": "Sat, 01 Jan 2000 00:00:00 GMT"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:43 GMT",
+        "retry-after": "13",
+        "x-source": "ui"
+      }
+    },
+    {
+      "route": "zenodo_web",
+      "probe": "current_last_modified",
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "request_headers": {
+        "If-Unmodified-Since": "Mon, 30 Nov 2026 22:46:25 GMT"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:43 GMT",
+        "retry-after": "13",
+        "x-source": "ui"
+      }
+    },
+    {
+      "route": "zenodo_web",
+      "probe": "nonmatching_etag",
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "request_headers": {
+        "If-Match": "\"hydroshift-conditional-head-negative-control\""
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:48 GMT",
+        "retry-after": "8",
+        "x-source": "ui"
+      }
+    },
+    {
+      "route": "zenodo_content",
+      "probe": "stale_last_modified",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "request_headers": {
+        "If-Unmodified-Since": "Sat, 01 Jan 2000 00:00:00 GMT"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:49 GMT",
+        "retry-after": "7",
+        "x-source": "api"
+      }
+    },
+    {
+      "route": "zenodo_content",
+      "probe": "current_last_modified",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "request_headers": {
+        "If-Unmodified-Since": "Mon, 30 Nov 2026 22:46:25 GMT"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:48 GMT",
+        "retry-after": "8",
+        "x-source": "api"
+      }
+    },
+    {
+      "route": "zenodo_content",
+      "probe": "nonmatching_etag",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/content",
+      "request_headers": {
+        "If-Match": "\"hydroshift-conditional-head-negative-control\""
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:48 GMT",
+        "retry-after": "8",
+        "x-source": "api"
+      }
+    },
+    {
+      "route": "zenodo_bucket_version",
+      "probe": "stale_last_modified",
+      "url": "https://zenodo.org/api/files/e8610151-2ad9-4dba-8484-020f574deebe/basin_timeseries_v1p2_metForcing_obsFlow.zip?versionId=35cd9aed-7587-44b2-aad1-157e3296a5ec",
+      "request_headers": {
+        "If-Unmodified-Since": "Sat, 01 Jan 2000 00:00:00 GMT"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:55 GMT",
+        "retry-after": "1",
+        "x-source": "api-files-upload"
+      }
+    },
+    {
+      "route": "zenodo_bucket_version",
+      "probe": "current_last_modified",
+      "url": "https://zenodo.org/api/files/e8610151-2ad9-4dba-8484-020f574deebe/basin_timeseries_v1p2_metForcing_obsFlow.zip?versionId=35cd9aed-7587-44b2-aad1-157e3296a5ec",
+      "request_headers": {
+        "If-Unmodified-Since": "Mon, 30 Nov 2026 22:46:25 GMT"
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:55 GMT",
+        "retry-after": "1",
+        "x-source": "api-files-upload"
+      }
+    },
+    {
+      "route": "zenodo_bucket_version",
+      "probe": "nonmatching_etag",
+      "url": "https://zenodo.org/api/files/e8610151-2ad9-4dba-8484-020f574deebe/basin_timeseries_v1p2_metForcing_obsFlow.zip?versionId=35cd9aed-7587-44b2-aad1-157e3296a5ec",
+      "request_headers": {
+        "If-Match": "\"hydroshift-conditional-head-negative-control\""
+      },
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-length": "3406626583",
+        "content-disposition": "attachment; filename=basin_timeseries_v1p2_metForcing_obsFlow.zip",
+        "last-modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "date": "Tue, 08 Dec 2026 11:11:55 GMT",
+        "retry-after": "1",
+        "x-source": "api-files-upload"
+      }
+    },
+    {
+      "route": "doi_legacy",
+      "url": "https://dx.doi.org/10.5065/D6MW2F4D",
+      "status": 302,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 11:12:41 GMT",
+        "content-type": "text/html;charset=utf-8",
+        "location": "https://zenodo.org/records/15529996"
+      }
+    },
+    {
+      "route": "ucar_gdex_legacy_slash",
+      "url": "https://gdex.ucar.edu/dataset/camels.html/",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:12:41 GMT",
+        "content-length": "29700"
+      }
+    },
+    {
+      "route": "ucar_gdex_file_slash",
+      "url": "https://gdex.ucar.edu/dataset/camels/file/basin_timeseries_v1p2_metForcing_obsFlow.zip/",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:12:41 GMT",
+        "content-length": "30031"
+      }
+    },
+    {
+      "route": "ucar_ral",
+      "url": "https://ral.ucar.edu/solutions/products/camels",
+      "status": 301,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "etag": "\"1796726057\"",
+        "last-modified": "Tue, 08 Dec 2026 10:34:17 GMT",
+        "location": "/dataset/camels-catchment-attributes-and-meteorology-large-sample-studies-dataset-downloads",
+        "accept-ranges": "bytes",
+        "date": "Tue, 08 Dec 2026 11:12:41 GMT",
+        "content-length": "610"
+      }
+    },
+    {
+      "route": "ucar_old_gdex",
+      "url": "https://gdex.ucar.edu/dataset/camels/file/basin_timeseries_v1p2_metForcing_obsFlow.zip.html",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 11:12:47 GMT",
+        "content-length": "29867"
+      }
+    },
+    {
+      "route": "zenodo_container",
+      "url": "https://zenodo.org/api/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip/container",
+      "status": 403,
+      "headers": {
+        "date": "Tue, 08 Dec 2026 11:12:47 GMT",
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "146"
+      }
+    }
+  ],
+  "retained_evidence": {
+    "complete_index_recovered": false,
+    "downloaded_tail_recovered": false,
+    "stage_02_notebook": "notebooks/stage_02_data_feasibility.ipynb",
+    "stage_02_notebook_result_cell_index": 1,
+    "non_directory_members_reported": 17518,
+    "stage_02_receipt": "outputs/tables/stage_02_camels_pilot_audit.json",
+    "stage_02_receipt_sha256": "c963bdeef7982afe3188e26099d841ebd973a4056ca90ed53968aeea7466d699",
+    "retained_member_receipts_verified": 13,
+    "limitations": "Notebook prints the exact range and count but retains tail only in memory. Existing receipts document individual access, not the complete member index. Shape ZIP is a different asset."
+  },
+  "previous_authorization": {
+    "ledger": "data/interim/stage_03_camels_index/transfer_ledger.json",
+    "ledger_sha256": "5feac6b6b24b1c6afbc38782bc70f95002165ea36c42ede7095952ff6df3a70f",
+    "range_status": 206,
+    "prior_head_last_modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+    "prior_range_last_modified": null,
+    "prior_range_etag": null,
+    "archive_body_bytes_observed": 0,
+    "archive_body_bytes_charged": 4194304,
+    "remaining_bytes": 0
+  },
+  "new_proposal": {
+    "conditionally_requested_archive_body_bytes": 4194304,
+    "archive_bytes_total": 3406626583,
+    "range_start": 3402432279,
+    "range_end_inclusive": 3406626582,
+    "body_request_count_limit": 1,
+    "extra_retry_bytes": 0,
+    "verified_version_bound_route_found": false,
+    "reason": "No matching representation validator across HEAD and ranged GET was confirmed. A catalog file/version ID provides file identity evidence. The tested byte-serving URLs did not show that they selected the given version.",
+    "requires_fresh_authorization": true,
+    "trigger": "Proceed only after a version-bound official route is demonstrated."
+  }
+}

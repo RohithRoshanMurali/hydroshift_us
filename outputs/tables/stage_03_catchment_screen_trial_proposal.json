@@ -1,0 +1,259 @@
+{
+  "status": "proposal_only_awaiting_master_chat",
+  "year_selection": "Leap day and a verified five-gauge coordinate reference exist in 2004.",
+  "first_predictor_label": "2004-01-01",
+  "last_predictor_label": "2004-12-31",
+  "last_padded_coordinate_utc_inclusive": "2005-01-01T08:00:00+00:00",
+  "last_within_trial_target_label": "2004-12-31",
+  "gauges": [
+    "11528700",
+    "08271000",
+    "11180500",
+    "03237280",
+    "11473900"
+  ],
+  "strata_by_gauge": {
+    "11528700": "wet_maritime",
+    "08271000": "snow_dominated_mountain",
+    "11180500": "semi_arid",
+    "03237280": "humid_lowland",
+    "11473900": "continental_or_mixed"
+  },
+  "expected_basin_days": 1830,
+  "theoretical_within_trial_pairs": 1825,
+  "rainfall_objects": [
+    {
+      "key": "precipitation/c/0/253/508",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/253/508",
+      "head_utc": "2026-12-08T10:38:35.685112+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778947898820",
+      "compressed_bytes": 3026891,
+      "md5_base64": "sS7MEhchvaofBB7k3mpcLQ==",
+      "crc32c_base64": "m5TZJA==",
+      "gauge_ids": [
+        "08271000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/253/509",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/253/509",
+      "head_utc": "2026-12-08T10:38:35.718568+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778950862932",
+      "compressed_bytes": 3371708,
+      "md5_base64": "fvjsNRULZPX6Pzp/lzYY0Q==",
+      "crc32c_base64": "gwHnlQ==",
+      "gauge_ids": [
+        "08271000"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/255/476",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/255/476",
+      "head_utc": "2026-12-08T10:38:35.783136+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793779077219543",
+      "compressed_bytes": 2764269,
+      "md5_base64": "7AqE2EsY5IlE7aRI+6pSCw==",
+      "crc32c_base64": "owRrIw==",
+      "gauge_ids": [
+        "11180500"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/257/553",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/257/553",
+      "head_utc": "2026-12-08T10:38:35.845519+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778187048150",
+      "compressed_bytes": 6317849,
+      "md5_base64": "cKisGIgWlr+ZKQzV1SaVGQ==",
+      "crc32c_base64": "4JiHuw==",
+      "gauge_ids": [
+        "03237280"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/259/473",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/473",
+      "head_utc": "2026-12-08T10:38:35.868032+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778695529884",
+      "compressed_bytes": 4612127,
+      "md5_base64": "uqsORjWpoExucpd56i5ghA==",
+      "crc32c_base64": "+jPLQA==",
+      "gauge_ids": [
+        "11473900"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/259/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/259/474",
+      "head_utc": "2026-12-08T10:38:35.919572+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778697844788",
+      "compressed_bytes": 3433250,
+      "md5_base64": "HyMNW0vI864mkbdBqVBNAQ==",
+      "crc32c_base64": "GtNyXA==",
+      "gauge_ids": [
+        "11473900"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/473",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/473",
+      "head_utc": "2026-12-08T10:38:36.060081+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778450493917",
+      "compressed_bytes": 4501118,
+      "md5_base64": "0HiU7YsHErXP73NdEMHKRQ==",
+      "crc32c_base64": "/owB0Q==",
+      "gauge_ids": [
+        "11473900",
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/260/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/260/474",
+      "head_utc": "2026-12-08T10:38:36.086856+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778452308869",
+      "compressed_bytes": 3586029,
+      "md5_base64": "/Z4OPFmaabpd8Aolfaep7w==",
+      "crc32c_base64": "jGpeqQ==",
+      "gauge_ids": [
+        "11473900",
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/472",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/472",
+      "head_utc": "2026-12-08T10:38:36.266491+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778487532579",
+      "compressed_bytes": 5779090,
+      "md5_base64": "2GEIomygJ3uA9hcGnvdGrw==",
+      "crc32c_base64": "N4IY3A==",
+      "gauge_ids": [
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/473",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/473",
+      "head_utc": "2026-12-08T10:38:36.294004+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778490710158",
+      "compressed_bytes": 4765627,
+      "md5_base64": "tnxDj9MWVAlJKdSXM6sWhA==",
+      "crc32c_base64": "ViyvRA==",
+      "gauge_ids": [
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    },
+    {
+      "key": "precipitation/c/0/261/474",
+      "url": "https://storage.googleapis.com/pardig_1/LR/zarr_rechunked_as_timeseries/1999_to_2023/predictions.zarr/precipitation/c/0/261/474",
+      "head_utc": "2026-12-08T10:38:36.349066+00:00",
+      "status": "verified_metadata",
+      "http_status": 200,
+      "provider_generation": "1793778494881371",
+      "compressed_bytes": 4315010,
+      "md5_base64": "SJHCXIHtgquOQ6Q/OyNdTA==",
+      "crc32c_base64": "MIufRg==",
+      "gauge_ids": [
+        "11528700"
+      ],
+      "unverified_local_path_present": false,
+      "decoded_bytes_per_read": 87657600
+    }
+  ],
+  "resource_estimates": {
+    "rainfall": {
+      "unique_tiles": 11,
+      "verified_cached_tiles": 0,
+      "additional_unique_tiles": 11,
+      "provider_reported_additional_bytes_known": 46472968,
+      "provider_reported_additional_bytes_total": 46472968,
+      "proposed_rainfall_archive_body_cap_bytes": 46472968,
+      "unresolved_provider_keys": [],
+      "total_compressed_rainfall_storage_bytes": 46472968,
+      "decoded_bytes_per_tile_pass": 964233600
+    },
+    "camels": {
+      "status": "unavailable_without_archive_body",
+      "member_plan": {
+        "11528700": null,
+        "08271000": null,
+        "11180500": null,
+        "03237280": null,
+        "11473900": null
+      },
+      "exact_planned_range_bytes": null,
+      "known_range_bytes": 0,
+      "estimate_from_prior_mean_range_bytes": 1414253,
+      "exact_uncompressed_bytes": null,
+      "body_bytes_transferred_in_screen": 0
+    },
+    "proposed_combined_archive_body_cap_bytes": null,
+    "estimated_peak_bytes_if_candidate_cells_are_held_one_year": 332012912,
+    "candidate_cell_references_before_deduplication": 78,
+    "maximum_candidate_cells_per_gauge": 35,
+    "estimated_daily_csv_bytes": 484944,
+    "estimated_checkpoint_bytes": 446164,
+    "estimated_total_rainfall_tile_reads": 11,
+    "estimated_decoded_rainfall_bytes": 964233600,
+    "estimated_warm_processing_seconds": 5.8,
+    "estimated_additional_cold_pardig_tile_seconds_from_pilot": 5.0,
+    "persistent_rainfall_cache_bytes": 46472968,
+    "persistent_new_camels_bytes": null,
+    "current_archive_body_budget_bytes": 0
+  },
+  "cold_benchmark": [
+    "Verify HEAD and plan cap before transfer",
+    "Measure archive range bytes, wall time, peak RSS, scratch and output bytes"
+  ],
+  "warm_benchmark": [
+    "Use verified cache with zero archive bytes",
+    "Check exact CSV and shard digests",
+    "Interrupt and resume after a completed shard"
+  ],
+  "scientific_checks": [
+    "Confirm per-site fixed standard offset from verified metadata",
+    "Confirm geometry, rainfall units and exact 15-minute sequence",
+    "Check spatial support, leap day, retained variants, Daymet match and exact successor labels without bridging gaps"
+  ]
+}

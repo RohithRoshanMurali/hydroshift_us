@@ -1,0 +1,200 @@
+{
+  "shared_checks": {
+    "ambiguous_exterior_hole_held": true,
+    "grid_coverage_and_tv": true,
+    "overlap_and_nesting_inclusive": true,
+    "development_protected_graph_hold": true
+  },
+  "methods": {
+    "linework": {
+      "bow_tie": {
+        "expected_area": 2,
+        "area": 2.0,
+        "expected_parts": 2,
+        "parts": 2,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "overlapping_shells": {
+        "expected_area": 6,
+        "area": 6.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 2,
+        "passed": true
+      },
+      "valid_hole": {
+        "expected_area": 12,
+        "area": 12.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 1,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "duplicate_reversed_ring": {
+        "expected_area": 12,
+        "area": 12.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 1,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "collapsed_spike": {
+        "expected_area": 16,
+        "area": 16.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 1,
+        "passed": true
+      },
+      "disconnected_squares": {
+        "expected_area": 2,
+        "area": 2.0,
+        "expected_parts": 2,
+        "parts": 2,
+        "holes": 0,
+        "outside_outlet_component_fraction": 0.5,
+        "collapsed_parts": 0,
+        "passed": true
+      }
+    },
+    "structure": {
+      "bow_tie": {
+        "expected_area": 2,
+        "area": 2.0,
+        "expected_parts": 2,
+        "parts": 2,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "overlapping_shells": {
+        "expected_area": 6,
+        "area": 6.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "valid_hole": {
+        "expected_area": 12,
+        "area": 12.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 1,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "duplicate_reversed_ring": {
+        "expected_area": 12,
+        "area": 12.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 1,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "collapsed_spike": {
+        "expected_area": 16,
+        "area": 16.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": false
+      },
+      "disconnected_squares": {
+        "expected_area": 2,
+        "area": 2.0,
+        "expected_parts": 2,
+        "parts": 2,
+        "holes": 0,
+        "outside_outlet_component_fraction": 0.5,
+        "collapsed_parts": 0,
+        "passed": true
+      }
+    },
+    "buffer_zero": {
+      "bow_tie": {
+        "expected_area": 2,
+        "area": 1.0,
+        "expected_parts": 2,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": false
+      },
+      "overlapping_shells": {
+        "expected_area": 6,
+        "area": 6.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "valid_hole": {
+        "expected_area": 12,
+        "area": 12.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 1,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "duplicate_reversed_ring": {
+        "expected_area": 12,
+        "area": 12.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 1,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": true
+      },
+      "collapsed_spike": {
+        "expected_area": 16,
+        "area": 16.0,
+        "expected_parts": 1,
+        "parts": 1,
+        "holes": 0,
+        "outside_outlet_component_fraction": null,
+        "collapsed_parts": 0,
+        "passed": false
+      },
+      "disconnected_squares": {
+        "expected_area": 2,
+        "area": 2.0,
+        "expected_parts": 2,
+        "parts": 2,
+        "holes": 0,
+        "outside_outlet_component_fraction": 0.5,
+        "collapsed_parts": 0,
+        "passed": true
+      }
+    }
+  },
+  "excluded_from_repair_recommendation_until_review": [
+    "structure",
+    "buffer_zero"
+  ]
+}

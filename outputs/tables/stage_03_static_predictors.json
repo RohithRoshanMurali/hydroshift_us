@@ -1,0 +1,2085 @@
+{
+  "attribute_key_reconciliation": {
+    "duplicate_or_unmatched_development_keys": 0,
+    "future_daily_to_static": "many_to_one",
+    "matched_keys": 30,
+    "topography_to_climate": "one_to_one"
+  },
+  "attributes": 60,
+  "audited_cached_columns_including_id": 18,
+  "authorized_gauges": [
+    "02108000",
+    "02300700",
+    "02465493",
+    "02481510",
+    "03049800",
+    "03237280",
+    "05057200",
+    "06154410",
+    "06191500",
+    "06623800",
+    "07346045",
+    "08198500",
+    "08271000",
+    "09306242",
+    "09447800",
+    "10166430",
+    "10258000",
+    "11180500",
+    "11237500",
+    "11299600",
+    "11473900",
+    "11476600",
+    "11528700",
+    "12043000",
+    "12073500",
+    "12114500",
+    "12147600",
+    "12178100",
+    "12189500",
+    "14137000"
+  ],
+  "classification_counts": {
+    "CONDITIONAL": 35,
+    "ELIGIBLE": 2,
+    "EXCLUDED": 15,
+    "METADATA ONLY": 8
+  },
+  "development_missing_markers_screened": [
+    "",
+    "NA",
+    "NaN",
+    "NULL",
+    "N/A",
+    "-999",
+    "-9999"
+  ],
+  "development_quality": {
+    "area_gages2": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 6783.59,
+      "median": 77.91499999999999,
+      "min": 14.13,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.9979170321319537
+    },
+    "area_geospa_fabric": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 6808.28,
+      "median": 87.16,
+      "min": 15.82,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.997676358786654
+    },
+    "aridity": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 3.06331053795356,
+      "median": 0.9274916447330706,
+      "min": 0.22028353017393,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.9280897161927664
+    },
+    "elev_mean": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 2970.51,
+      "median": 935.7850000000001,
+      "min": 25.46,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.9914290812015445
+    },
+    "frac_snow": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 29,
+      "max": 0.753935609059572,
+      "median": 0.12906555876870252,
+      "min": 0.0,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.753935609059572
+    },
+    "gauge_lat": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 48.65596,
+      "median": 40.13575,
+      "min": 27.79197,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.4288064607090272
+    },
+    "gauge_lon": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": -77.83222,
+      "median": -111.44744,
+      "min": -124.39299,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.37430380924198375
+    },
+    "high_prec_dur": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 1.91958041958042,
+      "median": 1.47286489574407,
+      "min": 1.1441717791411,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.4039469420139262
+    },
+    "high_prec_freq": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 29.2,
+      "median": 23.0,
+      "min": 9.65,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.6695205479452054
+    },
+    "high_prec_timing": {
+      "constant": false,
+      "counts": {
+        "djf": 17,
+        "jja": 8,
+        "mam": 5
+      },
+      "development_rows": 30,
+      "distinct": 3,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "unrepresented_seasons": [
+        "son"
+      ]
+    },
+    "low_prec_dur": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 26.1685823754789,
+      "median": 6.30532593132885,
+      "min": 3.39206712433257,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.8703763514713321
+    },
+    "low_prec_freq": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 341.5,
+      "median": 265.1,
+      "min": 172.1,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.4960468521229868
+    },
+    "low_prec_timing": {
+      "constant": false,
+      "counts": {
+        "djf": 3,
+        "jja": 20,
+        "mam": 3,
+        "son": 4
+      },
+      "development_rows": 30,
+      "distinct": 4,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "unrepresented_seasons": []
+    },
+    "p_mean": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 8.79244216290212,
+      "median": 3.55518891170431,
+      "min": 1.0724257357974,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.8780286846443782
+    },
+    "p_seasonality": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 0.916413868842179,
+      "median": -0.4409720968940035,
+      "min": -1.33327897665893,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 1.68733842270477
+    },
+    "pet_mean": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 4.35328966461328,
+      "median": 2.899220965092405,
+      "min": 1.93683019849418,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.555088140759814
+    },
+    "slope_mean": {
+      "constant": false,
+      "development_rows": 30,
+      "distinct": 30,
+      "max": 255.6884,
+      "median": 60.261295000000004,
+      "min": 2.33897,
+      "missing": 0,
+      "missing_gauges": [],
+      "missing_marker_counts": {},
+      "near_constant": false,
+      "range_flags": [],
+      "relative_span": 0.9908522639274993
+    }
+  },
+  "discharge_coverage": {
+    "continuous_eligible_periods": 31,
+    "eligible_pairs": 172289,
+    "matched_pairs_at_06154410": 3925,
+    "missing_target_flags": {
+      "M": 987,
+      "missing_row": 2014
+    },
+    "missing_target_pairs": 3001,
+    "missing_targets_at_06154410": 1918,
+    "unique_basin_days": 175320
+  },
+  "drainage_area": {
+    "pairwise_comparison": {
+      "area_geospa_fabric_relative_to_area_gages2": {
+        "difference_over_10_percent_gauges": [
+          "02300700",
+          "06154410",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11299600",
+          "12147600"
+        ],
+        "difference_over_5_percent_gauges": [
+          "02300700",
+          "03049800",
+          "06154410",
+          "08271000",
+          "09306242",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11237500",
+          "11299600",
+          "12147600"
+        ],
+        "largest_gauge": "10166430",
+        "maximum_absolute_percent": 3511.928174433518,
+        "median_absolute_percent": 1.9111797568245068,
+        "signed_percent_by_gauge": {
+          "02108000": -1.194026046843541,
+          "02300700": 16.264897074756217,
+          "02465493": 3.8360105490290133,
+          "02481510": 0.10241550720656084,
+          "03049800": 7.454667562122226,
+          "03237280": 0.8194233687405038,
+          "05057200": 0.16180632783965698,
+          "06154410": 42.8314875785693,
+          "06191500": 0.36396657227219803,
+          "06623800": 0.5541937546626836,
+          "07346045": 0.34066403442060883,
+          "08198500": 2.6283334668054725,
+          "08271000": 5.985835046835726,
+          "09306242": 6.964263934626184,
+          "09447800": -0.6163998158473643,
+          "10166430": 3511.928174433518,
+          "10258000": 73.28908216983291,
+          "11180500": 11.143092105263163,
+          "11237500": 9.010364426613162,
+          "11299600": 10.182207931404065,
+          "11473900": 0.2805180232830007,
+          "11476600": 0.5984690327070381,
+          "11528700": 0.12423740454931298,
+          "12043000": 3.3275008155639334,
+          "12073500": 0.9572431397575006,
+          "12114500": 0.015024038461524798,
+          "12147600": 13.729653220099076,
+          "12178100": 4.190585533869098,
+          "12189500": 0.17624991915141225,
+          "14137000": 0.3262933080208895
+        }
+      },
+      "forcing_header_area_km2_relative_to_area_gages2": {
+        "difference_over_10_percent_gauges": [
+          "05057200"
+        ],
+        "difference_over_5_percent_gauges": [
+          "05057200",
+          "12073500"
+        ],
+        "largest_gauge": "05057200",
+        "maximum_absolute_percent": 52.10652701427796,
+        "median_absolute_percent": 0.6149236162467756,
+        "signed_percent_by_gauge": {
+          "02108000": -1.194043950862712,
+          "02300700": 2.026593986998917,
+          "02465493": 0.24077679213618042,
+          "02481510": -0.41024304948416773,
+          "03049800": 0.49517797179314765,
+          "03237280": -4.144619119878617,
+          "05057200": -52.10652701427796,
+          "06154410": 0.7346692607004036,
+          "06191500": -0.048803966631244464,
+          "06623800": 0.2939619524672267,
+          "07346045": -1.5573070872704182,
+          "08198500": -0.06882021302155494,
+          "08271000": -1.815341558144852,
+          "09306242": 0.4103134528601047,
+          "09447800": -0.01508235715381618,
+          "10166430": -1.1229713552800284,
+          "10258000": 0.14211261158159827,
+          "11180500": -0.04279194078947665,
+          "11237500": -0.8937228351721804,
+          "11299600": -0.1074866023579921,
+          "11473900": 0.19253640240830208,
+          "11476600": 1.2492080723730115,
+          "11528700": -0.1098398044523423,
+          "12043000": -0.9562415848631374,
+          "12073500": 6.892533503509901,
+          "12114500": -1.2055634014423144,
+          "12147600": -2.1611818825194726,
+          "12178100": -0.05611509758898144,
+          "12189500": -0.36969180518724587,
+          "14137000": 1.3681454674893119
+        }
+      },
+      "forcing_header_area_km2_relative_to_area_geospa_fabric": {
+        "difference_over_10_percent_gauges": [
+          "02300700",
+          "05057200",
+          "06154410",
+          "10166430",
+          "10258000",
+          "11180500",
+          "12147600"
+        ],
+        "difference_over_5_percent_gauges": [
+          "02300700",
+          "03049800",
+          "05057200",
+          "06154410",
+          "08271000",
+          "09306242",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11237500",
+          "11299600",
+          "12073500",
+          "12147600"
+        ],
+        "largest_gauge": "10166430",
+        "maximum_absolute_percent": 97.26248629901873,
+        "median_absolute_percent": 4.110843929897827,
+        "signed_percent_by_gauge": {
+          "02108000": -1.812038124291313e-05,
+          "02300700": -12.246433313919617,
+          "02465493": -3.4624151466174107,
+          "02481510": -0.5121340520037914,
+          "03049800": -6.476674999999998,
+          "03237280": -4.923696568332331,
+          "05057200": -52.18389649547464,
+          "06154410": -29.47306580050293,
+          "06191500": -0.4112736403320668,
+          "06623800": -0.25879756226814754,
+          "07346045": -1.8915273682461897,
+          "08198500": -2.6280789999375815,
+          "08271000": -7.360584177624486,
+          "09306242": -6.127233751425322,
+          "09447800": 0.6050469670844467,
+          "10166430": -97.26248629901873,
+          "10258000": -42.210950997226256,
+          "11180500": -10.06439881613023,
+          "11237500": -9.085454684864272,
+          "11299600": -9.338798638132296,
+          "11473900": -0.08773550696484349,
+          "11476600": 0.6468677365799693,
+          "11528700": -0.2337867584008381,
+          "12043000": -4.145791165580793,
+          "12073500": 5.879013906447541,
+          "12114500": -1.220404085924584,
+          "12147600": -13.972464219041699,
+          "12178100": -4.075896694214863,
+          "12189500": -0.5449811954223358,
+          "14137000": 1.0384637218378407
+        }
+      },
+      "verified_polygon_area_km2_relative_to_area_gages2": {
+        "difference_over_10_percent_gauges": [
+          "02300700",
+          "06154410",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11299600",
+          "12147600"
+        ],
+        "difference_over_5_percent_gauges": [
+          "02300700",
+          "03049800",
+          "06154410",
+          "08271000",
+          "09306242",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11237500",
+          "11299600",
+          "12147600"
+        ],
+        "largest_gauge": "10166430",
+        "maximum_absolute_percent": 3511.993670337183,
+        "median_absolute_percent": 1.793640272372183,
+        "signed_percent_by_gauge": {
+          "02108000": -0.1685466859518668,
+          "02300700": 16.267517490508414,
+          "02465493": 3.8366159207946184,
+          "02481510": 0.10475993309285342,
+          "03049800": 7.166199266662689,
+          "03237280": 0.8242610305108514,
+          "05057200": 0.16349939975827138,
+          "06154410": 42.83576218324469,
+          "06191500": 0.3658297408835414,
+          "06623800": 0.5551427385117716,
+          "07346045": 0.3426505264984043,
+          "08198500": 2.629950208368751,
+          "08271000": 5.989279869183484,
+          "09306242": 6.972262342106239,
+          "09447800": -0.614505785824948,
+          "10166430": 3511.993670337183,
+          "10258000": 73.29603001774446,
+          "11180500": 11.126772192679901,
+          "11237500": 9.00517316525226,
+          "11299600": 10.17280358337087,
+          "11473900": 0.2821516117605745,
+          "11476600": 0.6057427321431872,
+          "11528700": 0.12623713893237773,
+          "12043000": 3.328251113458102,
+          "12073500": 0.9573303363756149,
+          "12114500": 0.01695395477936999,
+          "12147600": 13.700298614090132,
+          "12178100": 4.187667262798138,
+          "12189500": 0.17787047398833716,
+          "14137000": 0.32856376433903955
+        }
+      },
+      "verified_polygon_area_km2_relative_to_area_geospa_fabric": {
+        "difference_over_10_percent_gauges": [],
+        "difference_over_5_percent_gauges": [],
+        "largest_gauge": "02108000",
+        "maximum_absolute_percent": 1.037871820764451,
+        "median_absolute_percent": 0.0022584521605170504,
+        "signed_percent_by_gauge": {
+          "02108000": 1.037871820764451,
+          "02300700": 0.002253832255589281,
+          "02465493": 0.000583007535058774,
+          "02481510": 0.002342027287167505,
+          "03049800": -0.26845580746203135,
+          "03237280": 0.004798343026278014,
+          "05057200": 0.0016903368466347354,
+          "06154410": 0.002992760733542774,
+          "06191500": 0.0018564118926106138,
+          "06623800": 0.0009437536254364736,
+          "07346045": 0.0019797477891057473,
+          "08198500": 0.0015753364676839292,
+          "08271000": 0.003250266741999228,
+          "09306242": 0.0074776445757087215,
+          "09447800": 0.0019057772297509884,
+          "10166430": 0.0018133224278558924,
+          "10258000": 0.004009397374922779,
+          "11180500": -0.014683694932477188,
+          "11237500": -0.004762172283531977,
+          "11299600": -0.008535269177988117,
+          "11473900": 0.0016290187862757074,
+          "11476600": 0.0072304275662329436,
+          "11528700": 0.0019972530477159927,
+          "12043000": 0.0007261357220937474,
+          "12073500": 8.636984866314211e-05,
+          "12114500": 0.001929626410031185,
+          "12147600": -0.025810863902075917,
+          "12178100": -0.002800897082981287,
+          "12189500": 0.0016177036355751072,
+          "14137000": 0.0022630720654448202
+        }
+      },
+      "verified_polygon_area_km2_relative_to_forcing_header_area_km2": {
+        "difference_over_10_percent_gauges": [
+          "02300700",
+          "05057200",
+          "06154410",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11299600",
+          "12147600"
+        ],
+        "difference_over_5_percent_gauges": [
+          "02300700",
+          "03049800",
+          "03237280",
+          "05057200",
+          "06154410",
+          "08271000",
+          "09306242",
+          "10166430",
+          "10258000",
+          "11180500",
+          "11237500",
+          "11299600",
+          "12073500",
+          "12147600"
+        ],
+        "largest_gauge": "10166430",
+        "maximum_absolute_percent": 3553.0159935485312,
+        "median_absolute_percent": 4.286011727444524,
+        "signed_percent_by_gauge": {
+          "02108000": 1.0378901292153424,
+          "02300700": 13.958050491545565,
+          "02465493": 3.5872019788064224,
+          "02481510": 0.5171244496890538,
+          "03049800": 6.6381506351896356,
+          "03237280": 5.183725842791911,
+          "05057200": 109.13809994447243,
+          "06154410": 41.79404492170123,
+          "06191500": 0.4148361640178475,
+          "06623800": 0.2604152642492352,
+          "07346045": 1.9300138563388891,
+          "08198500": 2.700629000021043,
+          "08271000": 7.948921502792846,
+          "09306242": 6.535134353829887,
+          "09447800": -0.5995138494910986,
+          "10166430": 3553.0159935485312,
+          "10258000": 73.05010399561162,
+          "11180500": 11.174345852930378,
+          "11237500": 9.988162489406367,
+          "11299600": 10.291352010341479,
+          "11473900": 0.08944299901975374,
+          "11476600": -0.6355262944574093,
+          "11528700": 0.23633653497258336,
+          "12043000": 4.3258583548122305,
+          "12073500": -5.552495551000667,
+          "12114500": 1.237435424819794,
+          "12147600": 16.211848018813804,
+          "12178100": 4.2461651000768175,
+          "12189500": 0.5495940834639432,
+          "14137000": -1.0255506780319719
+        }
+      }
+    },
+    "units": "km²",
+    "values_by_gauge": {
+      "02108000": {
+        "area_gages2": 1569.48,
+        "area_geospa_fabric": 1550.74,
+        "forcing_header_area_km2": 1550.739719,
+        "verified_polygon_area_km2": 1566.8346934733227
+      },
+      "02300700": {
+        "area_gages2": 73.84,
+        "area_geospa_fabric": 85.85,
+        "forcing_header_area_km2": 75.336437,
+        "verified_polygon_area_km2": 85.85193491499142
+      },
+      "02465493": {
+        "area_gages2": 83.42,
+        "area_geospa_fabric": 86.62,
+        "forcing_header_area_km2": 83.620856,
+        "verified_polygon_area_km2": 86.62050500112687
+      },
+      "02481510": {
+        "area_gages2": 800.66,
+        "area_geospa_fabric": 801.48,
+        "forcing_header_area_km2": 797.375348,
+        "verified_polygon_area_km2": 801.4987708803012
+      },
+      "03049800": {
+        "area_gages2": 14.89,
+        "area_geospa_fabric": 16.0,
+        "forcing_header_area_km2": 14.963732,
+        "verified_polygon_area_km2": 15.957047070806075
+      },
+      "03237280": {
+        "area_gages2": 32.95,
+        "area_geospa_fabric": 33.22,
+        "forcing_header_area_km2": 31.584348,
+        "verified_polygon_area_km2": 33.22159400955333
+      },
+      "05057200": {
+        "area_gages2": 1897.33,
+        "area_geospa_fabric": 1900.4,
+        "forcing_header_area_km2": 908.697231,
+        "verified_polygon_area_km2": 1900.4321231614335
+      },
+      "06154410": {
+        "area_gages2": 33.41,
+        "area_geospa_fabric": 47.72,
+        "forcing_header_area_km2": 33.655453,
+        "verified_polygon_area_km2": 47.721428145422045
+      },
+      "06191500": {
+        "area_gages2": 6783.59,
+        "area_geospa_fabric": 6808.28,
+        "forcing_header_area_km2": 6780.279339,
+        "verified_polygon_area_km2": 6808.406389719602
+      },
+      "06623800": {
+        "area_gages2": 187.66,
+        "area_geospa_fabric": 188.7,
+        "forcing_header_area_km2": 188.211649,
+        "verified_polygon_area_km2": 188.7017808630912
+      },
+      "07346045": {
+        "area_gages2": 959.89,
+        "area_geospa_fabric": 963.16,
+        "forcing_header_area_km2": 944.941565,
+        "verified_polygon_area_km2": 963.1790681388055
+      },
+      "08198500": {
+        "area_gages2": 624.35,
+        "area_geospa_fabric": 640.76,
+        "forcing_header_area_km2": 623.920321,
+        "verified_polygon_area_km2": 640.7700941259503
+      },
+      "08271000": {
+        "area_gages2": 43.77,
+        "area_geospa_fabric": 46.39,
+        "forcing_header_area_km2": 42.975425,
+        "verified_polygon_area_km2": 46.391507798741614
+      },
+      "09306242": {
+        "area_gages2": 81.99,
+        "area_geospa_fabric": 87.7,
+        "forcing_header_area_km2": 82.326416,
+        "verified_polygon_area_km2": 87.7065578942929
+      },
+      "09447800": {
+        "area_gages2": 781.96,
+        "area_geospa_fabric": 777.14,
+        "forcing_header_area_km2": 781.842062,
+        "verified_polygon_area_km2": 777.1548105571633
+      },
+      "10166430": {
+        "area_gages2": 70.17,
+        "area_geospa_fabric": 2534.49,
+        "forcing_header_area_km2": 69.382011,
+        "verified_polygon_area_km2": 2534.5359584756015
+      },
+      "10258000": {
+        "area_gages2": 43.69,
+        "area_geospa_fabric": 75.71,
+        "forcing_header_area_km2": 43.752089,
+        "verified_polygon_area_km2": 75.71303551475255
+      },
+      "11180500": {
+        "area_gages2": 24.32,
+        "area_geospa_fabric": 27.03,
+        "forcing_header_area_km2": 24.309593,
+        "verified_polygon_area_km2": 27.026030997259753
+      },
+      "11237500": {
+        "area_gages2": 59.82,
+        "area_geospa_fabric": 65.21,
+        "forcing_header_area_km2": 59.285375,
+        "verified_polygon_area_km2": 65.2068945874539
+      },
+      "11299600": {
+        "area_gages2": 37.32,
+        "area_geospa_fabric": 41.12,
+        "forcing_header_area_km2": 37.279886,
+        "verified_polygon_area_km2": 41.11649029731401
+      },
+      "11473900": {
+        "area_gages2": 1925.01,
+        "area_geospa_fabric": 1930.41,
+        "forcing_header_area_km2": 1928.716345,
+        "verified_polygon_area_km2": 1930.4414467415522
+      },
+      "11476600": {
+        "area_gages2": 71.85,
+        "area_geospa_fabric": 72.28,
+        "forcing_header_area_km2": 72.747556,
+        "verified_polygon_area_km2": 72.28522615304487
+      },
+      "11528700": {
+        "area_gages2": 1980.08,
+        "area_geospa_fabric": 1982.54,
+        "forcing_header_area_km2": 1977.905084,
+        "verified_polygon_area_km2": 1982.5795963405722
+      },
+      "12043000": {
+        "area_gages2": 337.19,
+        "area_geospa_fabric": 348.41,
+        "forcing_header_area_km2": 333.965649,
+        "verified_polygon_area_km2": 348.4125299294694
+      },
+      "12073500": {
+        "area_gages2": 15.67,
+        "area_geospa_fabric": 15.82,
+        "forcing_header_area_km2": 16.75006,
+        "verified_polygon_area_km2": 15.820013663710059
+      },
+      "12114500": {
+        "area_gages2": 66.56,
+        "area_geospa_fabric": 66.57,
+        "forcing_header_area_km2": 65.757577,
+        "verified_polygon_area_km2": 66.57128455230115
+      },
+      "12147600": {
+        "area_gages2": 14.13,
+        "area_geospa_fabric": 16.07,
+        "forcing_header_area_km2": 13.824625,
+        "verified_polygon_area_km2": 16.065852194170937
+      },
+      "12178100": {
+        "area_gages2": 69.68,
+        "area_geospa_fabric": 72.6,
+        "forcing_header_area_km2": 69.640899,
+        "verified_polygon_area_km2": 72.59796654871775
+      },
+      "12189500": {
+        "area_gages2": 1855.32,
+        "area_geospa_fabric": 1858.59,
+        "forcing_header_area_km2": 1848.461034,
+        "verified_polygon_area_km2": 1858.6200664780004
+      },
+      "14137000": {
+        "area_gages2": 674.24,
+        "area_geospa_fabric": 676.44,
+        "forcing_header_area_km2": 683.464584,
+        "verified_polygon_area_km2": 676.4553083246795
+      }
+    }
+  },
+  "duplicate_and_redundant_descriptors": {
+    "abs_pearson_at_least_0_95": [],
+    "aridity_formula_max_absolute_deviation": 1.2434497875801753e-14,
+    "aridity_formula_verified_rows": 30,
+    "exact_duplicate_categorical_columns": [],
+    "exact_duplicate_numeric_columns": []
+  },
+  "eligibility_matrix": [
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "USGS gauging station identifier.",
+      "eligibility": "METADATA ONLY",
+      "method": "Preserve original eight digits and leading zeroes.",
+      "observation_dependency": "Station registry metadata",
+      "rainfall_runoff_relevance": "Join and grouping key.",
+      "reference_period": "HCDN-2009 selection. Exact station metadata snapshot unspecified",
+      "source_column": "gauge_id",
+      "source_tables": [
+        "name",
+        "topo",
+        "clim",
+        "hydro",
+        "vege",
+        "soil",
+        "geol"
+      ],
+      "unit": "8-character text",
+      "upstream_source": "USGS station identifier via Newman et al. (2015)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "First-level USGS hydrologic region code.",
+      "eligibility": "METADATA ONLY",
+      "method": "Lookup of the gauge's hydrologic region.",
+      "observation_dependency": "Administrative metadata",
+      "rainfall_runoff_relevance": "Spatial grouping and reporting.",
+      "reference_period": "HCDN-2009 selection. Exact metadata snapshot unspecified",
+      "source_column": "huc_02",
+      "source_tables": [
+        "name"
+      ],
+      "unit": "2-character code",
+      "upstream_source": "USGS station and hydrologic-unit metadata via Newman et al. (2015)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "Gauge name and state.",
+      "eligibility": "METADATA ONLY",
+      "method": "Station registry description.",
+      "observation_dependency": "Administrative metadata",
+      "rainfall_runoff_relevance": "Audit and identification.",
+      "reference_period": "HCDN-2009 selection. Exact metadata snapshot unspecified",
+      "source_column": "gauge_name",
+      "source_tables": [
+        "name"
+      ],
+      "unit": "text",
+      "upstream_source": "USGS station and hydrologic-unit metadata via Newman et al. (2015)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "Gauge latitude.",
+      "eligibility": "METADATA ONLY",
+      "method": "Use the USGS outlet coordinate.",
+      "observation_dependency": "Station location, no weather or discharge values",
+      "rainfall_runoff_relevance": "Geometry, location and regime diagnostics.",
+      "reference_period": "Station location snapshot. Exact date unspecified",
+      "source_column": "gauge_lat",
+      "source_tables": [
+        "topo"
+      ],
+      "unit": "decimal degrees north",
+      "upstream_source": "USGS station metadata in Newman et al. (2015). Coordinate datum not specified by the attribute release"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "Gauge longitude, negative west of Greenwich.",
+      "eligibility": "METADATA ONLY",
+      "method": "Use the USGS outlet coordinate.",
+      "observation_dependency": "Station location, no weather or discharge values",
+      "rainfall_runoff_relevance": "Geometry, location and regime diagnostics.",
+      "reference_period": "Station location snapshot. Exact date unspecified",
+      "source_column": "gauge_lon",
+      "source_tables": [
+        "topo"
+      ],
+      "unit": "decimal degrees east",
+      "upstream_source": "USGS station metadata in Newman et al. (2015). Coordinate datum not specified by the attribute release"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Slow-varying physical terrain metric with documented CAMELS unit and no outcome calibration. Historic DEM and spatial-support caveats remain.",
+      "definition": "Basin-mean elevation.",
+      "eligibility": "ELIGIBLE",
+      "method": "Spatial mean of elevations over the basin. Upstream DEM processing is unresolved.",
+      "observation_dependency": "Terrain and delineation, no weather or discharge values",
+      "rainfall_runoff_relevance": "Orographic forcing, temperature regime and snow storage.",
+      "reference_period": "Published terrain snapshot in Newman et al. (2015); DEM acquisition dates unspecified",
+      "source_column": "elev_mean",
+      "source_tables": [
+        "topo"
+      ],
+      "unit": "m above sea level",
+      "upstream_source": "USGS terrain data as distributed by Newman et al. (2015); DEM version, resolution, vertical datum and slope kernel unspecified"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Slow-varying physical terrain metric with documented CAMELS unit and no outcome calibration. Historic DEM and spatial-support caveats remain.",
+      "definition": "Basin-mean terrain gradient.",
+      "eligibility": "ELIGIBLE",
+      "method": "Spatial mean of terrain slope, reported as rise per kilometre. Upstream slope calculation is unresolved.",
+      "observation_dependency": "Terrain and delineation, no weather or discharge values",
+      "rainfall_runoff_relevance": "Travel time, runoff concentration and relief.",
+      "reference_period": "Published terrain snapshot in Newman et al. (2015); DEM acquisition dates unspecified",
+      "source_column": "slope_mean",
+      "source_tables": [
+        "topo"
+      ],
+      "unit": "m/km",
+      "upstream_source": "USGS terrain data as distributed by Newman et al. (2015); DEM version, resolution, vertical datum and slope kernel unspecified"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Area disagreement between the archived forcing support and accepted polygon requires gauge-level review before using either area definition.",
+      "definition": "GAGES-II upstream drainage-area estimate.",
+      "eligibility": "CONDITIONAL",
+      "method": "Inherited scalar GAGES-II area. Hold as a predictor pending source-support review of large area conflicts. Preserve the daily target definition.",
+      "observation_dependency": "Drainage delineation, no observed streamflow used in the area calculation",
+      "rainfall_runoff_relevance": "Catchment size, routing and spatial averaging.",
+      "reference_period": "2011 source release. Basin-specific delineation date unspecified",
+      "source_column": "area_gages2",
+      "source_tables": [
+        "topo"
+      ],
+      "unit": "km²",
+      "upstream_source": "USGS GAGES-II (Falcone, 2011) reported via Newman et al. (2015)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Area disagreement between the archived forcing support and accepted polygon requires gauge-level review before using either area definition.",
+      "definition": "Geospatial Fabric upstream drainage-area estimate.",
+      "eligibility": "CONDITIONAL",
+      "method": "Inherited area of the Fabric delineation. Compare with GAGES-II, forcing header and accepted footprint.",
+      "observation_dependency": "Drainage delineation, no observed streamflow used in the area calculation",
+      "rainfall_runoff_relevance": "Alternate size descriptor with different spatial support.",
+      "reference_period": "2014 source references. Basin-specific delineation date and exact revision unresolved",
+      "source_column": "area_geospa_fabric",
+      "source_tables": [
+        "topo"
+      ],
+      "unit": "km²",
+      "upstream_source": "Original USGS Geospatial Fabric lineage (Viger, 2014; Viger and Bock, 2014), via Newman et al. (2015)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Long-term mean of daily precipitation.",
+      "eligibility": "CONDITIONAL",
+      "method": "Arithmetic mean over the climate reference window.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Long-run water input and climate regime.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "p_mean",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "mm/day",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Signed joint descriptor of precipitation amplitude and timing relative to temperature.",
+      "eligibility": "CONDITIONAL",
+      "method": "Annual harmonics for precipitation and temperature, using Woods (2009) Eq. 14. Sign distinguishes warm- and cool-season rainfall.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Timing of input versus evaporative demand or snow storage.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "p_seasonality",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "dimensionless",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Fraction of precipitation received on sub-freezing days.",
+      "eligibility": "CONDITIONAL",
+      "method": "Divide precipitation on days with mean temperature below 0 °C by total precipitation. Rain–snow phase is inferred.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Storage as snow and delayed runoff through melt.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "frac_snow",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Annualized count of high-precipitation days.",
+      "eligibility": "CONDITIONAL",
+      "method": "Count days meeting at least five times the reference mean daily precipitation and annualize.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Frequency of wet forcing capable of producing rapid runoff.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "high_prec_freq",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "days/year",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Average length of high-precipitation episodes.",
+      "eligibility": "CONDITIONAL",
+      "method": "Mean run length of consecutive days meeting the high-precipitation criterion.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Duration of storm forcing and saturation buildup.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "high_prec_dur",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "days/event",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Modal season for high-precipitation days.",
+      "eligibility": "CONDITIONAL",
+      "method": "Assign high-precipitation days to meteorological seasons and report the most frequent. Release tie rule unverified.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Seasonal context for storm runoff.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "high_prec_timing",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "season label",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Annualized count of dry days.",
+      "eligibility": "CONDITIONAL",
+      "method": "Count days below 1 mm/day and annualize.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Dryness and antecedent soil-water deficits.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "low_prec_freq",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "days/year",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Average length of dry spells.",
+      "eligibility": "CONDITIONAL",
+      "method": "Mean run length of consecutive days below 1 mm/day.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Persistence of low inputs and soil drying.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "low_prec_dur",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "days/event",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Daymet reference period overlaps the study and shares the Daymet arm's precipitation lineage. Hold for temporal and source-fairness approval.",
+      "definition": "Modal season for dry days.",
+      "eligibility": "CONDITIONAL",
+      "method": "Assign days below 1 mm/day to seasons and report the most frequent. Release tie rule unverified.",
+      "observation_dependency": "Daymet precipitation. Temperature additionally enters snow and seasonal descriptors",
+      "rainfall_runoff_relevance": "Seasonal context for storage depletion.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "low_prec_timing",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "season label",
+      "upstream_source": "Newman et al. (2015) basin-averaged Daymet. Exact upstream forcing build unpinned"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Uses a basin coefficient fitted to observed streamflow or inherits that coefficient through PET.",
+      "definition": "Mean daily potential evapotranspiration.",
+      "eligibility": "EXCLUDED",
+      "method": "Average PET estimates from basin-calibrated Priestley–Taylor formulation.",
+      "observation_dependency": "Daymet meteorology and a basin PET coefficient optimized against observed discharge in Newman et al. (2015) §3.2.",
+      "rainfall_runoff_relevance": "Potential atmospheric demand. Calibration makes it inadmissible.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "pet_mean",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "mm/day",
+      "upstream_source": "Newman et al. (2015) Daymet and basin-calibrated Priestley–Taylor PET"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Uses a basin coefficient fitted to observed streamflow or inherits that coefficient through PET.",
+      "definition": "Long-term potential evapotranspiration divided by long-term precipitation.",
+      "eligibility": "EXCLUDED",
+      "method": "Divide calibrated pet_mean by p_mean.",
+      "observation_dependency": "Daymet meteorology and a basin PET coefficient optimized against observed discharge in Newman et al. (2015) §3.2.",
+      "rainfall_runoff_relevance": "Water versus energy limitation. Inherits the PET exclusion.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "aridity",
+      "source_tables": [
+        "clim"
+      ],
+      "unit": "dimensionless",
+      "upstream_source": "Newman et al. (2015) Daymet and basin-calibrated Priestley–Taylor PET"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Mean daily observed flow expressed as catchment depth.",
+      "eligibility": "EXCLUDED",
+      "method": "Average the area-normalized discharge series.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Overall observed water yield.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "q_mean",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "mm/day",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Mean discharge depth divided by mean precipitation.",
+      "eligibility": "EXCLUDED",
+      "method": "Divide long-term mean Q by long-term mean P.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed runoff efficiency.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "runoff_ratio",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "dimensionless",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Annual discharge response to precipitation anomalies.",
+      "eligibility": "EXCLUDED",
+      "method": "Apply the CAMELS modification of Sankarasubramanian et al. (2001), with a P/Q factor and reference means.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed sensitivity to interannual wetness.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "stream_elas",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "dimensionless",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Slope index for the central flow-duration curve.",
+      "eligibility": "EXCLUDED",
+      "method": "The official dictionary describes a slope between log-scale flow quantiles. Published third-party v2.0 reconstruction uses (Q66 − Q33)/(mean Q × 0.33). Source-file implementation was not verified locally.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed flow variability.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "slope_fdc",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "dimensionless index. Implementation convention unresolved",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Estimated mean baseflow divided by mean flow.",
+      "eligibility": "EXCLUDED",
+      "method": "Separate the hydrograph with the Ladson et al. (2013) digital filter and form a ratio of means.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed slow-flow contribution.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "baseflow_index",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "dimensionless",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Mean date when half a water year's discharge has passed.",
+      "eligibility": "EXCLUDED",
+      "method": "Find the first Oct 1-based date reaching half the cumulative annual discharge and average across years.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed runoff timing and snowmelt influence.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "hfd_mean",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "days from water-year start",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "A tail quantile of daily flow, labelled 5% in the dictionary.",
+      "eligibility": "EXCLUDED",
+      "method": "Quantile of area-normalized observed daily flow. File tail ordering is unverified.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed low- or high-flow regime depending on file convention.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "q5",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "mm/day",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "A tail quantile of daily flow, labelled 95% in the dictionary.",
+      "eligibility": "EXCLUDED",
+      "method": "Quantile of area-normalized observed daily flow. File tail ordering is unverified.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed flow tails. Do not use as the scoring threshold.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "q95",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "mm/day",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Annualized frequency of high observed flows.",
+      "eligibility": "EXCLUDED",
+      "method": "Count days above nine times the median daily discharge and annualize.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed propensity for high-flow events.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "high_q_freq",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "days/year",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Mean duration of high observed-flow runs.",
+      "eligibility": "EXCLUDED",
+      "method": "Average consecutive lengths above nine times the median flow.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed persistence of high flows.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "high_q_dur",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "days/event",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Annualized frequency of low observed flows.",
+      "eligibility": "EXCLUDED",
+      "method": "Count days below one fifth of mean daily discharge and annualize.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed propensity for low-flow conditions.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "low_q_freq",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "days/year",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Mean duration of low observed-flow runs.",
+      "eligibility": "EXCLUDED",
+      "method": "Average consecutive lengths below one fifth of mean flow.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed low-flow persistence.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "low_q_dur",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "days/event",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "This is a function of observed discharge, including outcomes that would be unavailable at a spatially held-out basin.",
+      "definition": "Frequency of zero observed flow.",
+      "eligibility": "EXCLUDED",
+      "method": "Divide zero-flow day counts by valid observations. Raw encoding is unverified.",
+      "observation_dependency": "Observed discharge. Runoff ratio and elasticity additionally use precipitation",
+      "rainfall_runoff_relevance": "Observed intermittency.",
+      "reference_period": "1989-10-01 to 2009-09-30 inclusive (water years 1990–2009)",
+      "source_column": "zero_q_freq",
+      "source_tables": [
+        "hydro"
+      ],
+      "unit": "% in the dictionary. Raw scale unverified",
+      "upstream_source": "Newman et al. (2015) USGS observed discharge and Daymet precipitation where required"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Share of catchment covered by forest.",
+      "eligibility": "CONDITIONAL",
+      "method": "Inherit the USGS forest-area fraction used by Newman et al.",
+      "observation_dependency": "Land-cover observations. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Interception, infiltration and canopy evaporative demand.",
+      "reference_period": "Source vintage unspecified. Do not assign the MODIS period",
+      "source_column": "frac_forest",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "USGS basin forest-cover estimate via Newman et al. (2015). Map and vintage unresolved"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Peak monthly climatological leaf area index.",
+      "eligibility": "CONDITIONAL",
+      "method": "Take the largest of twelve mean monthly basin LAIs.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Canopy interception and transpiration capacity.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "lai_max",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "m²/m²",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Seasonal LAI range.",
+      "eligibility": "CONDITIONAL",
+      "method": "Subtract the smallest monthly climatological LAI from the largest.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Seasonal change in interception and transpiration.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "lai_diff",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "m²/m²",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Peak monthly green vegetation fraction.",
+      "eligibility": "CONDITIONAL",
+      "method": "Take the largest of twelve mean monthly basin GVFs.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Maximum vegetated cover and bare-soil exposure.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "gvf_max",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Seasonal green vegetation fraction range.",
+      "eligibility": "CONDITIONAL",
+      "method": "Subtract the smallest monthly climatological GVF from the largest.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Seasonal changes in surface protection and evaporation.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "gvf_diff",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Fraction of the basin in its modal land-cover class.",
+      "eligibility": "CONDITIONAL",
+      "method": "Area-weight cells by overlap and report the dominant class's fraction.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Within-basin cover heterogeneity and representativeness.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "dom_land_cover_frac",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Dominant Noah-modified IGBP land-cover class.",
+      "eligibility": "CONDITIONAL",
+      "method": "Select the land-cover class with the greatest area-weighted share.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Broad differences in imperviousness, vegetation and infiltration.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "dom_land_cover",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "nominal category",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Depth at the 50% point of the inferred root distribution.",
+      "eligibility": "CONDITIONAL",
+      "method": "Apply Zeng's class-specific rooting profile before catchment aggregation.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Access to shallower root-zone water.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "root_depth_50",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "m",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Time-variable land-cover information with overlapping MODIS years or an unresolved legacy map vintage. No cached values for quality checks.",
+      "definition": "Depth at the 99% point of the inferred root distribution.",
+      "eligibility": "CONDITIONAL",
+      "method": "Apply Zeng's class-specific rooting profile before catchment aggregation.",
+      "observation_dependency": "Satellite cover or vegetation proxies. No streamflow dependence documented",
+      "rainfall_runoff_relevance": "Approximate total depth accessible to roots.",
+      "reference_period": "2002–2014 reference for MODIS attributes. Exact collection and class-map snapshot unresolved",
+      "source_column": "root_depth_99",
+      "source_tables": [
+        "vege"
+      ],
+      "unit": "m",
+      "upstream_source": "MODIS 1 km products in Addor et al. (2017); Noah-modified IGBP classes and Zeng (2001) for cover and roots"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion. Also review the independent upstream climate covariates in the 2016 product.",
+      "definition": "Estimated depth to bedrock, capped at 50 m.",
+      "eligibility": "CONDITIONAL",
+      "method": "Aggregate gridded regolith/soil/sediment depths with product ceiling.",
+      "observation_dependency": "Model-derived physiography with topography, climate and geology inputs. No CAMELS discharge or calibrated CAMELS PET dependence documented",
+      "rainfall_runoff_relevance": "Potential subsurface storage volume.",
+      "reference_period": "2016 publication. Upstream maps and climate histories have mixed vintages",
+      "source_column": "soil_depth_pelletier",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "m",
+      "upstream_source": "Pelletier et al. (2016), global gridded soil, intact regolith and sediment thickness"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Characterized soil depth to the 1.5 m analysis ceiling.",
+      "eligibility": "CONDITIONAL",
+      "method": "Aggregate usable thickness after excluding water and bedrock per Addor et al.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Soil storage and depth to restrictive layers.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "soil_depth_statsgo",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "m",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Volumetric saturated water content.",
+      "eligibility": "CONDITIONAL",
+      "method": "Use Cosby texture regression with organic default 0.9, then weighted-average eligible layers and mapped areas.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Potential liquid-water storage and saturation response.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "soil_porosity",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "m³/m³",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Saturated hydraulic conductivity.",
+      "eligibility": "CONDITIONAL",
+      "method": "Use Cosby texture regression with organic default 36 cm/hour, then weighted-average eligible layers and areas.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Potential infiltration and drainage under saturated conditions.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "soil_conductivity",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "cm/hour",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Estimated maximum depth of water held in the soil column.",
+      "eligibility": "CONDITIONAL",
+      "method": "Integrate eligible-layer porosity over contributing thickness.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Integrated soil storage capacity. Overlaps depth and porosity.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "max_water_content",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "m water equivalent",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Sand share of fine-earth material below 2 mm.",
+      "eligibility": "CONDITIONAL",
+      "method": "Aggregate eligible mineral textures. Omit water, organic, bedrock and other masks.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Soil hydraulic behavior and permeability.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "sand_frac",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "% in dictionary. Raw scale unverified",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Silt share of fine-earth material below 2 mm.",
+      "eligibility": "CONDITIONAL",
+      "method": "Aggregate the same eligible mineral texture layers.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Soil water retention and surface response.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "silt_frac",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "% in dictionary. Raw scale unverified",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Physical descriptor candidate for a separate review. Cached values, raw units and upstream vintage require verification before inclusion.",
+      "definition": "Clay share of fine-earth material below 2 mm.",
+      "eligibility": "CONDITIONAL",
+      "method": "Aggregate the same eligible mineral texture layers.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Retention and lower conductivity in many mineral soils.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "clay_frac",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "% in dictionary. Raw scale unverified",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "Share of soil-profile support marked water.",
+      "eligibility": "METADATA ONLY",
+      "method": "Aggregate STATSGO class 14 over the source layer/area support.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Input coverage diagnostic and surface-water context.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "water_frac",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "% in dictionary. Raw scale unverified",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "Share of soil-profile support marked organic.",
+      "eligibility": "METADATA ONLY",
+      "method": "Aggregate STATSGO class 13 over the source layer/area support.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Input coverage and use of organic hydraulic defaults.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "organic_frac",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "% in dictionary. Raw scale unverified",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Use for keying, stratification, location or quality diagnostics outside the predictor matrix.",
+      "definition": "Share of soil-profile support labelled other.",
+      "eligibility": "METADATA ONLY",
+      "method": "Aggregate STATSGO class 16 over the source layer/area support.",
+      "observation_dependency": "Survey and texture regressions, no daily weather, discharge or basin runoff calibration documented",
+      "rainfall_runoff_relevance": "Poorly characterized soil-support diagnostic.",
+      "reference_period": "Legacy mapped soil inventory; Miller and White 1998 release. Exact survey dates mixed or unspecified",
+      "source_column": "other_frac",
+      "source_tables": [
+        "soil"
+      ],
+      "unit": "% in dictionary. Raw scale unverified",
+      "upstream_source": "STATSGO processed by Miller and White (1998); Cosby et al. (1984) and Lawrence and Slater (2008) where noted"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Most extensive mapped lithology.",
+      "eligibility": "CONDITIONAL",
+      "method": "Rank GLiM classes by area intersecting the basin.",
+      "observation_dependency": "Mapped lithology, no daily weather or streamflow dependence documented",
+      "rainfall_runoff_relevance": "Broad subsurface storage and transmission properties.",
+      "reference_period": "2012 published compilation of heterogeneous geologic-map vintages",
+      "source_column": "geol_1st_class",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "nominal category",
+      "upstream_source": "GLiM lithology map, Hartmann and Moosdorf (2012)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Coverage of the most extensive mapped lithology.",
+      "eligibility": "CONDITIONAL",
+      "method": "Divide its intersected area by catchment area.",
+      "observation_dependency": "Mapped lithology, no daily weather or streamflow dependence documented",
+      "rainfall_runoff_relevance": "Representation of the dominant lithology.",
+      "reference_period": "2012 published compilation of heterogeneous geologic-map vintages",
+      "source_column": "glim_1st_class_frac",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "GLiM lithology map, Hartmann and Moosdorf (2012)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Second most extensive mapped lithology.",
+      "eligibility": "CONDITIONAL",
+      "method": "Identify the runner-up GLiM class by intersected area.",
+      "observation_dependency": "Mapped lithology, no daily weather or streamflow dependence documented",
+      "rainfall_runoff_relevance": "Potential secondary control on subsurface pathways.",
+      "reference_period": "2012 published compilation of heterogeneous geologic-map vintages",
+      "source_column": "geol_2nd_class",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "nominal category",
+      "upstream_source": "GLiM lithology map, Hartmann and Moosdorf (2012)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Coverage of the second most extensive lithology.",
+      "eligibility": "CONDITIONAL",
+      "method": "Divide its intersected area by catchment area.",
+      "observation_dependency": "Mapped lithology, no daily weather or streamflow dependence documented",
+      "rainfall_runoff_relevance": "Basin lithological heterogeneity.",
+      "reference_period": "2012 published compilation of heterogeneous geologic-map vintages",
+      "source_column": "glim_2nd_class_frac",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "GLiM lithology map, Hartmann and Moosdorf (2012)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Mapped share of carbonate sedimentary rocks.",
+      "eligibility": "CONDITIONAL",
+      "method": "Sum intersected area of the GLiM carbonate category and divide by basin area.",
+      "observation_dependency": "Mapped lithology, no daily weather or streamflow dependence documented",
+      "rainfall_runoff_relevance": "Potential karst and preferential subsurface flow.",
+      "reference_period": "2012 published compilation of heterogeneous geologic-map vintages",
+      "source_column": "carbonate_rocks_frac",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "fraction (0–1)",
+      "upstream_source": "GLiM lithology map, Hartmann and Moosdorf (2012)"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Estimated subsurface volumetric porosity.",
+      "eligibility": "CONDITIONAL",
+      "method": "Area-weight the arithmetic mean of polygon-level porosity.",
+      "observation_dependency": "Lithology-assigned hydrogeological properties. No CAMELS discharge dependence documented",
+      "rainfall_runoff_relevance": "Subsurface water storage.",
+      "reference_period": "2014 published compilation. Inputs of mixed vintages",
+      "source_column": "geol_porostiy",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "m³/m³",
+      "upstream_source": "GLHYMPS (Gleeson et al., 2014), derived using GLiM polygons"
+    },
+    {
+      "attribute_release": "CAMELS-US attributes v2.0 (10.5065/D6G73C3Q)",
+      "decision_basis": "Potentially stable physical descriptor. The release body is unavailable locally and exact code/scale, missingness and basin support need verification.",
+      "definition": "Estimated permeability of geological material beneath soil.",
+      "eligibility": "CONDITIONAL",
+      "method": "Area-weight the geometric mean of polygon-level permeability and express on log10 scale.",
+      "observation_dependency": "Lithology-assigned hydrogeological properties. No CAMELS discharge dependence documented",
+      "rainfall_runoff_relevance": "Subsurface transmission and potential baseflow storage pathways.",
+      "reference_period": "2014 published compilation. Inputs of mixed vintages",
+      "source_column": "geol_permeability",
+      "source_tables": [
+        "geol"
+      ],
+      "unit": "log10(permeability in m²)",
+      "upstream_source": "GLHYMPS (Gleeson et al., 2014), derived using GLiM polygons"
+    }
+  ],
+  "external_data_bytes": 0,
+  "feature_sets": {
+    "conditional_gages_ii_area_sensitivity": [
+      "elev_mean",
+      "slope_mean",
+      "area_gages2"
+    ],
+    "conditional_geospatial_fabric_area_sensitivity": [
+      "elev_mean",
+      "slope_mean",
+      "area_geospa_fabric"
+    ],
+    "proposed_no_statics_sensitivity": [],
+    "proposed_primary": [
+      "elev_mean",
+      "slope_mean"
+    ]
+  },
+  "gate_A": "CONDITIONAL PASS",
+  "gate_B": "PENDING",
+  "legacy_v1_2_metadata": {
+    "archive_readme": "data/raw/camels/basin_dataset_public_v1p2/readme_FIRST.txt",
+    "fold_into_v2_inventory": false,
+    "tables": [
+      {
+        "header": [
+          "HUC_02",
+          "GAGE_ID",
+          "GAGE_NAME",
+          "LAT",
+          "LONG",
+          "DRAINAGE AREA (KM^2)"
+        ],
+        "member": "gauge_information.txt",
+        "scope": "Local header only; serving metadata not used as predictors",
+        "source": "USGS station metadata, distributed in CAMELS v1.2"
+      },
+      {
+        "header": [
+          "BASIN_HUC",
+          "BASIN_ID",
+          "Size(km2)",
+          "Elevation(m)",
+          "Slope(m_km-1)",
+          "Frac_Forest(percent)"
+        ],
+        "member": "basin_physical_characteristics.txt",
+        "scope": "Local header only; source-definition lineage checked through the v2.0 dictionary",
+        "source": "Newman et al. (2015), distributed in CAMELS v1.2"
+      },
+      {
+        "members": [
+          "basin_annual_hydrometeorology_characteristics_daymet.txt",
+          "basin_annual_hydrometeorology_characteristics_nldas.txt",
+          "basin_annual_hydrometeorology_characteristics_maurer.txt"
+        ],
+        "scope": "Cached ZIP directory only. Annual hydrometeorology summaries contain retrospective information and are outside the approved static attribute inventory."
+      }
+    ]
+  },
+  "outputs": {
+    "outputs/tables/stage_03_static_predictors_discharge_coverage.csv": {
+      "bytes": 2493,
+      "sha256": "71fc7ecbcf655a73168ad8a05882537e895528efb4318800cee7bdf50ccb5eac"
+    },
+    "outputs/tables/stage_03_static_predictors_eligible_periods.csv": {
+      "bytes": 1887,
+      "sha256": "df007eed19b8597b9ff182ecd40d1ed94bea2e451a9e8674de6bf2ba5e9cfa73"
+    },
+    "outputs/tables/stage_03_static_predictors_inventory.csv": {
+      "bytes": 42370,
+      "sha256": "2c7ca938ab083706578913bc15298e07224f80b4651dd41950e448063481ed0c"
+    },
+    "outputs/tables/stage_03_static_predictors_missing_targets.csv": {
+      "bytes": 136286,
+      "sha256": "ab5292351b8f4bfea6aadd0e08a2b24badbb7eab3f7c39631260602e43e5b9ea"
+    }
+  },
+  "real_attribute_join_executed": false,
+  "references": {
+    "attributes": "https://doi.org/10.5065/D6G73C3Q",
+    "dictionary": "https://gdex.ucar.edu/dataset/camels/file/camels_attributes_v2.0.pdf",
+    "fdc_release_reconstruction_secondary": "https://pypi.org/project/camels-attrs/",
+    "forcings": "https://doi.org/10.5194/hess-19-209-2015",
+    "forcings_calibration": "https://hess.copernicus.org/articles/19/209/2015/hess-19-209-2015.pdf#page=6",
+    "gages_ii": "https://www.usgs.gov/publications/gages-ii-geospatial-attributes-gages-evaluating-streamflow",
+    "methods": "https://doi.org/10.5194/hess-21-5293-2017",
+    "pelletier": "https://doi.org/10.1002/2015MS000526",
+    "release": "https://zenodo.org/records/15529996",
+    "schema_crosscheck": "https://iheadwater.github.io/iHeadwater_hackweek_tutorials/chp8_lstm_camels/chp8.1_run_in_jupyter.html"
+  },
+  "status": "complete_pending_master_chat_approval",
+  "tables": {
+    "clim": {
+      "bytes": 100673,
+      "data_columns_documented": 12,
+      "data_status": "cached",
+      "expected_release_columns": [
+        "gauge_id",
+        "p_mean",
+        "p_seasonality",
+        "frac_snow",
+        "high_prec_freq",
+        "high_prec_dur",
+        "high_prec_timing",
+        "low_prec_freq",
+        "low_prec_dur",
+        "low_prec_timing",
+        "pet_mean",
+        "aridity"
+      ],
+      "header": [
+        "gauge_id",
+        "p_mean",
+        "pet_mean",
+        "p_seasonality",
+        "frac_snow",
+        "aridity",
+        "high_prec_freq",
+        "high_prec_dur",
+        "high_prec_timing",
+        "low_prec_freq",
+        "low_prec_dur",
+        "low_prec_timing"
+      ],
+      "matched_development_keys": 30,
+      "md5": "67f22592f3fb72c57df81358ce68458b",
+      "path": "data/raw/camels/camels_attributes_v2.0/camels_clim.txt",
+      "receipt_sha256": "42beb83488ee0c0fdbe2a7918b09d0fdbab852848e017bcdf6d5cc234e5c3e57",
+      "release": "CAMELS attributes v2.0",
+      "sha256": "6a3a80256afbaea13f59f279c174d3c010156b826ffb53a4cfb5508814404f5f",
+      "source_doi": "10.5065/D6G73C3Q",
+      "source_record": 15529996,
+      "source_rows": 671,
+      "unique_source_ids": 671
+    },
+    "geol": {
+      "data_columns_documented": 8,
+      "data_status": "release_documentation_only",
+      "expected_release_columns": [
+        "gauge_id",
+        "geol_1st_class",
+        "glim_1st_class_frac",
+        "geol_2nd_class",
+        "glim_2nd_class_frac",
+        "carbonate_rocks_frac",
+        "geol_porostiy",
+        "geol_permeability"
+      ],
+      "md5": "f5ce5de53eb1ea2532cda7e3b4813993"
+    },
+    "hydro": {
+      "data_columns_documented": 14,
+      "data_status": "release_documentation_only",
+      "expected_release_columns": [
+        "gauge_id",
+        "q_mean",
+        "runoff_ratio",
+        "stream_elas",
+        "slope_fdc",
+        "baseflow_index",
+        "hfd_mean",
+        "q5",
+        "q95",
+        "high_q_freq",
+        "high_q_dur",
+        "low_q_freq",
+        "low_q_dur",
+        "zero_q_freq"
+      ],
+      "md5": "55ebdeb36c42ee7acdb998229c3edb3a"
+    },
+    "name": {
+      "data_columns_documented": 3,
+      "data_status": "release_documentation_only",
+      "expected_release_columns": [
+        "gauge_id",
+        "huc_02",
+        "gauge_name"
+      ],
+      "md5": "c96491b32c4df55a31bead7ceca7d64b"
+    },
+    "soil": {
+      "data_columns_documented": 12,
+      "data_status": "release_documentation_only",
+      "expected_release_columns": [
+        "gauge_id",
+        "soil_depth_pelletier",
+        "soil_depth_statsgo",
+        "soil_porosity",
+        "soil_conductivity",
+        "max_water_content",
+        "sand_frac",
+        "silt_frac",
+        "clay_frac",
+        "water_frac",
+        "organic_frac",
+        "other_frac"
+      ],
+      "md5": "8edb46a363a20b466a4b7105ba633767"
+    },
+    "topo": {
+      "bytes": 38677,
+      "data_columns_documented": 7,
+      "data_status": "cached",
+      "expected_release_columns": [
+        "gauge_id",
+        "gauge_lat",
+        "gauge_lon",
+        "elev_mean",
+        "slope_mean",
+        "area_gages2",
+        "area_geospa_fabric"
+      ],
+      "header": [
+        "gauge_id",
+        "gauge_lat",
+        "gauge_lon",
+        "elev_mean",
+        "slope_mean",
+        "area_gages2",
+        "area_geospa_fabric"
+      ],
+      "matched_development_keys": 30,
+      "md5": "0f6267838c40b1507b64582433bc0b8e",
+      "path": "data/raw/camels/camels_attributes_v2.0/camels_topo.txt",
+      "receipt_sha256": "fa5e91e70f532172f3611abda423b42ac59a702bc7e2ea3f3fe3247afe713239",
+      "release": "CAMELS attributes v2.0",
+      "sha256": "b64ca9923bcaccf21dde33137903797919e8d6732edd7849f8534e0ddcbec8e8",
+      "source_doi": "10.5065/D6G73C3Q",
+      "source_record": 15529996,
+      "source_rows": 671,
+      "unique_source_ids": 671
+    },
+    "vege": {
+      "data_columns_documented": 10,
+      "data_status": "release_documentation_only",
+      "expected_release_columns": [
+        "gauge_id",
+        "frac_forest",
+        "lai_max",
+        "lai_diff",
+        "gvf_max",
+        "gvf_diff",
+        "dom_land_cover_frac",
+        "dom_land_cover",
+        "root_depth_50",
+        "root_depth_99"
+      ],
+      "md5": "f40e843defc1e654a800be9fe5fd5090"
+    }
+  },
+  "temporal_and_fairness": {
+    "camels_climate_overlap_days": 3926,
+    "camels_climate_reference_period": [
+      "1989-10-01",
+      "2009-09-30"
+    ],
+    "daymet_climate_primary": false,
+    "development_period": [
+      "1999-01-01",
+      "2014-12-31"
+    ],
+    "modis_reference_years": [
+      2002,
+      2014
+    ],
+    "primary_requires_identical_static_fields_and_values": true,
+    "spatial_support_requires_review_gauges": [
+      "10166430",
+      "05057200",
+      "14137000"
+    ],
+    "temporal_cutoff": "pending Master Chat; freeze before scoring"
+  },
+  "verified_input_sha256": {
+    "accepted_expansion_qc": "6d7b62f34bdef6f6895a75d6819585219be250839aa9d01400170f61c7bd55b7",
+    "data/processed/stage_03_development_1999_2014.csv": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056",
+    "development_manifest": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f",
+    "outputs/tables/stage_03_development_1999_2014_spatial.json": "8dd89cf219c56a294dfb112d2b1995f2bbe33517ed5f2858db904ed239ab1be2",
+    "static_audit_config": "756c261e082e5dddf946e6396ebe759608cb90808f0e3ca4417963fd1e520e3b"
+  }
+}

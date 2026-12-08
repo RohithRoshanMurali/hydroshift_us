@@ -1,0 +1,56 @@
+{
+  "geometry_config_sha256": "840c2284f57d3a1955ee8d10d9ac9a7d0ac5201535ad13c1b7835002858d0d3f",
+  "protocol_sha256": "258195400659c227e391cc50e789631dcf88466d86a798995f990c535d46f658",
+  "original_geometries_sha256": "768681294a0bef9be5a8a79e45d4c50bea9d2d25825b30c9e143b069bc02ee53",
+  "five_pilot_footprints_sha256": "b089944b31183c7d772b71f68af55c8e790b747cb3c6f00aba9c1bc6ffecec3e",
+  "native_audit_sha256": "5fed62685ead0f993cb1c7b16dd4ac81fe994446e5ebe129017510c318c068cf",
+  "screen_manifest_checksums": {
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f",
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8",
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204",
+    "outputs/tables/stage_03_catchment_screen_representation.json": "64339c11cb5a2a8d2dbacd9ded575d3e01b1ef708e1a335763ee7da78d7edb40",
+    "outputs/tables/stage_03_catchment_screen_grid_coverage.json": "640c91da3ca2d503dd045f5ee49fec1dcb00e4ffd56a7599c0fd3041db72979c",
+    "outputs/tables/stage_03_catchment_screen_acquisition.json": "04e13e92f7a9b779faadfb4c623edfffbcc1d9f3ac506e2ac5bd6b2bbf086399",
+    "outputs/tables/stage_03_catchment_screen_trial_proposal.json": "0a02b74a35ecd06d818cb5032f387f6c47eda760d1719b98c261875dbae59cc3",
+    "outputs/tables/stage_03_catchment_screen_candidates.csv": "a9bab3d012529e336fbae17487fb3066b554b2c0d1da7fa09aec7ef929180e1b"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "shapely": "2.2.0",
+    "geos": "3.14.1",
+    "geopandas": "1.2.1",
+    "pyproj": "3.8.0",
+    "proj": "9.8.1"
+  },
+  "numerical_thresholds": {
+    "protocol": "HydroShift-US Stage 03 native geometry validation",
+    "source_crs": "EPSG:4269",
+    "area_crs": "EPSG:5070",
+    "native_failure_count": 163,
+    "valid_held_count": 18,
+    "relative_area_reference_max": 0.02,
+    "reference_iou_min": 0.98,
+    "same_reach_outlet_distance_m_max": 100,
+    "grid_coverage_absolute_error_max": 0.001,
+    "grid_weight_sum_absolute_error_max": 1e-09,
+    "grid_weight_reference_tv_max": 0.02,
+    "between_method_iou_min": 0.99,
+    "between_method_weight_tv_max": 0.02,
+    "material_overlap_min": 0.05,
+    "geometric_nesting_min": 0.95,
+    "rank_decimals": 12,
+    "rank_ascending": [
+      "one_minus_iou_to_proxy",
+      "grid_weight_tv_to_proxy",
+      "one_minus_iou_to_reference",
+      "grid_weight_tv_to_reference",
+      "stable_method_order"
+    ],
+    "stable_method_order": [
+      "linework",
+      "structure"
+    ],
+    "diagnostic_method": "buffer_zero",
+    "rank_without_reference_is_diagnostic_only": true
+  }
+}

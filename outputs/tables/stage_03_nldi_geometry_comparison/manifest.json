@@ -1,0 +1,1676 @@
+[
+  {
+    "gauge_id": "01013500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01013500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01013500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "01022500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01022500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01022500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "01030500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01030500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01030500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "01031500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01031500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01031500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "01162500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01162500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01162500",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "01411300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01411300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01411300",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "01423000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01423000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01423000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "01434025",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01434025/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01434025",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "01435000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01435000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01434025",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "01451800",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01451800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01451800",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "01487000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01487000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01487000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "01542810",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01542810/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_01542810",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "01543000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01543000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_01542810",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "01543500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01543500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_01542810",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "01548500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01548500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01548500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "01549500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01549500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01549500",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "01666500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01666500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_01666500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "01667500",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01667500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01666500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "01669520",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-01669520/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_01669520",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02015700",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02015700/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_02015700",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02016000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02016000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_02015700",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "02017500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02017500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_02017500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02018000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02018000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_02017500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "02046000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02046000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_02046000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02053200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02053200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_02053200",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "02053800",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02053800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_02053800",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02069700",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02069700/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02069700",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02077200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02077200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02077200",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02092500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02092500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_02092500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02231000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02231000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02231000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "02231342",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02231342/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02231342",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02245500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02245500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02245500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02296500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02296500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02296500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "02297155",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02297155/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02297155",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "02297310",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02297310/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02297155",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "02298123",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02298123/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02298123",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "02299950",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02299950/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02299950",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02312200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02312200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02312200",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "02479300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02479300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02479300",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "02479560",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02479560/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02479560",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "02481510",
+    "cohort": "development_control",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-02481510/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_02481510",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03015500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03015500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03015500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03021350",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03021350/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03021350",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "03049000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03049000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03049000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "03049800",
+    "cohort": "development_control",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03049800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03049800",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "03066000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03066000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03066000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "03069500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03069500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03066000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "03070500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03070500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03070500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03170000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03170000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03170000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03237500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03237500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03237500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "03281100",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03281100/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03281100",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "03281500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03281500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03281100",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "03338780",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03338780/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03338780",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03364500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03364500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03364500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "03366500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03366500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03366500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03368000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03368000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_03368000",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "03574500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03574500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_03574500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "03604000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-03604000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_south",
+    "group_id": "camels_03604000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "04040500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04040500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04040500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "04043050",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04043050/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04043050",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "04045500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04045500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04045500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "04056500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04056500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04056500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "04059500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04059500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04059500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "04115265",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04115265/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04115265",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "04122200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04122200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04122200",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "04124000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04124000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04124000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "04127918",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04127918/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04127918",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "04161580",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04161580/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04161580",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "04196800",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04196800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_04196800",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "04221000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-04221000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "atlantic_east",
+    "group_id": "camels_04221000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "05056000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05056000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05056000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05057000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05057000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05056000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05062500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05062500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05062500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05087500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05087500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05087500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "05123400",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05123400/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05123400",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05129115",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05129115/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05129115",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05131500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05131500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05131500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05362000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05362000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05362000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05487980",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05487980/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05487980",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "05489000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05489000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05489000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "05501000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05501000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05501000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "05503800",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05503800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05503800",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "05507600",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05507600/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05507600",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "05514500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05514500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05514500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05525500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05525500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_east_north",
+    "group_id": "camels_05525500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05584500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05584500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05584500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "05585000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05585000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_05584500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06339100",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06339100/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_06339100",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "06339500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06339500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_06339100",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06350000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06350000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_06350000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06352000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06352000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_06350000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06353000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06353000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06350000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06354000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06354000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06350000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06360500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06360500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06360500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06440200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06440200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06440200",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "06441500",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06441500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06440200",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06447000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06447000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06447000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06447500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06447500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06447000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "06450500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06450500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06447000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06452000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06452000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06447000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06453600",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06453600/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06453600",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06464500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06464500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06464500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06468170",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06468170/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06468170",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06468250",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06468250/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06468170",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06477500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06477500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06477500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06479215",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06479215/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06479215",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "06479438",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06479438/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06479215",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "06623800",
+    "cohort": "development_control",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06623800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_06623800",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "06784000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06784000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06784000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06888500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06888500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06888500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "06906800",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06906800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06906800",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06919500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06919500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06919500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "06921200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06921200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06921200",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "06934000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-06934000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_06934000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07057500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07057500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07057500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07066000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07066000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07066000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07067000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07067000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07066000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07068000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07068000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07066000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07071500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07071500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07071500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07148400",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07148400/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07148400",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07184000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07184000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07184000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "07196900",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07196900/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07196900",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "07197000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07197000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07196900",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "07226500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07226500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_07226500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07261000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07261000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07261000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "07291000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07291000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07291000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "07292500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07292500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07291000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07299670",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07299670/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07299670",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "07301410",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07301410/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07301410",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "07301500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07301500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07301410",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "07315200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07315200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07315200",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "07362100",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-07362100/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_07362100",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "08013000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08013000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08013000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08023080",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08023080/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08023080",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "08066300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08066300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "humid_lowland",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08066300",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "08079600",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08079600/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08079600",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08086212",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08086212/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08086212",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08086290",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08086290/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08086290",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "08155200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08155200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08155200",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "08164000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08164000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08164000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08164300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08164300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08164300",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "08171300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08171300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08171300",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08175000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08175000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08175000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08176900",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08176900/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08176900",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "08178880",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08178880/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08178880",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "08189500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08189500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08189500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "08194200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-08194200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "central_plains",
+    "group_id": "camels_08194200",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "09430500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09430500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09430500",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "09447800",
+    "cohort": "development_control",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09447800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09447800",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "09484600",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09484600/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09484600",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "09492400",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09492400/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09492400",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "09494000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09494000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09492400",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "09505800",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09505800/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09505800",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "09513780",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-09513780/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_south",
+    "group_id": "camels_09513780",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "10172700",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-10172700/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_10172700",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "10242000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-10242000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_10242000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "10249300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-10249300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_10249300",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "10310500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-10310500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_10310500",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "10336740",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-10336740/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_10336740",
+    "drainage_area_band": "under_100"
+  },
+  {
+    "gauge_id": "10396000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-10396000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_10396000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "11151300",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11151300/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11151300",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "11176400",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11176400/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11176400",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "11253310",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11253310/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11253310",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "11264500",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11264500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_11264500",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "11266500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11266500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_11264500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "11274500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11274500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11274500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "11274630",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11274630/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "semi_arid",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11274630",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "11383500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11383500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11383500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "11482500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-11482500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_11482500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "12010000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-12010000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_12010000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "12043000",
+    "cohort": "development_control",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-12043000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_12043000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "12167000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-12167000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_12167000",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "13161500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-13161500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_13161500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "13310700",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-13310700/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_13310700",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "13331500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-13331500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_13331500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "13337000",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-13337000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_13337000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "13338500",
+    "cohort": "held_valid",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-13338500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_13337000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "13340000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-13340000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "snow_dominated_mountain",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_13337000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "14020000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14020000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "intermountain_north",
+    "group_id": "camels_14020000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "14096850",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14096850/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "continental_or_mixed",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14096850",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "14154500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14154500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14154500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "14185000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14185000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14185000",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "14236200",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14236200/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14236200",
+    "drainage_area_band": "100_to_499"
+  },
+  {
+    "gauge_id": "14301000",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14301000/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14301000",
+    "drainage_area_band": "1000_and_over"
+  },
+  {
+    "gauge_id": "14305500",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14305500/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14305500",
+    "drainage_area_band": "500_to_999"
+  },
+  {
+    "gauge_id": "14316700",
+    "cohort": "invalid_native",
+    "url": "https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-14316700/basin?f=json&simplified=false&splitCatchment=true",
+    "stratum": "wet_maritime",
+    "geographic_zone": "pacific_west",
+    "group_id": "camels_14316700",
+    "drainage_area_band": "500_to_999"
+  }
+]

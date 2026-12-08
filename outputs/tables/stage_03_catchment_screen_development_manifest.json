@@ -1,0 +1,230 @@
+{
+  "seed": 20261208,
+  "rank_fields": [
+    "area_geospa_fabric",
+    "elev_mean",
+    "p_mean",
+    "frac_snow",
+    "p_seasonality",
+    "low_prec_freq",
+    "gauge_lat",
+    "gauge_lon"
+  ],
+  "target_per_stratum": 6,
+  "protected_group_minima": {
+    "wet_maritime": 6,
+    "snow_dominated_mountain": 6,
+    "semi_arid": 6,
+    "humid_lowland": 6,
+    "continental_or_mixed": 6
+  },
+  "proposed": [
+    {
+      "gauge_id": "02481510",
+      "stratum": "humid_lowland",
+      "reason": "existing_development_gauge",
+      "group_id": "camels_02481510"
+    },
+    {
+      "gauge_id": "03049800",
+      "stratum": "continental_or_mixed",
+      "reason": "existing_development_gauge",
+      "group_id": "camels_03049800"
+    },
+    {
+      "gauge_id": "06623800",
+      "stratum": "snow_dominated_mountain",
+      "reason": "existing_development_gauge",
+      "group_id": "camels_06623800"
+    },
+    {
+      "gauge_id": "09447800",
+      "stratum": "semi_arid",
+      "reason": "existing_development_gauge",
+      "group_id": "camels_09447800"
+    },
+    {
+      "gauge_id": "12043000",
+      "stratum": "wet_maritime",
+      "reason": "existing_development_gauge",
+      "group_id": "camels_12043000"
+    },
+    {
+      "gauge_id": "11528700",
+      "stratum": "wet_maritime",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_11528700",
+      "nearest_selected_squared_rank_distance": 1.0532947204277123
+    },
+    {
+      "gauge_id": "08271000",
+      "stratum": "snow_dominated_mountain",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_08271000",
+      "nearest_selected_squared_rank_distance": 0.9268456226331031
+    },
+    {
+      "gauge_id": "11180500",
+      "stratum": "semi_arid",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_11180500",
+      "nearest_selected_squared_rank_distance": 1.5573741367787926
+    },
+    {
+      "gauge_id": "03237280",
+      "stratum": "humid_lowland",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_03237280",
+      "nearest_selected_squared_rank_distance": 0.8670082423702383
+    },
+    {
+      "gauge_id": "11473900",
+      "stratum": "continental_or_mixed",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_11473900",
+      "nearest_selected_squared_rank_distance": 2.3299064379594565
+    },
+    {
+      "gauge_id": "11476600",
+      "stratum": "wet_maritime",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_11476600",
+      "nearest_selected_squared_rank_distance": 0.7068350412118511
+    },
+    {
+      "gauge_id": "12189500",
+      "stratum": "snow_dominated_mountain",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_12186000",
+      "nearest_selected_squared_rank_distance": 0.906224103363778
+    },
+    {
+      "gauge_id": "06154410",
+      "stratum": "semi_arid",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_06154410",
+      "nearest_selected_squared_rank_distance": 1.4259746045889954
+    },
+    {
+      "gauge_id": "02300700",
+      "stratum": "humid_lowland",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_02300700",
+      "nearest_selected_squared_rank_distance": 0.7178976386723102
+    },
+    {
+      "gauge_id": "08198500",
+      "stratum": "continental_or_mixed",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_08198500",
+      "nearest_selected_squared_rank_distance": 1.8297683225662733
+    },
+    {
+      "gauge_id": "12147600",
+      "stratum": "wet_maritime",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_12147600",
+      "nearest_selected_squared_rank_distance": 0.5499264869681445
+    },
+    {
+      "gauge_id": "11237500",
+      "stratum": "snow_dominated_mountain",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_11237500",
+      "nearest_selected_squared_rank_distance": 0.6407150813098684
+    },
+    {
+      "gauge_id": "05057200",
+      "stratum": "semi_arid",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_05057200",
+      "nearest_selected_squared_rank_distance": 0.7749676988193362
+    },
+    {
+      "gauge_id": "02465493",
+      "stratum": "humid_lowland",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_02465493",
+      "nearest_selected_squared_rank_distance": 0.3778124303853865
+    },
+    {
+      "gauge_id": "12114500",
+      "stratum": "continental_or_mixed",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_12114500",
+      "nearest_selected_squared_rank_distance": 1.3511182891512585
+    },
+    {
+      "gauge_id": "12073500",
+      "stratum": "wet_maritime",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_12073500",
+      "nearest_selected_squared_rank_distance": 0.4622276676319894
+    },
+    {
+      "gauge_id": "12178100",
+      "stratum": "snow_dominated_mountain",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_12178100",
+      "nearest_selected_squared_rank_distance": 0.5688839385163733
+    },
+    {
+      "gauge_id": "10258000",
+      "stratum": "semi_arid",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_10258000",
+      "nearest_selected_squared_rank_distance": 0.7003386054800623
+    },
+    {
+      "gauge_id": "02108000",
+      "stratum": "humid_lowland",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_02108000",
+      "nearest_selected_squared_rank_distance": 0.338536422365783
+    },
+    {
+      "gauge_id": "09306242",
+      "stratum": "continental_or_mixed",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_09306242",
+      "nearest_selected_squared_rank_distance": 1.2291913566495878
+    },
+    {
+      "gauge_id": "14137000",
+      "stratum": "wet_maritime",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_14137000",
+      "nearest_selected_squared_rank_distance": 0.3949097794609045
+    },
+    {
+      "gauge_id": "06191500",
+      "stratum": "snow_dominated_mountain",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_06188000",
+      "nearest_selected_squared_rank_distance": 0.5522655379817332
+    },
+    {
+      "gauge_id": "10166430",
+      "stratum": "semi_arid",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_10166430",
+      "nearest_selected_squared_rank_distance": 0.682711071508131
+    },
+    {
+      "gauge_id": "07346045",
+      "stratum": "humid_lowland",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_07346045",
+      "nearest_selected_squared_rank_distance": 0.2372287814658053
+    },
+    {
+      "gauge_id": "11299600",
+      "stratum": "continental_or_mixed",
+      "reason": "stratified_maximin_metadata",
+      "group_id": "camels_11299600",
+      "nearest_selected_squared_rank_distance": 1.1895366451325464
+    }
+  ],
+  "camels_index_status": "unavailable_without_archive_body",
+  "stage04_split_frozen": false
+}

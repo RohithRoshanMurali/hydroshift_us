@@ -1,0 +1,606 @@
+{
+  "authoritative_daily": {
+    "bytes": 49183682,
+    "path": "data/processed/stage_03_development_1999_2014.csv",
+    "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+  },
+  "baseline_sha256": {
+    "data/raw/camels/basin_set_full_res.zip": "768681294a0bef9be5a8a79e45d4c50bea9d2d25825b30c9e143b069bc02ee53",
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8",
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+  },
+  "comparison_input_schema": {
+    "approved_for_model_families": [
+      "XGBoost",
+      "regional PyTorch LSTM"
+    ],
+    "by_precipitation_source": {
+      "Daymet": [
+        "daymet_precip_mm",
+        "daymet_srad_w_m2",
+        "daymet_tmax_c",
+        "daymet_tmin_c",
+        "daymet_vp_pa",
+        "elev_mean",
+        "slope_mean"
+      ],
+      "PARDIG-LR": [
+        "pardig_right_mm",
+        "daymet_srad_w_m2",
+        "daymet_tmax_c",
+        "daymet_tmin_c",
+        "daymet_vp_pa",
+        "elev_mean",
+        "slope_mean"
+      ]
+    },
+    "metadata_only": [
+      "gauge_id",
+      "date_label",
+      "group_id",
+      "geometry",
+      "stratum"
+    ],
+    "preprocessing_fitted": false,
+    "target": "target_flow_depth_mm_day"
+  },
+  "daily_integrity": {
+    "accepted_reference_rows_reconciled": 31050,
+    "checkpoint_file_and_payload_reopen_count": 395,
+    "complete_weather_and_rainfall_basin_days": 175320,
+    "daily_rows": 175320,
+    "depth_conversion_checks": {
+      "raw_target_depth_rows_checked": 172289,
+      "source_depth_rows_checked": 172319
+    },
+    "history_support": {
+      "180": {
+        "pairs_after_provisional_spatial_holds": 150001,
+        "source_eligible_pairs": 166919,
+        "weather_available_basin_days": 169950
+      },
+      "30": {
+        "pairs_after_provisional_spatial_holds": 154051,
+        "source_eligible_pairs": 171419,
+        "weather_available_basin_days": 174450
+      },
+      "365": {
+        "pairs_after_provisional_spatial_holds": 145006,
+        "source_eligible_pairs": 161369,
+        "weather_available_basin_days": 164400
+      },
+      "90": {
+        "pairs_after_provisional_spatial_holds": 152431,
+        "source_eligible_pairs": 169619,
+        "weather_available_basin_days": 172650
+      }
+    },
+    "in_period_new_year_transitions": 450,
+    "leap_days": 120,
+    "matched_shared_static_and_weather_sha256_by_arm": {
+      "Daymet": "f900b0c38f638081d83129a4d29a0f4524047d4d73a70a2b82f689abc798b39a",
+      "PARDIG-LR": "f900b0c38f638081d83129a4d29a0f4524047d4d73a70a2b82f689abc798b39a"
+    },
+    "missing_targets_within_period": 3001,
+    "source_eligible_pairs": 172289,
+    "target_quality_flags_on_source_eligible_pairs": {
+      "A": 158872,
+      "A:e": 13417
+    }
+  },
+  "derived_daily": {
+    "added_fields_in_order": [
+      "elev_mean",
+      "slope_mean"
+    ],
+    "bytes": 51988823,
+    "join": "many daily rows to exactly one static row per gauge",
+    "path": "data/processed/stage_03_development_1999_2014_static_v1.csv",
+    "preserved_daily_field_values": true,
+    "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+  },
+  "gate_A": "CONDITIONAL PASS",
+  "gate_B": "PENDING",
+  "historical_acquisition": {
+    "archived_metadata_members_checked": {
+      "basin_dataset_public_v1p2/basin_metadata/basin_physical_characteristics.txt": {
+        "bytes": 34298,
+        "sha256": "8cd9936f306614e0a637bcca4b7d449b51d1b7cc571a0e58545aa6e5e36b0c93",
+        "zip_crc32": "d910bd51"
+      },
+      "basin_dataset_public_v1p2/basin_metadata/gauge_information.txt": {
+        "bytes": 64480,
+        "sha256": "71694637f4a6e8407d6e3a54dea04818881094d550241590a2f422ca7235a1fa",
+        "zip_crc32": "e09f25b6"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_03_nhru_simplify_100.dbf": {
+        "bytes": 716304,
+        "sha256": "9a5de0ab22bed1f84b3b9dff84e3b20810e2b723897adf7fdf9b34aaba22430a",
+        "zip_crc32": "74169904"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_03_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_03_nhru_simplify_100.shp": {
+        "bytes": 896844,
+        "sha256": "10ad350bae5c3279a1c1220611c203d8aadb5c6e62595c405d19055547016910",
+        "zip_crc32": "e6b19851"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_05_nhru_simplify_100.dbf": {
+        "bytes": 572222,
+        "sha256": "251078b37e34c70708d7400a380eb7a04fcc1479617103d63c762375e280bba4",
+        "zip_crc32": "c2b80d17"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_05_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_05_nhru_simplify_100.shp": {
+        "bytes": 599884,
+        "sha256": "eb79361aca75ca66052212e0d4a94f788ac5267e248851af9e09bdada035958c",
+        "zip_crc32": "cdebe1ff"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_09_nhru_simplify_100.dbf": {
+        "bytes": 308566,
+        "sha256": "61a96af49fa277ce335b5c22fdb41be9602ff4dad3e70fe578326600cf999487",
+        "zip_crc32": "6dc0ee9e"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_09_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_09_nhru_simplify_100.shp": {
+        "bytes": 561140,
+        "sha256": "c859c08be25739270204844e6372988d8402396972c1aba7014813c0c5662fd1",
+        "zip_crc32": "1feaf3d3"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_10L_nhru_.dbf": {
+        "bytes": 953231,
+        "sha256": "c5a996b14fc22ff985829b5b7c2e9e79d675e60665ce2153a9732ee17ae632ea",
+        "zip_crc32": "6e31b317"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_10L_nhru_.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_10L_nhru_.shp": {
+        "bytes": 1065496,
+        "sha256": "edcc02831f31ba521d4925a2425f441b6102afcf8a9eb168d0880852a9b7cee3",
+        "zip_crc32": "60c0ad31"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_10U_nhru_.dbf": {
+        "bytes": 2749661,
+        "sha256": "191bb01aaa31277d8121c3f545ad15261e650c5a17a4d6a86e56345f4d98c8b5",
+        "zip_crc32": "e3ff92b5"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_10U_nhru_.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_10U_nhru_.shp": {
+        "bytes": 3020252,
+        "sha256": "a2d88d7938a316f3d0bca148cf21eb05aebc43dcd169c8c556f1186b2a96684f",
+        "zip_crc32": "d5498f61"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_11_nhru_simplify_100.dbf": {
+        "bytes": 785666,
+        "sha256": "8ff1910d180a523ec4e50d40ab38b06a76cc3ff6674b73eb7c76729d7bd7dfd8",
+        "zip_crc32": "0e300b9e"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_11_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_11_nhru_simplify_100.shp": {
+        "bytes": 834956,
+        "sha256": "2964814f44d9f62341e7a839ce18ad8b2008c1ae3712dd79c3394ec3cfdef3a3",
+        "zip_crc32": "0e6554ee"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_12_nhru_simplify_100.dbf": {
+        "bytes": 430641,
+        "sha256": "28dee3758a2e05ff42a208fcd78c8e13cb5feb0fa74b8b30763cb13bb8ee14ec",
+        "zip_crc32": "60c1953e"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_12_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_12_nhru_simplify_100.shp": {
+        "bytes": 533252,
+        "sha256": "f68912bb3ba43b32aff5c8776e4fa0cd7ceb661dc44c4257db4d8fe7cc76b979",
+        "zip_crc32": "bd589afa"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_13_nhru_simplify_100.dbf": {
+        "bytes": 66496,
+        "sha256": "ccf59c5b9c84c9655ce82f0252ea22499a4223538bd3c3994180defbd629d3be",
+        "zip_crc32": "61705efd"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_13_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_13_nhru_simplify_100.shp": {
+        "bytes": 45180,
+        "sha256": "7ab191001df32a65ca75dd24e8ff5346ccde5a9a481e11af7b7596db0d13cf49",
+        "zip_crc32": "aea9b400"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_14_nhru_simplify_100.dbf": {
+        "bytes": 85582,
+        "sha256": "f83d7f609b64dab94c729e2850fb8c1720e69208bc8d81b139fabc860b27e0d0",
+        "zip_crc32": "2b545c64"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_14_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_14_nhru_simplify_100.shp": {
+        "bytes": 45408,
+        "sha256": "2b535c08c58acd22108a9ef7d3cdaedc74c04345da460c155290ef22d12dc429",
+        "zip_crc32": "b8e0b9e3"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_15_nhru_simplify_100.dbf": {
+        "bytes": 354413,
+        "sha256": "33ff7a0267f857fecf00c923abb27141284e13daf3529a95938487237098af81",
+        "zip_crc32": "384ff5ec"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_15_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_15_nhru_simplify_100.shp": {
+        "bytes": 297624,
+        "sha256": "9a0e34ae37b9dee748bee454d34125854169b2f5baac0acb1e95382b55f37176",
+        "zip_crc32": "2dab97b1"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_16_nhru_simplify_100.dbf": {
+        "bytes": 99552,
+        "sha256": "8e7d4b7615655b956302f40a83b4bea9e8c98c18e628541fe2d019f68b325048",
+        "zip_crc32": "2f7239b4"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_16_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_16_nhru_simplify_100.shp": {
+        "bytes": 77916,
+        "sha256": "0efe54061a0396113327948fe436229468faeaa8095d16825f4674d04f6921c2",
+        "zip_crc32": "d3095652"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_17_nhru_simplify_100.dbf": {
+        "bytes": 1543272,
+        "sha256": "083b069a63cdf0f0c0675225345dafd235b8f71159d12d120287e49993d7d1ff",
+        "zip_crc32": "36f8f7ca"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_17_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_17_nhru_simplify_100.shp": {
+        "bytes": 971192,
+        "sha256": "29ae09012bd6c62b635fb90b5ffe97179852186ec095c60a5c4aea04148bea90",
+        "zip_crc32": "4d57bda4"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_18_nhru_simplify_100.dbf": {
+        "bytes": 448802,
+        "sha256": "ca3ba0db5854104c3cccdc6f9763da60771608cbffea132d51e0774fb0361ec2",
+        "zip_crc32": "74898625"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_18_nhru_simplify_100.prj": {
+        "bytes": 480,
+        "sha256": "c2e102c73fba08ebaef452664acd997cb9d3d8668864c117a8323b23e0837e95",
+        "zip_crc32": "701d3650"
+      },
+      "basin_dataset_public_v1p2/shapefiles/merge/Region_18_nhru_simplify_100.shp": {
+        "bytes": 334572,
+        "sha256": "ff7b669a525195c7a46a32f82a667d02d5dd574606083adb6715f98b167af788",
+        "zip_crc32": "4b582310"
+      }
+    },
+    "authorized_camels_source_members_rehashed": 60,
+    "cached_coordinate_files_rehashed": 11,
+    "cached_rainfall_files_rehashed": 82,
+    "camels_archive_check_this_stage": "accepted archive size, pinned index and used ZIP member CRCs",
+    "camels_full_archive_prior_hashes": {
+      "bytes": 3406626583,
+      "md5": "8e9a466710e8270b58f01d332a87184f",
+      "sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d"
+    },
+    "expansion_rainfall_external_bytes": 272930886,
+    "expansion_rainfall_tiles": 57,
+    "prior_decoded_required_frames": 561057,
+    "prior_receipt_hashes": {
+      "data/interim/stage_03_camels_full_archive/stopped.json": "c2993aaa6a1ff379805ffe5af91ef3402e191cddf7038eb74f303d05d10d0813",
+      "data/interim/stage_03_camels_full_archive/transfer_ledger.json": "35eb9920b11df9d1e4b7f5a3fb11b2c5f8e6a203bdbe837cb05e1ef2dd7dcaa3",
+      "data/interim/stage_03_camels_full_archive_attempt_2/central_directory.bin": "3a13e3763df72cf4f00e34a10db5e59e8873d56750bf1f54d440e477c23b0760",
+      "data/interim/stage_03_camels_full_archive_attempt_2/complete_index.json": "466f8aa84863a785984b78dd4e6a3e27f95bfc59c754b86fc705b17c82386869",
+      "data/interim/stage_03_camels_full_archive_attempt_2/raw_tail.bin": "14cf4845bff571a0520561004348f7587856ae2dccb92c01b733a21c0099ffd0",
+      "data/interim/stage_03_camels_full_archive_attempt_2/transfer_ledger.json": "0dec0970fb07c7ebd63a21f3d1790fa597404208cc5c5b3fc10c36166d9f6cc3",
+      "data/interim/stage_03_camels_full_archive_attempt_2/trial_proposal.json": "7d4e0cfd48d81981407496db17862954f870994cf0e944f6b4b01c4b4ef71f8e",
+      "data/interim/stage_03_camels_full_archive_attempt_2/verification.json": "ee529027226547e1ec491eeb767b221b20a73db953024470efb10c8044456786",
+      "data/interim/stage_03_camels_index/transfer_ledger.json": "5feac6b6b24b1c6afbc38782bc70f95002165ea36c42ede7095952ff6df3a70f"
+    },
+    "prior_verified_time_chunk_boundaries": 10
+  },
+  "modelling_eligibility": {
+    "candidate_gauges": 27,
+    "held_source_eligible_pairs": 17455,
+    "holds_applied_to_daily_eligibility_fields": false,
+    "manifest_path": "outputs/tables/stage_03_modelling_eligibility_v1.csv",
+    "pairs_after_provisional_holds_before_folds_or_history_filters": 154834,
+    "provisional_primary_hold_gauges": [
+      "10166430",
+      "05057200",
+      "14137000"
+    ]
+  },
+  "outputs": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    },
+    "outputs/tables/stage_03_static_integration_manifest_v1.json": {
+      "bytes": 3588,
+      "sha256": "0975a11e71e94e407da4b86db01bad5055453ad7f462758027941f5038defd05"
+    }
+  },
+  "risk_register": "configs/stage_03_scientific_risks.json",
+  "scope": {
+    "development_cohort_frozen": true,
+    "development_gauges": 30,
+    "evaluation_splits_frozen": false,
+    "frozen_connectivity_group_count": 624,
+    "new_external_body_bytes": 0,
+    "period": [
+      "1999-01-01",
+      "2014-12-31"
+    ],
+    "protected_outcome_members_opened": 0
+  },
+  "spatial_support": {
+    "all_gauges_audited": 30,
+    "archive_regional_layers_used": 13,
+    "audit_table_path": "outputs/tables/stage_03_final_spatial_support.csv",
+    "daymet_header_latitude_outside_station_rounding_gauges": [
+      "02108000",
+      "02300700",
+      "02465493",
+      "02481510",
+      "03049800",
+      "03237280",
+      "05057200",
+      "06154410",
+      "06623800",
+      "07346045",
+      "08198500",
+      "08271000",
+      "09306242",
+      "09447800",
+      "10166430",
+      "10258000",
+      "11180500",
+      "11237500",
+      "11473900",
+      "11476600",
+      "11528700",
+      "12043000",
+      "12073500",
+      "12114500",
+      "12147600",
+      "12178100",
+      "12189500",
+      "14137000"
+    ],
+    "fabric_vs_gages2_over_10_percent_gauges": [
+      "02300700",
+      "06154410",
+      "10166430",
+      "10258000",
+      "11180500",
+      "11299600",
+      "12147600"
+    ],
+    "independent_geometry_corroboration": 0,
+    "matching_published_outlet_coordinate_pairs": 30,
+    "maximum_absolute_regional_component_sum_difference_pct_vs_pardig_polygon": 0.607344434041579,
+    "priority_details": {
+      "05057200": {
+        "archive_lat": 47.22916,
+        "archive_lon": -98.12482,
+        "archive_physical_area_km2": 1900.4,
+        "archive_physical_elev_m": 447.5,
+        "archive_physical_slope_m_per_km": 2.33897,
+        "archive_station_area_km2": 1897.33,
+        "archived_physical_area_matches_fabric_to_published_precision": true,
+        "archived_station_area_matches_gages2_to_published_precision": true,
+        "area_gages2_km2": 1897.33,
+        "area_geospa_fabric_km2": 1900.4,
+        "fabric_minus_gages2_percent_of_gages2": 0.16180632783965698,
+        "fabric_vs_gages2_over_10_percent": false,
+        "forcing_header_area_km2": 908.697231,
+        "forcing_header_area_m2": 908697231.0,
+        "forcing_header_elevation_m": 459.0,
+        "forcing_header_lat": 47.42,
+        "forcing_header_lat_minus_station_deg": 0.19084000000000145,
+        "forcing_header_within_0_005_deg_of_station": false,
+        "gauge_id": "05057200",
+        "hold_reason": "Archived footprint and station area agree closely, while the Daymet header is much smaller.",
+        "huc": "09",
+        "independent_daymet_aggregation_footprint_and_weights_verified": false,
+        "independent_usgs_outlet_reach_and_contributing_boundary_verified": false,
+        "member_huc": "09",
+        "pardig_geometry_grid_coverage_fraction": 0.9999999999998578,
+        "pardig_geometry_projection": "EPSG:4269 source, EPSG:5070 area intersections",
+        "pardig_geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+        "pardig_intersected_cells": 37,
+        "pardig_maximum_cell_weight": 0.04424365952603069,
+        "pardig_outlet_covered": true,
+        "pardig_outlet_distance_m": 0.0,
+        "pardig_polygon_area_km2": 1900.4321231614335,
+        "pardig_polygon_over_forcing_header_area_ratio": 2.0913809994447243,
+        "provisional_primary_model_hold": true,
+        "regional_component_sum_minus_pardig_selected_polygon_percent": -0.0023589932353629273,
+        "regional_hru_component_area_sum_km2": 1900.3872920962056,
+        "regional_hru_member": "basin_dataset_public_v1p2/shapefiles/merge/Region_09_nhru_simplify_100.shp",
+        "regional_hru_record_count": 8,
+        "small_basin_or_dominant_cell_diagnostic": false,
+        "station_and_topography_outlet_coordinates_agree": true,
+        "station_name": "BALDHILL CREEK NR DAZEY, ND",
+        "verified_outlet_lat": 47.22916,
+        "verified_outlet_lon": -98.12482
+      },
+      "10166430": {
+        "archive_lat": 40.40523,
+        "archive_lon": -112.1005,
+        "archive_physical_area_km2": 2534.49,
+        "archive_physical_elev_m": 1578.7,
+        "archive_physical_slope_m_per_km": 56.14159,
+        "archive_station_area_km2": 70.17,
+        "archived_physical_area_matches_fabric_to_published_precision": true,
+        "archived_station_area_matches_gages2_to_published_precision": true,
+        "area_gages2_km2": 70.17,
+        "area_geospa_fabric_km2": 2534.49,
+        "fabric_minus_gages2_percent_of_gages2": 3511.928174433518,
+        "fabric_vs_gages2_over_10_percent": true,
+        "forcing_header_area_km2": 69.382011,
+        "forcing_header_area_m2": 69382011.0,
+        "forcing_header_elevation_m": 1285.0,
+        "forcing_header_lat": 40.64,
+        "forcing_header_lat_minus_station_deg": 0.23476999999999748,
+        "forcing_header_within_0_005_deg_of_station": false,
+        "gauge_id": "10166430",
+        "hold_reason": "Large difference between the archived Fabric footprint and the station area and Daymet header.",
+        "huc": "16",
+        "independent_daymet_aggregation_footprint_and_weights_verified": false,
+        "independent_usgs_outlet_reach_and_contributing_boundary_verified": false,
+        "member_huc": "16",
+        "pardig_geometry_grid_coverage_fraction": 0.9999999999998231,
+        "pardig_geometry_projection": "EPSG:4269 source, EPSG:5070 area intersections",
+        "pardig_geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+        "pardig_intersected_cells": 50,
+        "pardig_maximum_cell_weight": 0.0372476103205584,
+        "pardig_outlet_covered": true,
+        "pardig_outlet_distance_m": 0.0,
+        "pardig_polygon_area_km2": 2534.5359584756015,
+        "pardig_polygon_over_forcing_header_area_ratio": 36.530159935485315,
+        "provisional_primary_model_hold": true,
+        "regional_component_sum_minus_pardig_selected_polygon_percent": -0.017038527947599302,
+        "regional_hru_component_area_sum_km2": 2534.104110857975,
+        "regional_hru_member": "basin_dataset_public_v1p2/shapefiles/merge/Region_16_nhru_simplify_100.shp",
+        "regional_hru_record_count": 4,
+        "small_basin_or_dominant_cell_diagnostic": false,
+        "station_and_topography_outlet_coordinates_agree": true,
+        "station_name": "WEST CANYON CREEK NEAR CEDAR FORT, UT",
+        "verified_outlet_lat": 40.40523,
+        "verified_outlet_lon": -112.1005
+      },
+      "14137000": {
+        "archive_lat": 45.39956,
+        "archive_lon": -122.13731,
+        "archive_physical_area_km2": 676.44,
+        "archive_physical_elev_m": 1054.8,
+        "archive_physical_slope_m_per_km": 110.72043,
+        "archive_station_area_km2": 674.24,
+        "archived_physical_area_matches_fabric_to_published_precision": true,
+        "archived_station_area_matches_gages2_to_published_precision": true,
+        "area_gages2_km2": 674.24,
+        "area_geospa_fabric_km2": 676.44,
+        "fabric_minus_gages2_percent_of_gages2": 0.3262933080208895,
+        "fabric_vs_gages2_over_10_percent": false,
+        "forcing_header_area_km2": 683.464584,
+        "forcing_header_area_m2": 683464584.0,
+        "forcing_header_elevation_m": 386.0,
+        "forcing_header_lat": 45.31,
+        "forcing_header_lat_minus_station_deg": -0.08955999999999875,
+        "forcing_header_within_0_005_deg_of_station": false,
+        "gauge_id": "14137000",
+        "hold_reason": "The published outlet is 331 m outside the accepted PARDIG polygon.",
+        "huc": "17",
+        "independent_daymet_aggregation_footprint_and_weights_verified": false,
+        "independent_usgs_outlet_reach_and_contributing_boundary_verified": false,
+        "member_huc": "17",
+        "pardig_geometry_grid_coverage_fraction": 0.9999999999997858,
+        "pardig_geometry_projection": "EPSG:4269 source, EPSG:5070 area intersections",
+        "pardig_geometry_version": "CAMELS full-resolution HCDN_nhru_final_671",
+        "pardig_intersected_cells": 14,
+        "pardig_maximum_cell_weight": 0.12886292893543447,
+        "pardig_outlet_covered": false,
+        "pardig_outlet_distance_m": 331.04004481939927,
+        "pardig_polygon_area_km2": 676.4553083246795,
+        "pardig_polygon_over_forcing_header_area_ratio": 0.9897444932196803,
+        "provisional_primary_model_hold": true,
+        "regional_component_sum_minus_pardig_selected_polygon_percent": -0.036527089629767584,
+        "regional_hru_component_area_sum_km2": 676.2082188879025,
+        "regional_hru_member": "basin_dataset_public_v1p2/shapefiles/merge/Region_17_nhru_simplify_100.shp",
+        "regional_hru_record_count": 16,
+        "small_basin_or_dominant_cell_diagnostic": false,
+        "station_and_topography_outlet_coordinates_agree": true,
+        "station_name": "SANDY RIVER NEAR MARMOT, OR",
+        "verified_outlet_lat": 45.39956,
+        "verified_outlet_lon": -122.13731
+      }
+    }
+  },
+  "stage_status": "closure_evidence_ready_pending_master_chat",
+  "static_provenance_limits": [
+    "Original terrain DEM acquisition dates and resolution unresolved",
+    "Upstream vertical datum and slope operator unresolved",
+    "Verified distributed values and units, with footprint support limits"
+  ],
+  "static_schema": {
+    "elev_mean": "m above sea level",
+    "gauge_id": "eight-character USGS text key",
+    "slope_mean": "m/km"
+  },
+  "static_source": {
+    "bytes": 38677,
+    "header": [
+      "gauge_id",
+      "gauge_lat",
+      "gauge_lon",
+      "elev_mean",
+      "slope_mean",
+      "area_gages2",
+      "area_geospa_fabric"
+    ],
+    "matched_development_keys": 30,
+    "md5": "0f6267838c40b1507b64582433bc0b8e",
+    "path": "data/raw/camels/camels_attributes_v2.0/camels_topo.txt",
+    "receipt_sha256": "fa5e91e70f532172f3611abda423b42ac59a702bc7e2ea3f3fe3247afe713239",
+    "release": "CAMELS attributes v2.0",
+    "sha256": "b64ca9923bcaccf21dde33137903797919e8d6732edd7849f8534e0ddcbec8e8",
+    "source_doi": "10.5065/D6G73C3Q",
+    "source_record": 15529996,
+    "source_rows": 671,
+    "unique_source_ids": 671
+  },
+  "version": "v1"
+}

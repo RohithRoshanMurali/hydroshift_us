@@ -1,0 +1,6 @@
+year,basin_days,common_rain_basin_days,daymet_precip_mm,pardig_right_mm,pardig_trapezoid_mm,pardig_local_standard_mm,eligible_within_block_pairs,eligible_within_block_pairs_all_windows
+2000,1830,1830,1830,1830,1830,1830,1830,1830
+2001,1825,1825,1825,1825,1825,1825,1825,1825
+2002,1825,1825,1825,1825,1825,1825,1825,1825
+2003,1825,1825,1825,1825,1825,1825,1825,1825
+2004,1830,1830,1830,1830,1830,1830,1825,1825

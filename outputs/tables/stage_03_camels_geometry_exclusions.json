@@ -1,0 +1,376 @@
+{
+  "operation": "stage_03_camels_geometry_exclusion_distribution",
+  "status": "verified_from_accepted_metadata",
+  "inputs_sha256": {
+    "outputs/tables/stage_03_catchment_screen_candidates.csv": "a9bab3d012529e336fbae17487fb3066b554b2c0d1da7fa09aec7ef929180e1b",
+    "outputs/tables/stage_03_camels_index_native_geometry.json": "5fed62685ead0f993cb1c7b16dd4ac81fe994446e5ebe129017510c318c068cf"
+  },
+  "scope": "Native geometry failures in all 671 linked CAMELS catchments. Metadata only.",
+  "area_field": "area_geospa_fabric",
+  "area_units": "km2",
+  "counts": {
+    "catalog": 671,
+    "native_failed": 163,
+    "native_failure_fraction": 0.2429210134128167,
+    "native_valid": 508,
+    "native_valid_held_for_metadata_review": 18
+  },
+  "affected_groups": 151,
+  "reasons": {
+    "Ring Self-intersection": 163
+  },
+  "geographic_zones": [
+    {
+      "geographic_zone": "atlantic_east",
+      "catalog": 86,
+      "native_failed": 17,
+      "native_failure_fraction": 0.19767441860465115,
+      "native_valid": 69,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "geographic_zone": "central_east_north",
+      "catalog": 108,
+      "native_failed": 30,
+      "native_failure_fraction": 0.2777777777777778,
+      "native_valid": 78,
+      "native_valid_held_for_metadata_review": 5
+    },
+    {
+      "geographic_zone": "central_east_south",
+      "catalog": 100,
+      "native_failed": 15,
+      "native_failure_fraction": 0.15,
+      "native_valid": 85,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "central_plains",
+      "catalog": 154,
+      "native_failed": 65,
+      "native_failure_fraction": 0.42207792207792205,
+      "native_valid": 89,
+      "native_valid_held_for_metadata_review": 5
+    },
+    {
+      "geographic_zone": "intermountain_north",
+      "catalog": 93,
+      "native_failed": 14,
+      "native_failure_fraction": 0.15053763440860216,
+      "native_valid": 79,
+      "native_valid_held_for_metadata_review": 5
+    },
+    {
+      "geographic_zone": "intermountain_south",
+      "catalog": 34,
+      "native_failed": 6,
+      "native_failure_fraction": 0.17647058823529413,
+      "native_valid": 28,
+      "native_valid_held_for_metadata_review": 1
+    },
+    {
+      "geographic_zone": "pacific_west",
+      "catalog": 96,
+      "native_failed": 16,
+      "native_failure_fraction": 0.16666666666666666,
+      "native_valid": 80,
+      "native_valid_held_for_metadata_review": 0
+    }
+  ],
+  "hydroclimatic_strata": [
+    {
+      "stratum": "continental_or_mixed",
+      "catalog": 372,
+      "native_failed": 85,
+      "native_failure_fraction": 0.22849462365591397,
+      "native_valid": 287,
+      "native_valid_held_for_metadata_review": 9
+    },
+    {
+      "stratum": "humid_lowland",
+      "catalog": 70,
+      "native_failed": 19,
+      "native_failure_fraction": 0.2714285714285714,
+      "native_valid": 51,
+      "native_valid_held_for_metadata_review": 1
+    },
+    {
+      "stratum": "semi_arid",
+      "catalog": 89,
+      "native_failed": 41,
+      "native_failure_fraction": 0.4606741573033708,
+      "native_valid": 48,
+      "native_valid_held_for_metadata_review": 6
+    },
+    {
+      "stratum": "snow_dominated_mountain",
+      "catalog": 85,
+      "native_failed": 8,
+      "native_failure_fraction": 0.09411764705882353,
+      "native_valid": 77,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "stratum": "wet_maritime",
+      "catalog": 55,
+      "native_failed": 10,
+      "native_failure_fraction": 0.18181818181818182,
+      "native_valid": 45,
+      "native_valid_held_for_metadata_review": 0
+    }
+  ],
+  "area_bands": [
+    {
+      "lower_inclusive_km2": 0,
+      "upper_exclusive_km2": 100,
+      "catalog": 135,
+      "native_failed": 10,
+      "native_failure_fraction": 0.07407407407407407,
+      "native_valid": 125,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "lower_inclusive_km2": 100,
+      "upper_exclusive_km2": 500,
+      "catalog": 285,
+      "native_failed": 37,
+      "native_failure_fraction": 0.12982456140350876,
+      "native_valid": 248,
+      "native_valid_held_for_metadata_review": 7
+    },
+    {
+      "lower_inclusive_km2": 500,
+      "upper_exclusive_km2": 1000,
+      "catalog": 114,
+      "native_failed": 50,
+      "native_failure_fraction": 0.43859649122807015,
+      "native_valid": 64,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "lower_inclusive_km2": 1000,
+      "upper_exclusive_km2": null,
+      "catalog": 137,
+      "native_failed": 66,
+      "native_failure_fraction": 0.48175182481751827,
+      "native_valid": 71,
+      "native_valid_held_for_metadata_review": 7
+    }
+  ],
+  "zone_by_stratum": [
+    {
+      "geographic_zone": "atlantic_east",
+      "stratum": "continental_or_mixed",
+      "catalog": 84,
+      "native_failed": 16,
+      "native_failure_fraction": 0.19047619047619047,
+      "native_valid": 68,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "geographic_zone": "atlantic_east",
+      "stratum": "humid_lowland",
+      "catalog": 2,
+      "native_failed": 1,
+      "native_failure_fraction": 0.5,
+      "native_valid": 1,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "central_east_north",
+      "stratum": "continental_or_mixed",
+      "catalog": 104,
+      "native_failed": 29,
+      "native_failure_fraction": 0.27884615384615385,
+      "native_valid": 75,
+      "native_valid_held_for_metadata_review": 5
+    },
+    {
+      "geographic_zone": "central_east_north",
+      "stratum": "humid_lowland",
+      "catalog": 4,
+      "native_failed": 1,
+      "native_failure_fraction": 0.25,
+      "native_valid": 3,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "central_east_south",
+      "stratum": "continental_or_mixed",
+      "catalog": 55,
+      "native_failed": 4,
+      "native_failure_fraction": 0.07272727272727272,
+      "native_valid": 51,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "central_east_south",
+      "stratum": "humid_lowland",
+      "catalog": 45,
+      "native_failed": 11,
+      "native_failure_fraction": 0.24444444444444444,
+      "native_valid": 34,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "central_plains",
+      "stratum": "continental_or_mixed",
+      "catalog": 95,
+      "native_failed": 33,
+      "native_failure_fraction": 0.3473684210526316,
+      "native_valid": 62,
+      "native_valid_held_for_metadata_review": 1
+    },
+    {
+      "geographic_zone": "central_plains",
+      "stratum": "humid_lowland",
+      "catalog": 19,
+      "native_failed": 6,
+      "native_failure_fraction": 0.3157894736842105,
+      "native_valid": 13,
+      "native_valid_held_for_metadata_review": 1
+    },
+    {
+      "geographic_zone": "central_plains",
+      "stratum": "semi_arid",
+      "catalog": 40,
+      "native_failed": 26,
+      "native_failure_fraction": 0.65,
+      "native_valid": 14,
+      "native_valid_held_for_metadata_review": 3
+    },
+    {
+      "geographic_zone": "intermountain_north",
+      "stratum": "continental_or_mixed",
+      "catalog": 10,
+      "native_failed": 2,
+      "native_failure_fraction": 0.2,
+      "native_valid": 8,
+      "native_valid_held_for_metadata_review": 1
+    },
+    {
+      "geographic_zone": "intermountain_north",
+      "stratum": "semi_arid",
+      "catalog": 13,
+      "native_failed": 4,
+      "native_failure_fraction": 0.3076923076923077,
+      "native_valid": 9,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "geographic_zone": "intermountain_north",
+      "stratum": "snow_dominated_mountain",
+      "catalog": 70,
+      "native_failed": 8,
+      "native_failure_fraction": 0.11428571428571428,
+      "native_valid": 62,
+      "native_valid_held_for_metadata_review": 2
+    },
+    {
+      "geographic_zone": "intermountain_south",
+      "stratum": "continental_or_mixed",
+      "catalog": 4,
+      "native_failed": 0,
+      "native_failure_fraction": 0.0,
+      "native_valid": 4,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "intermountain_south",
+      "stratum": "semi_arid",
+      "catalog": 27,
+      "native_failed": 6,
+      "native_failure_fraction": 0.2222222222222222,
+      "native_valid": 21,
+      "native_valid_held_for_metadata_review": 1
+    },
+    {
+      "geographic_zone": "intermountain_south",
+      "stratum": "snow_dominated_mountain",
+      "catalog": 3,
+      "native_failed": 0,
+      "native_failure_fraction": 0.0,
+      "native_valid": 3,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "pacific_west",
+      "stratum": "continental_or_mixed",
+      "catalog": 20,
+      "native_failed": 1,
+      "native_failure_fraction": 0.05,
+      "native_valid": 19,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "pacific_west",
+      "stratum": "semi_arid",
+      "catalog": 9,
+      "native_failed": 5,
+      "native_failure_fraction": 0.5555555555555556,
+      "native_valid": 4,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "pacific_west",
+      "stratum": "snow_dominated_mountain",
+      "catalog": 12,
+      "native_failed": 0,
+      "native_failure_fraction": 0.0,
+      "native_valid": 12,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "geographic_zone": "pacific_west",
+      "stratum": "wet_maritime",
+      "catalog": 55,
+      "native_failed": 10,
+      "native_failure_fraction": 0.18181818181818182,
+      "native_valid": 45,
+      "native_valid_held_for_metadata_review": 0
+    }
+  ],
+  "area_summaries": {
+    "native_failed": {
+      "minimum_km2": 7.94,
+      "median_km2": 831.39,
+      "maximum_km2": 25817.78
+    },
+    "native_valid": {
+      "minimum_km2": 4.1,
+      "median_km2": 249.845,
+      "maximum_km2": 8143.02
+    }
+  },
+  "group_status_counts": [
+    {
+      "group_status": "development_linked_excluded_from_final_test",
+      "catalog": 33,
+      "native_failed": 0,
+      "native_failure_fraction": 0.0,
+      "native_valid": 33,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "group_status": "protected_candidate_pool_pending_stage04",
+      "catalog": 457,
+      "native_failed": 0,
+      "native_failure_fraction": 0.0,
+      "native_valid": 457,
+      "native_valid_held_for_metadata_review": 0
+    },
+    {
+      "group_status": "uninspected_metadata_review",
+      "catalog": 181,
+      "native_failed": 163,
+      "native_failure_fraction": 0.9005524861878453,
+      "native_valid": 18,
+      "native_valid_held_for_metadata_review": 18
+    }
+  ],
+  "decisions": "Preserve proxy-only grouping, protected status and eligibility. Any repair or eligibility change requires separate review.",
+  "accepted_dataset_sha256": {
+    "data/processed/stage_03_full_period_1999_2014.csv": "a980dffa2930cbf48c10e411109c2aceeba75f3ce3e9297b3414a2f14af2c2f3",
+    "data/processed/stage_03_multiyear_2000_2004_recovered.csv": "cde32d07665e51999267be48f4b8c6cf2c7b663bf3f5801e959e4ca8e5b2ddd1"
+  }
+}

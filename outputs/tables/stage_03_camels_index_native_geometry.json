@@ -1,0 +1,1488 @@
+{
+  "source_sha256": "768681294a0bef9be5a8a79e45d4c50bea9d2d25825b30c9e143b069bc02ee53",
+  "native_crs": "EPSG:4269",
+  "geopandas_version": "1.2.1",
+  "shapely_version": "2.2.0",
+  "failed_native_geometry_count": 163,
+  "affected_group_count": 151,
+  "counts_by_reason": {
+    "Ring Self-intersection": 163
+  },
+  "counts_by_stratum": {
+    "continental_or_mixed": 85,
+    "humid_lowland": 19,
+    "semi_arid": 41,
+    "snow_dominated_mountain": 8,
+    "wet_maritime": 10
+  },
+  "failures": [
+    {
+      "gauge_id": "01013500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01013500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-68.2344207757876 47.1546745301591]"
+    },
+    {
+      "gauge_id": "01022500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01022500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-67.9774169920543 44.6134605410029]"
+    },
+    {
+      "gauge_id": "01030500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01030500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-67.9522476198001 45.924530029171]"
+    },
+    {
+      "gauge_id": "01031500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01031500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-69.6764678950947 45.1455802921297]"
+    },
+    {
+      "gauge_id": "01162500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01162500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-72.191650391049 42.7534217838467]"
+    },
+    {
+      "gauge_id": "01411300",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01411300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-74.8690261840984 39.4243736264513]"
+    },
+    {
+      "gauge_id": "01423000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01423000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-75.0898056031984 42.2728996279743]"
+    },
+    {
+      "gauge_id": "01435000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01434025",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-74.5128326418056 41.9198875424262]"
+    },
+    {
+      "gauge_id": "01451800",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01451800",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-75.6769790649921 40.7089195252136]"
+    },
+    {
+      "gauge_id": "01487000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01487000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-75.5196456909916 38.871368408364]"
+    },
+    {
+      "gauge_id": "01543000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01542810",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-78.3396759034212 41.6191062927219]"
+    },
+    {
+      "gauge_id": "01543500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01542810",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-78.3396759034212 41.6191062927219]"
+    },
+    {
+      "gauge_id": "01548500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01548500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-77.7966079707644 41.6497306818712]"
+    },
+    {
+      "gauge_id": "01549500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01549500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-77.2146453854579 41.4662475588297]"
+    },
+    {
+      "gauge_id": "01666500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01666500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-78.2669296258165 38.3470001223523]"
+    },
+    {
+      "gauge_id": "01669520",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_01669520",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-76.7611083986993 37.7950744627347]"
+    },
+    {
+      "gauge_id": "02015700",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02015700",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.6331634515834 38.1841430663287]"
+    },
+    {
+      "gauge_id": "02017500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02017500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-80.1901016233412 37.4668960570987]"
+    },
+    {
+      "gauge_id": "02046000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02046000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-77.6977844242494 37.0336914067026]"
+    },
+    {
+      "gauge_id": "02053200",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02053200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-77.2866363527009 36.2656364441758]"
+    },
+    {
+      "gauge_id": "02053800",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02053800",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-80.1034469604817 37.1638984680187]"
+    },
+    {
+      "gauge_id": "02069700",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02069700",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-80.2072830201187 36.6503791808218]"
+    },
+    {
+      "gauge_id": "02077200",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_02077200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.2884445186464 36.2511558532236]"
+    },
+    {
+      "gauge_id": "02092500",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02092500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-77.7411956783871 35.0187683109108]"
+    },
+    {
+      "gauge_id": "02231000",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02231000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-82.4136505123978 30.4866714478434]"
+    },
+    {
+      "gauge_id": "02231342",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02231342",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-80.8473663327643 27.5874767303151]"
+    },
+    {
+      "gauge_id": "02245500",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02245500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-81.9159851070066 29.9827442165816]"
+    },
+    {
+      "gauge_id": "02296500",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02296500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-81.677276611003 27.6471233363954]"
+    },
+    {
+      "gauge_id": "02297155",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02297155",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-82.0234909055191 27.6058006285681]"
+    },
+    {
+      "gauge_id": "02297310",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02297155",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-81.9270400998995 27.3040542599901]"
+    },
+    {
+      "gauge_id": "02298123",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02298123",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-81.748550415455 27.1264724728052]"
+    },
+    {
+      "gauge_id": "02299950",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02299950",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-82.2233886719841 27.4744377140261]"
+    },
+    {
+      "gauge_id": "02312200",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02312200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-81.868309020723 28.5213661191003]"
+    },
+    {
+      "gauge_id": "02479300",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02479300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-89.1322860714792 30.7355098722117]"
+    },
+    {
+      "gauge_id": "02479560",
+      "stratum": "humid_lowland",
+      "group_id": "camels_02479560",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-88.5422973634149 30.9635696412243]"
+    },
+    {
+      "gauge_id": "03015500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03015500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.5598831174693 41.7822265621732]"
+    },
+    {
+      "gauge_id": "03021350",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03021350",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.6296997065352 42.177745818756]"
+    },
+    {
+      "gauge_id": "03049000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03049000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.6630630495409 40.7238273617271]"
+    },
+    {
+      "gauge_id": "03069500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03066000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.8490524288224 38.6331214905559]"
+    },
+    {
+      "gauge_id": "03070500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03070500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-79.573089599286 39.5989990238377]"
+    },
+    {
+      "gauge_id": "03170000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03170000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-80.3011932368961 37.0729599001035]"
+    },
+    {
+      "gauge_id": "03237500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03237500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-83.3718032837786 38.9893836979299]"
+    },
+    {
+      "gauge_id": "03281500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03281100",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-83.673240661142 37.4853134155684]"
+    },
+    {
+      "gauge_id": "03338780",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03338780",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-87.4254302975619 40.3252792361918]"
+    },
+    {
+      "gauge_id": "03364500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03364500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-85.5622177127603 39.3961486818627]"
+    },
+    {
+      "gauge_id": "03366500",
+      "stratum": "humid_lowland",
+      "group_id": "camels_03366500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-85.4077987676207 39.0076217653958]"
+    },
+    {
+      "gauge_id": "03368000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03368000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-85.4559249881026 39.0903778078651]"
+    },
+    {
+      "gauge_id": "03574500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03574500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-86.0009765617047 35.0722885127927]"
+    },
+    {
+      "gauge_id": "03604000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_03604000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-87.2954406732929 35.3386268614233]"
+    },
+    {
+      "gauge_id": "04040500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04040500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-88.3016052251615 46.6525154113951]"
+    },
+    {
+      "gauge_id": "04043050",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04043050",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-88.2882614135072 47.3249359132735]"
+    },
+    {
+      "gauge_id": "04045500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04045500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-85.6323623655403 46.476680755584]"
+    },
+    {
+      "gauge_id": "04056500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04056500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-86.1215972894732 46.5892372129738]"
+    },
+    {
+      "gauge_id": "04059500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04059500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-87.6511306767729 46.0374832155342]"
+    },
+    {
+      "gauge_id": "04115265",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04115265",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-85.0081024164807 43.3569984438056]"
+    },
+    {
+      "gauge_id": "04122200",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04122200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-85.7442626958798 43.6759681704158]"
+    },
+    {
+      "gauge_id": "04124000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04124000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-84.9913253782858 44.4829177857082]"
+    },
+    {
+      "gauge_id": "04127918",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04127918",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-84.8418197633894 46.1752929689838]"
+    },
+    {
+      "gauge_id": "04161580",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04161580",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-83.1680297847269 42.7925148006339]"
+    },
+    {
+      "gauge_id": "04196800",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04196800",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-83.4525451656003 40.9053611756065]"
+    },
+    {
+      "gauge_id": "04221000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_04221000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-77.9572448736074 41.9727058410382]"
+    },
+    {
+      "gauge_id": "05056000",
+      "stratum": "semi_arid",
+      "group_id": "camels_05056000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.6836624139849 47.7946166993059]"
+    },
+    {
+      "gauge_id": "05057000",
+      "stratum": "semi_arid",
+      "group_id": "camels_05056000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-97.9250259397701 47.5365066526097]"
+    },
+    {
+      "gauge_id": "05062500",
+      "stratum": "semi_arid",
+      "group_id": "camels_05062500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-95.8291473394191 47.0984497069227]"
+    },
+    {
+      "gauge_id": "05087500",
+      "stratum": "semi_arid",
+      "group_id": "camels_05087500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-96.345916748716 48.3077354435176]"
+    },
+    {
+      "gauge_id": "05123400",
+      "stratum": "semi_arid",
+      "group_id": "camels_05123400",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.6713790890592 48.4769401548864]"
+    },
+    {
+      "gauge_id": "05129115",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05129115",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-92.1467132566075 47.7755203247975]"
+    },
+    {
+      "gauge_id": "05131500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05131500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-92.6604843142908 47.5577201847479]"
+    },
+    {
+      "gauge_id": "05362000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05362000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-90.6694030760554 45.4704170223991]"
+    },
+    {
+      "gauge_id": "05487980",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05487980",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.8073501592431 41.0201301574616]"
+    },
+    {
+      "gauge_id": "05489000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05489000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.216743469404 40.9901123046872]"
+    },
+    {
+      "gauge_id": "05501000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05501000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.987480163652 39.8253707884453]"
+    },
+    {
+      "gauge_id": "05503800",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05503800",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-92.1630935665488 39.6387557987499]"
+    },
+    {
+      "gauge_id": "05507600",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05507600",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.6771850587001 39.2164154053719]"
+    },
+    {
+      "gauge_id": "05514500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05514500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.3505859370407 38.8731422421012]"
+    },
+    {
+      "gauge_id": "05525500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05525500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-87.378303528326 40.58479690583]"
+    },
+    {
+      "gauge_id": "05584500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05584500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.1275787353421 40.341587066776]"
+    },
+    {
+      "gauge_id": "05585000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_05584500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.1275787353421 40.341587066776]"
+    },
+    {
+      "gauge_id": "06339500",
+      "stratum": "semi_arid",
+      "group_id": "camels_06339100",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.939514160489 46.9483680725358]"
+    },
+    {
+      "gauge_id": "06350000",
+      "stratum": "semi_arid",
+      "group_id": "camels_06350000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-102.697357178228 46.3268852229364]"
+    },
+    {
+      "gauge_id": "06354000",
+      "stratum": "semi_arid",
+      "group_id": "camels_06350000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.552131653209 46.3796768187642]"
+    },
+    {
+      "gauge_id": "06360500",
+      "stratum": "semi_arid",
+      "group_id": "camels_06360500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.236358642345 45.439777374547]"
+    },
+    {
+      "gauge_id": "06440200",
+      "stratum": "semi_arid",
+      "group_id": "camels_06440200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.716300963919 43.9358673097863]"
+    },
+    {
+      "gauge_id": "06447000",
+      "stratum": "semi_arid",
+      "group_id": "camels_06447000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.614089966214 43.489356994592]"
+    },
+    {
+      "gauge_id": "06447500",
+      "stratum": "semi_arid",
+      "group_id": "camels_06447000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.69493865999 43.1017913819552]"
+    },
+    {
+      "gauge_id": "06450500",
+      "stratum": "semi_arid",
+      "group_id": "camels_06447000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-100.611236572187 43.4362792969795]"
+    },
+    {
+      "gauge_id": "06452000",
+      "stratum": "semi_arid",
+      "group_id": "camels_06447000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.467071532957 42.9899063110949]"
+    },
+    {
+      "gauge_id": "06453600",
+      "stratum": "semi_arid",
+      "group_id": "camels_06453600",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.6526260375791 43.1055488586867]"
+    },
+    {
+      "gauge_id": "06464500",
+      "stratum": "semi_arid",
+      "group_id": "camels_06464500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-100.204330444161 43.2678146360614]"
+    },
+    {
+      "gauge_id": "06468170",
+      "stratum": "semi_arid",
+      "group_id": "camels_06468170",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.4385299681063 47.7896728519793]"
+    },
+    {
+      "gauge_id": "06468250",
+      "stratum": "semi_arid",
+      "group_id": "camels_06468170",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.4385299681063 47.7896728519793]"
+    },
+    {
+      "gauge_id": "06477500",
+      "stratum": "semi_arid",
+      "group_id": "camels_06477500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.3800277706288 43.8911476133132]"
+    },
+    {
+      "gauge_id": "06479438",
+      "stratum": "semi_arid",
+      "group_id": "camels_06479215",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-97.1641082764792 45.0206985470182]"
+    },
+    {
+      "gauge_id": "06784000",
+      "stratum": "semi_arid",
+      "group_id": "camels_06784000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.310668944954 41.4319839477819]"
+    },
+    {
+      "gauge_id": "06888500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_06888500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-96.1171951299396 38.9327163699136]"
+    },
+    {
+      "gauge_id": "06906800",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_06906800",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.0480728146147 38.3952713009879]"
+    },
+    {
+      "gauge_id": "06919500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_06919500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.9917602538147 37.856899261519]"
+    },
+    {
+      "gauge_id": "06921200",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_06921200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.1090927121184 37.6043434146601]"
+    },
+    {
+      "gauge_id": "06934000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_06934000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.769729614314 38.0817337037347]"
+    },
+    {
+      "gauge_id": "07057500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07057500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.9657287594376 36.9520378109846]"
+    },
+    {
+      "gauge_id": "07066000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07066000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.4606323240834 37.225440978896]"
+    },
+    {
+      "gauge_id": "07067000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07066000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.456596374908 37.0226554874997]"
+    },
+    {
+      "gauge_id": "07068000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07066000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-90.8989028932073 36.7995414734546]"
+    },
+    {
+      "gauge_id": "07071500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07071500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-91.1250839230431 36.6922798159172]"
+    },
+    {
+      "gauge_id": "07148400",
+      "stratum": "semi_arid",
+      "group_id": "camels_07148400",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.7507934565007 36.8158798215646]"
+    },
+    {
+      "gauge_id": "07184000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07184000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-95.0307693477658 37.3336257933201]"
+    },
+    {
+      "gauge_id": "07197000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07196900",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-94.4193038939483 35.7672615053593]"
+    },
+    {
+      "gauge_id": "07226500",
+      "stratum": "semi_arid",
+      "group_id": "camels_07226500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-103.847221374308 35.680961608664]"
+    },
+    {
+      "gauge_id": "07261000",
+      "stratum": "humid_lowland",
+      "group_id": "camels_07261000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-92.3078918451849 35.3773231503423]"
+    },
+    {
+      "gauge_id": "07292500",
+      "stratum": "humid_lowland",
+      "group_id": "camels_07291000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-90.5034713745561 31.6325302121344]"
+    },
+    {
+      "gauge_id": "07299670",
+      "stratum": "semi_arid",
+      "group_id": "camels_07299670",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-100.003921508858 34.265815734967]"
+    },
+    {
+      "gauge_id": "07301410",
+      "stratum": "semi_arid",
+      "group_id": "camels_07301410",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-100.493911743323 35.5934066776023]"
+    },
+    {
+      "gauge_id": "07301500",
+      "stratum": "semi_arid",
+      "group_id": "camels_07301410",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.9319610592485 35.5364265438777]"
+    },
+    {
+      "gauge_id": "07315200",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_07315200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.0178527827412 33.6145591739141]"
+    },
+    {
+      "gauge_id": "07362100",
+      "stratum": "humid_lowland",
+      "group_id": "camels_07362100",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.0582733149488 33.3000984189953]"
+    },
+    {
+      "gauge_id": "08013000",
+      "stratum": "humid_lowland",
+      "group_id": "camels_08013000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-92.8559036254482 31.4188842769676]"
+    },
+    {
+      "gauge_id": "08023080",
+      "stratum": "humid_lowland",
+      "group_id": "camels_08023080",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-93.7803268431006 32.0920639037992]"
+    },
+    {
+      "gauge_id": "08066300",
+      "stratum": "humid_lowland",
+      "group_id": "camels_08066300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-94.6676330566303 30.4998130795243]"
+    },
+    {
+      "gauge_id": "08079600",
+      "stratum": "semi_arid",
+      "group_id": "camels_08079600",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-101.69404602002 33.3126144407359]"
+    },
+    {
+      "gauge_id": "08086212",
+      "stratum": "semi_arid",
+      "group_id": "camels_08086212",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.1381073002687 32.5941886905032]"
+    },
+    {
+      "gauge_id": "08086290",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08086290",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.894065856475 32.4884452822068]"
+    },
+    {
+      "gauge_id": "08155200",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08155200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.0859985350545 30.2065753935383]"
+    },
+    {
+      "gauge_id": "08164000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08164000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-97.2136077885546 29.2888507842271]"
+    },
+    {
+      "gauge_id": "08164300",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08164300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-96.8134689329298 29.4607238770679]"
+    },
+    {
+      "gauge_id": "08171300",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08171300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-98.3076629636017 29.9747600552905]"
+    },
+    {
+      "gauge_id": "08175000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08175000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-97.412376403669 29.2528572078864]"
+    },
+    {
+      "gauge_id": "08176900",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08176900",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-97.2565536498916 28.9638023376252]"
+    },
+    {
+      "gauge_id": "08178880",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08178880",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.173309326121 29.8516044619113]"
+    },
+    {
+      "gauge_id": "08189500",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_08189500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-97.3181610105539 28.4043560028884]"
+    },
+    {
+      "gauge_id": "08194200",
+      "stratum": "semi_arid",
+      "group_id": "camels_08194200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-99.0024490360017 27.9842529294884]"
+    },
+    {
+      "gauge_id": "09430500",
+      "stratum": "semi_arid",
+      "group_id": "camels_09430500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-107.80933380107 33.6045303344942]"
+    },
+    {
+      "gauge_id": "09484600",
+      "stratum": "semi_arid",
+      "group_id": "camels_09484600",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-110.819221495528 31.9011726383205]"
+    },
+    {
+      "gauge_id": "09494000",
+      "stratum": "semi_arid",
+      "group_id": "camels_09492400",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-110.132232665918 33.7229537964338]"
+    },
+    {
+      "gauge_id": "09505800",
+      "stratum": "semi_arid",
+      "group_id": "camels_09505800",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-111.567810058196 34.5370826718944]"
+    },
+    {
+      "gauge_id": "09513780",
+      "stratum": "semi_arid",
+      "group_id": "camels_09513780",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-112.129631042903 33.9503211974689]"
+    },
+    {
+      "gauge_id": "10172700",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_10172700",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-112.288055419934 39.974071502791]"
+    },
+    {
+      "gauge_id": "10242000",
+      "stratum": "semi_arid",
+      "group_id": "camels_10242000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-113.16773986842 37.9388427734725]"
+    },
+    {
+      "gauge_id": "10249300",
+      "stratum": "semi_arid",
+      "group_id": "camels_10249300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-117.064880370377 38.8943710329679]"
+    },
+    {
+      "gauge_id": "10310500",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_10310500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-119.820121765552 39.1062088010933]"
+    },
+    {
+      "gauge_id": "10336740",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_10336740",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-119.895385742835 39.0580139162934]"
+    },
+    {
+      "gauge_id": "10396000",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_10396000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-118.708984374948 42.4922523495126]"
+    },
+    {
+      "gauge_id": "11151300",
+      "stratum": "semi_arid",
+      "group_id": "camels_11151300",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-121.01504516652 36.3741607664995]"
+    },
+    {
+      "gauge_id": "11176400",
+      "stratum": "semi_arid",
+      "group_id": "camels_11176400",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-121.564071655572 37.346042632994]"
+    },
+    {
+      "gauge_id": "11253310",
+      "stratum": "semi_arid",
+      "group_id": "camels_11253310",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-120.480674743899 36.4455375673362]"
+    },
+    {
+      "gauge_id": "11266500",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_11264500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-119.443664550471 37.8610115048583]"
+    },
+    {
+      "gauge_id": "11274500",
+      "stratum": "semi_arid",
+      "group_id": "camels_11274500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-121.096763611113 37.2623062133789]"
+    },
+    {
+      "gauge_id": "11274630",
+      "stratum": "semi_arid",
+      "group_id": "camels_11274630",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-121.257125855326 37.4959220897191]"
+    },
+    {
+      "gauge_id": "11383500",
+      "stratum": "wet_maritime",
+      "group_id": "camels_11383500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-121.894149778721 39.9612846376263]"
+    },
+    {
+      "gauge_id": "11482500",
+      "stratum": "wet_maritime",
+      "group_id": "camels_11482500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-123.815040588309 40.8088836670169]"
+    },
+    {
+      "gauge_id": "12010000",
+      "stratum": "wet_maritime",
+      "group_id": "camels_12010000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-123.756523131946 46.4291992185292]"
+    },
+    {
+      "gauge_id": "12167000",
+      "stratum": "wet_maritime",
+      "group_id": "camels_12167000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-122.012039184952 48.3055648800967]"
+    },
+    {
+      "gauge_id": "13161500",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_13161500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-115.535331726308 41.5218353272565]"
+    },
+    {
+      "gauge_id": "13310700",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_13310700",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-115.628868103232 44.7269973758263]"
+    },
+    {
+      "gauge_id": "13331500",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_13331500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-117.69130706747 45.3256034853987]"
+    },
+    {
+      "gauge_id": "13340000",
+      "stratum": "snow_dominated_mountain",
+      "group_id": "camels_13337000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-116.077812194401 46.5574302677068]"
+    },
+    {
+      "gauge_id": "14020000",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_14020000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-118.106513977587 45.7692985536221]"
+    },
+    {
+      "gauge_id": "14096850",
+      "stratum": "continental_or_mixed",
+      "group_id": "camels_14096850",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-121.392211914121 44.946975707714]"
+    },
+    {
+      "gauge_id": "14154500",
+      "stratum": "wet_maritime",
+      "group_id": "camels_14154500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-122.8093643195 43.731475830247]"
+    },
+    {
+      "gauge_id": "14185000",
+      "stratum": "wet_maritime",
+      "group_id": "camels_14185000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-122.283782959303 44.307727813626]"
+    },
+    {
+      "gauge_id": "14236200",
+      "stratum": "wet_maritime",
+      "group_id": "camels_14236200",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-122.287864684743 46.5396194455056]"
+    },
+    {
+      "gauge_id": "14301000",
+      "stratum": "wet_maritime",
+      "group_id": "camels_14301000",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "MultiPolygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-123.42954254175 46.0653648380342]"
+    },
+    {
+      "gauge_id": "14305500",
+      "stratum": "wet_maritime",
+      "group_id": "camels_14305500",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-123.798477173079 44.9197006228767]"
+    },
+    {
+      "gauge_id": "14316700",
+      "stratum": "wet_maritime",
+      "group_id": "camels_14316700",
+      "grouping_geometry_status": "repaired_proxy_only",
+      "geometry_type": "Polygon",
+      "reason": "Ring Self-intersection",
+      "native_validation_detail": "Ring Self-intersection[-122.49935913054 43.4768791200199]"
+    }
+  ],
+  "disposition": "Retain the approved proxy-only grouping and provisional eligibility for review."
+}

@@ -1,0 +1,88 @@
+{
+  "operation": "stage_03_camels_index",
+  "schema_version": 1,
+  "status": "stopped",
+  "gate_a": "CONDITIONAL PASS",
+  "gate_b": "PENDING",
+  "archive_body_cap_bytes": 4194304,
+  "archive_body_bytes_observed_this_run": 0,
+  "rainfall_archive_body_bytes": 0,
+  "archive_members_opened": 0,
+  "protected_outcomes_accessed": false,
+  "outputs": {
+    "outputs/tables/stage_03_camels_index_native_geometry.json": {
+      "sha256": "5fed62685ead0f993cb1c7b16dd4ac81fe994446e5ebe129017510c318c068cf",
+      "bytes": 57231
+    }
+  },
+  "native_geometry": {
+    "failed_native_geometry_count": 163,
+    "affected_group_count": 151,
+    "counts_by_reason": {
+      "Ring Self-intersection": 163
+    }
+  },
+  "cache_inspection": [
+    {
+      "source": "colab_memory_tail",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/interim/stage_02/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/interim/stage_02_data_feasibility/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/interim/stage_03_catchment_screen/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/raw/camels/camels_v1p2_archive_tail.zip",
+      "status": "unavailable"
+    },
+    {
+      "source": "data/raw/camels/basin_timeseries_v1p2_metForcing_obsFlow.zip",
+      "status": "unavailable"
+    }
+  ],
+  "catalog_attempts": [
+    {
+      "url": "https://zenodo.org/api/records/15529996/files",
+      "http_status": 200
+    }
+  ],
+  "provider_catalog": {
+    "method": "zenodo_files_api",
+    "size_bytes": 3406626583,
+    "checksum": "md5:8e9a466710e8270b58f01d332a87184f",
+    "metadata_url": "https://zenodo.org/api/records/15529996/files"
+  },
+  "head_attempts": [
+    {
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "status_code": 200,
+      "headers": {
+        "Content-Length": "3406626583",
+        "Last-Modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "Retry-After": "60"
+      }
+    },
+    {
+      "url": "https://zenodo.org/records/15529996/files/basin_timeseries_v1p2_metForcing_obsFlow.zip?download=1",
+      "status_code": 200,
+      "headers": {
+        "Content-Length": "3406626583",
+        "Last-Modified": "Mon, 30 Nov 2026 22:46:25 GMT",
+        "Retry-After": "59"
+      }
+    }
+  ],
+  "error": "RuntimeError: Live archive metadata did not verify the expected size and HTTP byte-range support.",
+  "wall_seconds": 5.175,
+  "peak_rss_bytes": 838316032,
+  "archive_body_bytes_charged_cumulative": 0,
+  "archive_body_bytes_observed_cumulative": 0
+}
