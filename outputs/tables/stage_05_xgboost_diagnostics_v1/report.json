@@ -1,0 +1,63 @@
+{
+  "diagnostic_features": [
+    "precipitation_t",
+    "precipitation_prior_7d_excluding_t",
+    "daymet_tmin_c_mean_30d",
+    "elev_mean",
+    "slope_mean"
+  ],
+  "figures": {
+    "outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_event_hydrographs.png": "591de8a39c85554114c750a63e3aa0239639e0391ca67f9f160062b2083c08e2",
+    "outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_observed_vs_predicted.png": "6a9d91e4b4100bb8d81b7039382d1c2a4686f5e93b325326dcbc3c686b19238a",
+    "outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_residuals.png": "5abac492fedb1387334fa01af585ce6b4db69de2bc8cd9645ff04d05f21f2146"
+  },
+  "fit_audit_sha256": "dadbe6a62ae554d16627feff5f36c1dbbb50eac708f69c31802030cfd4c496d6",
+  "freeze_sha256": "fd088783c800a0a7cc4e43b46a57dd7bcf962e2c3510396a7cc7c6f70b63a2ff",
+  "matplotlib": "3.10.0",
+  "peak_rss_bytes": 365719552,
+  "provenance": {
+    "notebooks/colab_stage_05_xgboost_diagnostics.py": "b924041dec10b2812ab5b1c657bcd927133f21b4f6be63391e5eca95ef1f3787",
+    "notebooks/stage_04_baseline_figures.py": "2eab4e9d9a1cf279af47eb1aef639298422405a5c8fa0fad9b4e4ded96db253b",
+    "notebooks/stage_05_xgboost_figures.py": "b07683da576113a441909ca534f54f4c1ce3b32e1a51df486b7e4ec36daaaee7",
+    "src/evaluation/xgboost_diagnostics.py": "36dc86f72cb91593a0ab12359ad11b0b6347157e1652349dcb4a67b19775a3de"
+  },
+  "runtime_seconds": 49.605,
+  "scope": {
+    "external_data_downloads": 0,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "score_sha256": "a38b1274c6c0d621a95c13771ec786efaa792784f9d33ec463c77e8e75189a6d",
+  "scored_case_sha256": "31fc037cc0c1930a34546da147a74f49372732e3e7fd7fff393a97bc16a13ac7",
+  "spatial_days": 152431,
+  "spatial_gauges": 27,
+  "status": "passed",
+  "tables": {
+    "hydrograph_windows.csv": {
+      "rows": 5,
+      "sha256": "0c178b20842fe185d348d9fa8cc4b7c51a2ff504376ebfc12b7baff02f62fb02"
+    },
+    "named_gauge_failures.csv": {
+      "rows": 84,
+      "sha256": "5c09bd9eee3b7ebdb77519e7d8bfe40ac4cd130c668a9e2cca576106c9983d56"
+    },
+    "residual_fit_support.csv": {
+      "rows": 4,
+      "sha256": "d2e05a73299c0e411b817cf0c611e01838062e2f1c8dbf81ecd2eea135cba701"
+    },
+    "residuals_by_predictor_bin.csv": {
+      "rows": 152,
+      "sha256": "91f32de6c957e6ca67d5cd61b204a633857010a9b65dd653f41a487dd234f858"
+    },
+    "residuals_by_rainfall_bin_pair.csv": {
+      "rows": 96,
+      "sha256": "0a3e9a196a2be10a412f506fb1694d0837e4f398affb035d0a9a6aa32ad6edf1"
+    }
+  },
+  "task": "05.7",
+  "training_quantiles": [
+    0.25,
+    0.5,
+    0.75
+  ]
+}

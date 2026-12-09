@@ -2,7 +2,7 @@
 
 ### Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction, High-Flow Reliability, and Spatial Generalization
 
-The development baselines and Stage 04 feasibility assessment are complete. The assessment recommends a conditional pass for controlled modelling. Gate B and Stage 05 authorization await review. [Stage 04 handoff](docs/stage_04_closure_handoff.md)
+Stage 04 closed conditionally. Gates A and B received conditional passes. Stage 05 completed all 19 paired XGBoost development folds and the failure diagnostics. [Stage 05 closure handoff](docs/stage_05_closure_handoff.md)
 
 ## About the project
 
@@ -121,7 +121,7 @@ The models estimate observed discharge depth in mm/day on study-day label `t+1`,
 
 The one-day lead refers to retrospective calendar labels. The actual observation windows and latest contributing observations remain unresolved.
 
-## Planned machine learning experiments
+## Machine learning experiments
 
 | Experiment | Model | Precipitation source |
 |---|---|---|
@@ -130,7 +130,7 @@ The one-day lead refers to retrospective calendar labels. The actual observation
 | E3 | Regional PyTorch LSTM | Daymet |
 | E4 | Regional PyTorch LSTM | PARDIG-LR |
 
-The verified development baselines are a basin-balanced regional median fitted on training targets and two Ridge regressions using the same 28-feature weather and terrain representation. XGBoost and LSTM are proposed follow-up experiments. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost proposal](docs/stage_05_xgboost_proposal.md) · [LSTM proposal](docs/stage_06_lstm_proposal.md)
+The verified development baselines are a basin-balanced regional median fitted on training targets and two Ridge regressions using the same 28-feature weather and terrain representation. The authorized XGBoost experiments retain those features and development roles. The proposed LSTM experiments await separate authorization. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost protocol](docs/stage_05_xgboost_protocol.md) · [LSTM proposal](docs/stage_06_lstm_proposal.md)
 
 Each paired precipitation-source comparison will use identical evaluation cases, streamflow targets, shared weather variables, static predictors and data splits.
 
@@ -166,6 +166,12 @@ High-flow scoring uses observed discharge strictly above each basin-fold's 95th 
 
 ## Current results
 
+### Verified Stage 05 XGBoost scores
+
+Both XGBoost arms improved all-flow MAE against their matching Ridge fits in the spatial, temporal and combined designs. Across 27 spatial holdout basins, equal-basin all-flow MAE fell from 1.696 to 1.289 mm/day for Daymet and from 1.964 to 1.392 mm/day for PARDIG-LR. High-flow MAE was 7.722 and 8.130 mm/day respectively. The paired spatial intervals for the source difference include zero at both block lengths. [Stage 05 scores and paired intervals](docs/stage_05_xgboost_scoring_evidence.md)
+
+Both XGBoost arms reduced raw negative predictions and absolute peak-magnitude errors. Mean peaks remained underpredicted in both arms. [Observed versus predicted](outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_observed_vs_predicted.png) · [Spatial residuals](outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_residuals.png) · [Representative hydrographs](outputs/figures/stage_05_xgboost_handoff_v1/spatial_event_hydrographs.png)
+
 ### Verified Stage 04 baselines
 
 Equal-basin mean absolute error in mm/day on Population A with the primary discharge quality mask. Lower values indicate less prediction error.
@@ -179,7 +185,7 @@ Equal-basin mean absolute error in mm/day on Population A with the primary disch
 | Combined | All flows | 75,967 | 2.060 | 1.769 | 2.097 |
 | Combined | High flows | 3,046 | 12.593 | 8.600 | 9.489 |
 
-Both Ridge arms beat the regional median on high-flow MAE in all three designs. On spatial holdouts, Daymet improved high-flow MAE in 23 of 27 basins and PARDIG-LR in 22. All-flow improvements were less consistent, with gains in 12 and 11 basins, respectively. PARDIG-LR's combined all-flow MAE was 0.038 mm/day higher than the median. Both arms continued to underpredict observed peaks. These results describe the matched development Ridge configurations. Precipitation measurement accuracy and performance with XGBoost or LSTM remain open. [Baseline results and paired uncertainty](docs/stage_04_6_baseline_handoff.md)
+Both Ridge arms beat the regional median on high-flow MAE in all three designs. On spatial holdouts, Daymet improved high-flow MAE in 23 of 27 basins and PARDIG-LR in 22. All-flow improvements were less consistent, with gains in 12 and 11 basins, respectively. PARDIG-LR's combined all-flow MAE was 0.038 mm/day higher than the median. Both arms continued to underpredict observed peaks. [Baseline results and paired uncertainty](docs/stage_04_6_baseline_handoff.md)
 
 ### Sensitivity experiments
 
@@ -195,7 +201,7 @@ Six controlled analyses examined precipitation accumulation and day boundaries, 
 - Verified 395 processing checkpoints.
 - Reconciled 31,050 records against previously accepted reference datasets.
 - Integrated elevation and slope without modifying original daily records.
-- The Stage 04 evidence audit verified 221 artifact hashes. The latest repository test suite passed all 146 tests. [Integrity manifest](outputs/tables/stage_04_8_integrity_v1.json)
+- The Stage 04 evidence audit verified 221 artifact hashes. The Stage 04 test suite passed all 146 tests. [Integrity manifest](outputs/tables/stage_04_8_integrity_v1.json)
 
 ### Missing discharge observations
 
@@ -256,8 +262,8 @@ The study evaluates retrospective prediction. Operational availability requires 
 | 02 | Data-access feasibility | Closed conditional |
 | 02A | Scientific timing audit | Completed |
 | 03 | Data engineering and quality assurance | Closed conditional |
-| 04 | Exploratory data analysis and predictive feasibility | Task 04.8 complete, stage closure pending |
-| 05 | XGBoost experiments | Proposal ready, authorization pending |
+| 04 | Exploratory data analysis and predictive feasibility | Closed conditional |
+| 05 | XGBoost experiments | Complete, Master Chat closure review pending |
 | 06 | LSTM experiments | Proposed for later review |
 | 07 | Scientific evaluation and interpretation | Pending |
 | 08 | Research reporting and publication | Pending |
@@ -267,11 +273,11 @@ The study evaluates retrospective prediction. Operational availability requires 
 | Gate | Purpose | Status |
 |---|---|---|
 | A | Scientific and data feasibility | Conditional pass |
-| B | Predictive feasibility | Pending decision, conditional pass recommended |
+| B | Predictive feasibility | Conditional pass |
 | C | Final experiment and evaluation protocol freeze | Pending |
 | D | Final scientific evidence review | Pending |
 
-The next decision is Stage 04 closure, Gate B disposition and separate authorization for Stage 05 development. [Closure handoff](docs/stage_04_closure_handoff.md)
+All 38 Stage 05 inner partitions support model selection. The S1 benchmark verified 14 fits and 40,278 paired held-out predictions. The saved checkpoint was reused in a fresh process without starting a fit. [S1 benchmark receipt](outputs/tables/stage_05_xgboost_v1/S1/report.json)
 
 ## Reproducibility and agentic AI
 
@@ -364,7 +370,8 @@ hydroshift_us/
 | [Stage 04 baseline results](docs/stage_04_6_baseline_handoff.md) | Development metrics, paired uncertainty and failure analysis |
 | [Stage 04 sensitivity evidence](docs/stage_04_7_sensitivity_evidence.md) | Results from all six controlled sensitivity analyses |
 | [Stage 04 feasibility assessment](docs/stage_04_8_predictive_feasibility.md) | Gate B recommendation and decision matrix |
-| [Stage 05 XGBoost proposal](docs/stage_05_xgboost_proposal.md) | Proposed regional experiments and bounded selection |
+| [Stage 05 XGBoost protocol](docs/stage_05_xgboost_protocol.md) | Authorized regional experiments, nested selection and controls |
+| [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) | Verified results and Stage 06 authorization request |
 | [Stage 06 LSTM proposal](docs/stage_06_lstm_proposal.md) | Proposed sequence model, training controls and compute plan |
 
 ## Getting started

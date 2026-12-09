@@ -1,0 +1,180 @@
+{
+  "additional_area_flags": [
+    "02300700",
+    "06154410",
+    "10258000",
+    "11180500",
+    "11299600",
+    "12147600"
+  ],
+  "connectivity_groups": 624,
+  "evidence_pins": {
+    "docs/stage_04_8_predictive_feasibility.md": "06dff5051f6ca9e539c1f6c2e1e27f8aa0bdbd65650c000691cf0117597a64b2",
+    "docs/stage_04_closure_handoff.md": "5cb4abeefca16aa1342479f0fe9d6e42c554e3c0755cc87d333750f44a73a269",
+    "docs/stage_05_xgboost_proposal.md": "be9844bd79e964a2f545c98b853343a67dc27b0a6417582590b60e8622d6dde2",
+    "outputs/tables/stage_04_8_integrity_v1.json": "c3a016e3bc8a4ab694ef76a8ec8e98be45f44ebc69f16a25132c52f4dfed95a7"
+  },
+  "fallback_configuration": {
+    "max_depth": 4,
+    "rounds": 256
+  },
+  "fallback_folds": [],
+  "features": {
+    "feature_count": 28,
+    "matrix_sha256": {
+      "E1": "7492e0aa5a2aad8656ea0d1749e8e4523ad4e31665f93e624308d17f41dffaef",
+      "E2": "d222f9969e0c0fff6c38ce92904fff1ebee2806fb35f6845ae17809930de6803",
+      "shared_columns": "f28e3dc53b4319e9f6bcd063608d9c8f01e07327469f1bb331befe3c2ed69f48"
+    },
+    "predictor_keys": 155358,
+    "shared_feature_count": 18
+  },
+  "inner_partitions": 38,
+  "input_pins": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "outer_folds": {
+    "combined": 12,
+    "spatial": 4,
+    "temporal": 3
+  },
+  "population_A_gauges": 27,
+  "population_B_gauges": 21,
+  "primary_holds": [
+    "05057200",
+    "10166430",
+    "14137000"
+  ],
+  "protected_candidate_groups": 443,
+  "provenance": {
+    "configs/stage_05_xgboost_v1.json": "f5fb98f00a8afe2fccecc04daa8fd4be23f39eda84f13b018f08e0809db94625",
+    "docs/stage_05_xgboost_protocol.md": "0898523ea49e726622523770bb27aa55eab5cffcf22872cc73f20a92d7d19fca",
+    "notebooks/colab_stage_05_xgboost_freeze.py": "c341bfb69f24cc243201aef9affec281460bcce38c84601039b71ef5e06fa083",
+    "src/evaluation/xgboost_splits.py": "7a444e9bcca9eae343c182270ab7c95e320dcf81699ab21d958b14887c234556"
+  },
+  "scheduled_fits": {
+    "inner": 228,
+    "outer": 38,
+    "total": 266
+  },
+  "scope": {
+    "external_data_downloads": 0,
+    "model_fits": 0,
+    "outer_scoring_thresholds_computed": 0,
+    "protected_evaluation_splits_written": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "stage": "protocol_freeze",
+  "status": "passed",
+  "tables": {
+    "feature_inventory.csv": {
+      "rows": 28,
+      "sha256": "a62f0d1374418a7d9069f18bb3e4f87473da1ecd112a2513bf7cf2975833720d"
+    },
+    "fit_schedule.csv": {
+      "rows": 19,
+      "sha256": "2a53742aa8dfac27b8804bd99f147b3cb998974da768b387c1c499f0548ac4f0"
+    },
+    "inner_partition_support.csv": {
+      "rows": 38,
+      "sha256": "747a4510b0b3b0e34eaf8c8195747e3196d07a150e0f76e80ef1094acc430663"
+    },
+    "inner_roles.csv": {
+      "rows": 972,
+      "sha256": "abdd0a90b636e232712d1df63efbbbe2c95fcfbeb9505d22b868d8a6684eb3b9"
+    },
+    "inner_validation_basin_support.csv": {
+      "rows": 326,
+      "sha256": "9960f771ac8c723a365514ce75f421835ca3800d95440a9c29c532abb8136cc5"
+    },
+    "outer_key_audit.csv": {
+      "rows": 19,
+      "sha256": "195f6db0194aa6a14116d8682d13dd2c133428f764ee76883db8121a63003736"
+    },
+    "outer_roles.csv": {
+      "rows": 594,
+      "sha256": "d961267942bcc2fb3786284ad8c921f496d656c2438e4002187cfa700974fb45"
+    }
+  },
+  "task": "05.1\u201305.2",
+  "undersupported_basin_roles": [
+    {
+      "design": "temporal",
+      "fold": "T3",
+      "gauge_id": "06154410",
+      "included_in_selection": false,
+      "inner": "I1",
+      "observed_dates": 0
+    },
+    {
+      "design": "temporal",
+      "fold": "T3",
+      "gauge_id": "06154410",
+      "included_in_selection": false,
+      "inner": "I2",
+      "observed_dates": 0
+    },
+    {
+      "design": "combined",
+      "fold": "S1_T3",
+      "gauge_id": "06154410",
+      "included_in_selection": false,
+      "inner": "I2",
+      "observed_dates": 0
+    },
+    {
+      "design": "combined",
+      "fold": "S2_T3",
+      "gauge_id": "06154410",
+      "included_in_selection": false,
+      "inner": "I2",
+      "observed_dates": 0
+    },
+    {
+      "design": "combined",
+      "fold": "S4_T3",
+      "gauge_id": "06154410",
+      "included_in_selection": false,
+      "inner": "I2",
+      "observed_dates": 0
+    }
+  ],
+  "unsupported_partitions": [],
+  "verified_stage_04_evidence_files": 221,
+  "version": "stage_05_xgboost_v1"
+}

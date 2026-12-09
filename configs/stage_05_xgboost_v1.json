@@ -1,0 +1,40 @@
+{
+  "version": "stage_05_xgboost_v1",
+  "evidence": {
+    "outputs/tables/stage_04_8_integrity_v1.json": "c3a016e3bc8a4ab694ef76a8ec8e98be45f44ebc69f16a25132c52f4dfed95a7",
+    "docs/stage_04_closure_handoff.md": "5cb4abeefca16aa1342479f0fe9d6e42c554e3c0755cc87d333750f44a73a269",
+    "docs/stage_04_8_predictive_feasibility.md": "06dff5051f6ca9e539c1f6c2e1e27f8aa0bdbd65650c000691cf0117597a64b2",
+    "docs/stage_05_xgboost_proposal.md": "be9844bd79e964a2f545c98b853343a67dc27b0a6417582590b60e8622d6dde2"
+  },
+  "arms": {"E1": "daymet_precip_mm", "E2": "pardig_right_mm"},
+  "history_days": 90,
+  "inner": {
+    "minimum_validation_days_per_basin": 30,
+    "spatial_buckets": 4,
+    "held_buckets": [0, 1],
+    "validation_year_offsets": [-1, 0]
+  },
+  "benchmark_outer_fold": "S1",
+  "depths": [2, 4, 6],
+  "round_checkpoints": [128, 256, 512],
+  "fallback": {"max_depth": 4, "rounds": 256},
+  "booster": {
+    "booster": "gbtree",
+    "objective": "reg:squarederror",
+    "device": "cpu",
+    "tree_method": "hist",
+    "nthread": 2,
+    "eta": 0.05,
+    "max_bin": 256,
+    "min_child_weight": 10,
+    "lambda": 1,
+    "alpha": 0,
+    "gamma": 0,
+    "subsample": 1,
+    "colsample_bytree": 1,
+    "colsample_bylevel": 1,
+    "colsample_bynode": 1,
+    "seed": 20261209
+  },
+  "fit_ceiling": {"inner": 228, "outer": 38, "total": 266}
+}

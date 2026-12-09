@@ -1,0 +1,11 @@
+{
+  "diagnostic_sha256": "f3e5be040fca8b44194ba5ef073ecd95f042c0a32d1b814fdcb5c10a8e04452c",
+  "figure": "outputs/figures/stage_05_xgboost_handoff_v1/spatial_event_hydrographs.png",
+  "figure_sha256": "426a1656ad89ad4b9ccbe57ad2ad9a5feec2d657157a52487d405516a5bf9d41",
+  "matplotlib": "3.9.0",
+  "plotted_cases": 122,
+  "renderer_sha256": "f66d061ae98fd42a49dfc5f5e213969cb55d4e6801259a9bcb604e7b72fc574f",
+  "scored_case_sha256": "31fc037cc0c1930a34546da147a74f49372732e3e7fd7fff393a97bc16a13ac7",
+  "status": "passed",
+  "windows": 5
+}

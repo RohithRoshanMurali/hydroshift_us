@@ -1,0 +1,158 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "fit_manifest_sha256": "dadbe6a62ae554d16627feff5f36c1dbbb50eac708f69c31802030cfd4c496d6",
+  "interval_rows": 480,
+  "peak_rss_bytes": 393580544,
+  "primary_scores": [
+    {
+      "B1_MAE_mm_day": 1.7692778671547476,
+      "B2_MAE_mm_day": 2.097027548513713,
+      "E1_MAE_mm_day": 1.426731967432137,
+      "E2_MAE_mm_day": 1.5420779309876338,
+      "complete_events_scored": 0,
+      "design": "combined",
+      "flow": "all_flow",
+      "reference_MAE_mm_day": 2.0595294293028035,
+      "scored_basins": 27,
+      "scored_days": 75967
+    },
+    {
+      "B1_MAE_mm_day": 8.59959697868147,
+      "B2_MAE_mm_day": 9.489382298264754,
+      "E1_MAE_mm_day": 7.869681565246012,
+      "E2_MAE_mm_day": 8.171548281922087,
+      "complete_events_scored": 899,
+      "design": "combined",
+      "flow": "high_flow",
+      "reference_MAE_mm_day": 12.592823000856168,
+      "scored_basins": 26,
+      "scored_days": 3046
+    },
+    {
+      "B1_MAE_mm_day": 1.695872247387684,
+      "B2_MAE_mm_day": 1.9644362809019993,
+      "E1_MAE_mm_day": 1.2886801229468252,
+      "E2_MAE_mm_day": 1.3921892508616647,
+      "complete_events_scored": 0,
+      "design": "spatial",
+      "flow": "all_flow",
+      "reference_MAE_mm_day": 2.0424907201909743,
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "B1_MAE_mm_day": 8.46880738211361,
+      "B2_MAE_mm_day": 9.298379280869247,
+      "E1_MAE_mm_day": 7.721696952931311,
+      "E2_MAE_mm_day": 8.129678710155327,
+      "complete_events_scored": 1832,
+      "design": "spatial",
+      "flow": "high_flow",
+      "reference_MAE_mm_day": 12.589981491969164,
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "B1_MAE_mm_day": 1.6775010145452118,
+      "B2_MAE_mm_day": 1.9124242991471665,
+      "E1_MAE_mm_day": 1.0000236788663848,
+      "E2_MAE_mm_day": 1.0974986031506335,
+      "complete_events_scored": 0,
+      "design": "temporal",
+      "flow": "all_flow",
+      "reference_MAE_mm_day": 2.0519423590430343,
+      "scored_basins": 27,
+      "scored_days": 75967
+    },
+    {
+      "B1_MAE_mm_day": 8.27988443444615,
+      "B2_MAE_mm_day": 9.162380901637246,
+      "E1_MAE_mm_day": 6.190423307892669,
+      "E2_MAE_mm_day": 6.350087761329918,
+      "complete_events_scored": 899,
+      "design": "temporal",
+      "flow": "high_flow",
+      "reference_MAE_mm_day": 12.5856189684748,
+      "scored_basins": 26,
+      "scored_days": 3046
+    }
+  ],
+  "provenance": {
+    "notebooks/colab_stage_05_xgboost_score.py": "a8122641b3f120997cf174c47f749b7b73c6c1fa54cb6686c752e242437ce29c",
+    "src/evaluation/baseline_results.py": "29c2441f5925b2215a8b5f0a411c13efde426353f52a27c9ff442507c2cd5537",
+    "src/evaluation/baseline_uncertainty.py": "b969c3306bc9646f3b0a8ad2ebd28e805c2f519004c0704feaab52e960f9b995",
+    "src/evaluation/development_scoring.py": "0f52901d8528ec6acf6a6eee7dc49425d1f4e03c30e059d3b3a7dc091c8bd49d"
+  },
+  "report_file": "outputs/tables/stage_05_xgboost_scores_v1/report.json",
+  "runtime_seconds": 49.956,
+  "scope": {
+    "external_data_downloads": 0,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scorable_cases": {
+    "combined": 75967,
+    "spatial": 152431,
+    "temporal": 75967
+  },
+  "scored_case_file": "outputs/predictions/stage_05_xgboost_scores_v1/scored_cases.csv.gz",
+  "scored_case_sha256": "31fc037cc0c1930a34546da147a74f49372732e3e7fd7fff393a97bc16a13ac7",
+  "stage": "score",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 3780,
+      "sha256": "c79155844185a9ea1f1387399524407637592062b86199cf2e021fad26cdbd77"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 1620,
+      "sha256": "ec5eceaec0fc93e0f6a43fd76e4fa110a1c91ab7f058b2ff60442abf34acd513"
+    },
+    "design_summary.csv": {
+      "rows": 120,
+      "sha256": "e709b0e0e7ca9b24a519c11ee5aa9aa4587e1dff02699f8a0546d198a5e00f11"
+    },
+    "fold_summary.csv": {
+      "rows": 760,
+      "sha256": "ddd0f68244024300ebc9acd94daa74486700a845b539eec005c86e7cafdf488a"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 189,
+      "sha256": "13511908da535d648d2b75573923932f52cc5f524b39ef514b6df9790573bcae"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 600,
+      "sha256": "b7ebfac4543e9d190a815a975e748c6d1ed4d748b1c03a979e3b3a35c9f232e0"
+    },
+    "model_hydroclimatic_summary.csv": {
+      "rows": 600,
+      "sha256": "2331c876ccb0153bc2727c948cbdbdc56fab3fb1d6d6442e127a41f3ef141a18"
+    },
+    "model_summary.csv": {
+      "rows": 120,
+      "sha256": "98f4a582a45e6c22e9fd88e968258d7f2c69c9473c2a34eaa33ceba9144a191a"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 480,
+      "sha256": "46805f41c4b9cd85efac02a87cd8aa2ef76bb9697d0a5e99f977920fa7fe02a4"
+    },
+    "peak_event_scores.csv": {
+      "rows": 34950,
+      "sha256": "7a6c72598e07fa6ac60199e31beb4d8851bf0a0ef40ce5ccc0a5107a46907d24"
+    },
+    "raw_negative_diagnostics.csv": {
+      "rows": 2268,
+      "sha256": "6162007604a5f742dd62ec7229df5bf4cf7e8f0ecf847baab3abcb6618217b1d"
+    },
+    "raw_negative_summary.csv": {
+      "rows": 72,
+      "sha256": "c15d47b7e80c30c79ad35c187bd6cbe2bd11c4299f54a237cccf532b7490649d"
+    },
+    "window_summary.csv": {
+      "rows": 240,
+      "sha256": "490d104b551599d348b24e3fb14d42e2ef808ec84a5482c16834909e2af96a56"
+    }
+  },
+  "task": "05.6",
+  "verified_prediction_keys": 313146
+}
