@@ -1,7 +1,8 @@
-
 # HydroShift-US
 
 ### Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction, High-Flow Reliability, and Spatial Generalization
+
+The development baselines and Stage 04 feasibility assessment are complete. The assessment recommends a conditional pass for controlled modelling. Gate B and Stage 05 authorization await review. [Stage 04 handoff](docs/stage_04_closure_handoff.md)
 
 ## About the project
 
@@ -37,8 +38,9 @@ The development dataset covers 30 catchments across five hydroclimatic regimes i
 | Hydroclimatic regimes | 5 |
 | Daily basin records | 175,320 |
 | Source-eligible prediction pairs | 172,289 |
-| Primary modelling candidate catchments | 27 |
-| Candidate prediction pairs | 154,834 |
+| Primary modelling population (A) | 27 catchments |
+| Spatial-support sensitivity population (B) | 21 catchments |
+| Population A candidate prediction pairs | 154,834 |
 | Meteorological coverage | 100% |
 | PARDIG-LR temporal resolution | 15 minutes |
 | PARDIG-LR spatial resolution | Approximately 0.1° |
@@ -66,7 +68,7 @@ The development population includes catchments representing:
 - Humid lowland environments.
 - Continental and mixed-season environments.
 
-The population is designed to investigate diverse hydrological responses. It is not intended to represent the statistical distribution of every US catchment.
+The development cohort spans these regimes to study different hydrological responses. Representation varies by regime.
 
 ## Methodology
 
@@ -83,15 +85,14 @@ flowchart TD
     D --> H
     H --> I[Scientific Quality Control]
     I --> J[Development Dataset]
-    J --> K[Spatial and Temporal Validation]
-    K --> L[Daymet Experiments]
-    K --> M[PARDIG-LR Experiments]
-    L --> N[XGBoost and LSTM]
-    M --> N
-    N --> O[Streamflow Evaluation]
-    O --> P[High-Flow Reliability]
-    O --> Q[Spatial Generalization]
-    O --> R[Scientific Interpretation]
+    J --> K[Matched Development Folds]
+    K --> L[Daymet Ridge]
+    K --> M[PARDIG-LR Ridge]
+    K --> N[Training-Only Regional Median]
+    L --> O[All-Flow and High-Flow Evaluation]
+    M --> O
+    N --> O
+    O --> R[Sensitivity and Feasibility Review]
 ```
 
 ### Input variables
@@ -116,9 +117,9 @@ Released long-term Daymet climate summaries are withheld from the primary featur
 
 ### Prediction target
 
-The models estimate observed discharge depth in mm/day on study-day label `t+1`, using meteorological information labelled through day `t`.
+The models estimate observed discharge depth in mm/day on study-day label `t+1`, using 90 consecutive daily weather labels through day `t`. The reference PARDIG-LR input uses UTC right-endpoint accumulation. Training and primary scoring use discharge flags A and A:e. A-only scoring provides a sensitivity check.
 
-This is a retrospective prediction design. The nominal one-day lead does not establish a verified operational forecast horizon.
+The one-day lead refers to retrospective calendar labels. The actual observation windows and latest contributing observations remain unresolved.
 
 ## Planned machine learning experiments
 
@@ -129,10 +130,7 @@ This is a retrospective prediction design. The nominal one-day lead does not est
 | E3 | Regional PyTorch LSTM | Daymet |
 | E4 | Regional PyTorch LSTM | PARDIG-LR |
 
-Two additional development baselines will be evaluated:
-
-- Training-derived regional reference.
-- Ridge regression with meteorological history features.
+The verified development baselines are a basin-balanced regional median fitted on training targets and two Ridge regressions using the same 28-feature weather and terrain representation. XGBoost and LSTM are proposed follow-up experiments. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost proposal](docs/stage_05_xgboost_proposal.md) · [LSTM proposal](docs/stage_06_lstm_proposal.md)
 
 Each paired precipitation-source comparison will use identical evaluation cases, streamflow targets, shared weather variables, static predictors and data splits.
 
@@ -140,35 +138,52 @@ All fitted preprocessing will be restricted to the corresponding training partit
 
 ## Evaluation strategy
 
-The project investigates two forms of generalization.
+The development evaluation uses 19 frozen folds across three designs.
 
 ### Spatial generalization
 
-Entire catchment groups will be withheld from training to evaluate prediction performance in unseen watersheds.
-
-Nested and materially overlapping catchments will be grouped to reduce spatial information leakage.
+Four folds hold out whole connectivity groups to assess prediction in unseen watersheds. Nested and materially overlapping catchments stay together.
 
 ### Temporal generalization
 
-Chronological validation will evaluate prediction performance across different historical periods while respecting target-date boundaries and available weather histories.
+Three expanding-window folds train on earlier target dates and evaluate on later periods.
+
+### Combined spatial and temporal generalization
+
+Twelve folds pair the group and chronological holdouts to assess transfer to unseen catchments in later periods. Temporal and combined validation share observed evaluation cases with different training roles.
 
 ### Performance metrics
 
 | Metric | Purpose |
 |---|---|
-| MAE | Primary prediction error metric |
+| MAE | Primary error metric in mm/day, with equal weight per basin |
 | RMSE | Sensitivity to larger prediction errors |
 | NSE | Hydrological predictive efficiency |
 | KGE | Agreement in correlation, variability and bias |
 | PBIAS | Systematic overprediction or underprediction |
 
-High-flow evaluation will additionally investigate event-specific prediction errors, peak magnitude and timing.
-
-Final scoring rules and evaluation configurations will be established before accessing protected test outcomes.
+High-flow scoring uses observed discharge strictly above each basin-fold's 95th percentile. Peak magnitude and timing use matched complete event windows. Paired uncertainty uses connectivity groups and calendar blocks. Protected test outcomes remain sealed. [Development scoring protocol](docs/stage_04_scoring_protocol.md)
 
 ## Current results
 
-As of December 8, 2026, the data engineering phase has been conditionally completed.
+### Verified Stage 04 baselines
+
+Equal-basin mean absolute error in mm/day on Population A with the primary discharge quality mask. Lower values indicate less prediction error.
+
+| Validation design | Flow subset | Scored basin-days | Regional median | Daymet Ridge | PARDIG-LR Ridge |
+|---|---|---:|---:|---:|---:|
+| Spatial | All flows | 152,431 | 2.042 | 1.696 | 1.964 |
+| Spatial | High flows | 7,560 | 12.590 | 8.469 | 9.298 |
+| Temporal | All flows | 75,967 | 2.052 | 1.678 | 1.912 |
+| Temporal | High flows | 3,046 | 12.586 | 8.280 | 9.162 |
+| Combined | All flows | 75,967 | 2.060 | 1.769 | 2.097 |
+| Combined | High flows | 3,046 | 12.593 | 8.600 | 9.489 |
+
+Both Ridge arms beat the regional median on high-flow MAE in all three designs. On spatial holdouts, Daymet improved high-flow MAE in 23 of 27 basins and PARDIG-LR in 22. All-flow improvements were less consistent, with gains in 12 and 11 basins, respectively. PARDIG-LR's combined all-flow MAE was 0.038 mm/day higher than the median. Both arms continued to underpredict observed peaks. These results describe the matched development Ridge configurations. Precipitation measurement accuracy and performance with XGBoost or LSTM remain open. [Baseline results and paired uncertainty](docs/stage_04_6_baseline_handoff.md)
+
+### Sensitivity experiments
+
+Six controlled analyses examined precipitation accumulation and day boundaries, weather history length, terrain, spatial support, discharge quality and product era. Daymet retained lower spatial Ridge MAE in the primary point comparisons. The evidence supports carrying forward the 90-day history, UTC right-endpoint accumulation and both terrain features. High-flow support around the March 2014 product-vintage marker was too thin for a strong era-specific conclusion. [Sensitivity results and uncertainty](docs/stage_04_7_sensitivity_evidence.md) · [Scientific risk register](docs/stage_04_7_scientific_risk_register_v2.md)
 
 ### Verified data engineering achievements
 
@@ -180,7 +195,7 @@ As of December 8, 2026, the data engineering phase has been conditionally comple
 - Verified 395 processing checkpoints.
 - Reconciled 31,050 records against previously accepted reference datasets.
 - Integrated elevation and slope without modifying original daily records.
-- Passed all 93 repository tests.
+- The Stage 04 evidence audit verified 221 artifact hashes. The latest repository test suite passed all 146 tests. [Integrity manifest](outputs/tables/stage_04_8_integrity_v1.json)
 
 ### Missing discharge observations
 
@@ -200,7 +215,7 @@ In the initial five-catchment, 16-year dataset, changing the daily aggregation w
 
 The largest absolute daily difference was 62.45 mm.
 
-These findings demonstrate the importance of temporal aggregation conventions. Their effect on streamflow prediction performance remains to be evaluated.
+In the matched Stage 04 Ridge comparison, the spatial MAE intervals for both alternative conventions crossed zero against UTC right-endpoint. The accepted reference stays in place. [Aggregation sensitivity](docs/stage_04_7_sensitivity_evidence.md)
 
 ### Available weather histories
 
@@ -216,8 +231,6 @@ After applying the three provisional spatial-support holds:
 
 These counts precede validation-specific eligibility rules.
 
-**No final machine learning performance results are available yet.**
-
 ## Scientific limitations
 
 HydroShift-US explicitly retains the following unresolved scientific issues:
@@ -232,7 +245,7 @@ HydroShift-US explicitly retains the following unresolved scientific issues:
 
 Three development catchments remain on provisional primary-modelling hold.
 
-The study evaluates retrospective prediction and does not currently claim operational forecasting capability.
+The study evaluates retrospective prediction. Operational availability requires separate timing and provenance evidence.
 
 ## Project development status
 
@@ -243,9 +256,9 @@ The study evaluates retrospective prediction and does not currently claim operat
 | 02 | Data-access feasibility | Closed conditional |
 | 02A | Scientific timing audit | Completed |
 | 03 | Data engineering and quality assurance | Closed conditional |
-| 04 | Exploratory data analysis and predictive feasibility | In progress |
-| 05 | XGBoost experiments | Pending |
-| 06 | LSTM experiments | Pending |
+| 04 | Exploratory data analysis and predictive feasibility | Task 04.8 complete, stage closure pending |
+| 05 | XGBoost experiments | Proposal ready, authorization pending |
+| 06 | LSTM experiments | Proposed for later review |
 | 07 | Scientific evaluation and interpretation | Pending |
 | 08 | Research reporting and publication | Pending |
 
@@ -254,11 +267,11 @@ The study evaluates retrospective prediction and does not currently claim operat
 | Gate | Purpose | Status |
 |---|---|---|
 | A | Scientific and data feasibility | Conditional pass |
-| B | Predictive feasibility | Pending |
+| B | Predictive feasibility | Pending decision, conditional pass recommended |
 | C | Final experiment and evaluation protocol freeze | Pending |
 | D | Final scientific evidence review | Pending |
 
-The current focus is development-only exploratory analysis, hydrological process understanding, predictor adequacy and validation design.
+The next decision is Stage 04 closure, Gate B disposition and separate authorization for Stage 05 development. [Closure handoff](docs/stage_04_closure_handoff.md)
 
 ## Reproducibility and agentic AI
 
@@ -347,6 +360,12 @@ hydroshift_us/
 | [Stage 03 daily alignment](docs/stage_03_daily_alignment.md) | Daily integration and alignment rules |
 | [Stage 03 development dataset](docs/stage_03_development_1999_2014.md) | Full 30-catchment dataset construction |
 | [Static predictor audit](docs/stage_03_static_predictor_audit.md) | Predictor eligibility and provenance |
+| [Stage 04 baseline protocol](docs/stage_04_baseline_protocol.md) | Feature representation, split roles and matched scoring |
+| [Stage 04 baseline results](docs/stage_04_6_baseline_handoff.md) | Development metrics, paired uncertainty and failure analysis |
+| [Stage 04 sensitivity evidence](docs/stage_04_7_sensitivity_evidence.md) | Results from all six controlled sensitivity analyses |
+| [Stage 04 feasibility assessment](docs/stage_04_8_predictive_feasibility.md) | Gate B recommendation and decision matrix |
+| [Stage 05 XGBoost proposal](docs/stage_05_xgboost_proposal.md) | Proposed regional experiments and bounded selection |
+| [Stage 06 LSTM proposal](docs/stage_06_lstm_proposal.md) | Proposed sequence model, training controls and compute plan |
 
 ## Getting started
 
@@ -386,9 +405,3 @@ Git initialization, commits, remote changes and publication follow the project's
 - Addor et al. (2017). The CAMELS data set: catchment attributes and meteorology for large-sample studies. [Hydrology and Earth System Sciences](https://doi.org/10.5194/hess-21-5293-2017).
 - [CAMELS-US time-series dataset](https://doi.org/10.5065/D6MW2F4D).
 - [CAMELS-US catchment attributes](https://doi.org/10.5065/D6G73C3Q).
-
-## Project status
-
-Active independent research.
-
-Data engineering is conditionally complete. Exploratory analysis and development predictive feasibility are the next research milestones.
