@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "authoritative_daily": ["data/processed/stage_03_development_1999_2014.csv", "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"],
+    "derived_daily": ["data/processed/stage_03_development_1999_2014_static_v1.csv", "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"],
+    "static_table": ["data/processed/stage_03_development_static_v1.csv", "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"],
+    "eligibility": ["outputs/tables/stage_03_modelling_eligibility_v1.csv", "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"],
+    "spatial_support": ["outputs/tables/stage_03_final_spatial_support.csv", "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"],
+    "connectivity": ["outputs/tables/stage_03_catchment_screen_connectivity.json", "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"],
+    "protected_groups": ["outputs/tables/stage_03_catchment_screen_protected_groups.json", "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"],
+    "development_manifest": ["outputs/tables/stage_03_catchment_screen_development_manifest.json", "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"],
+    "risk_register": ["configs/stage_03_scientific_risks.json", "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"]
+  },
+  "period": ["1999-01-01", "2014-12-31"],
+  "development_gauges": 30,
+  "basin_days": 175320,
+  "source_eligible_pairs": 172289,
+  "population_a_pairs": 154834,
+  "connectivity_groups": 624,
+  "protected_groups": 443,
+  "primary_holds": ["05057200", "10166430", "14137000"],
+  "additional_area_flags": ["02300700", "06154410", "10258000", "11180500", "11299600", "12147600"]
+}

@@ -1,0 +1,100 @@
+{
+  "fit_counts": {
+    "Ridge": 38,
+    "weighted_regional_medians": 19
+  },
+  "fit_population": "population_A",
+  "freeze_sha256": "2ea30fad6d13e1f732ca175e616d28cbc2e91c0102c4d7d1d6bace7bfb96b997",
+  "input_pins": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "outer_folds": {
+    "combined": 12,
+    "spatial": 4,
+    "temporal": 3
+  },
+  "prediction_file": "outputs/predictions/stage_04_baselines_v1/held_out_predictions.csv.gz",
+  "prediction_keys": 313146,
+  "prediction_sha256": "7d72728e1d85b66679deb748cfcf00964628e97b04bb4abd0ec1af9e3a2b3d59",
+  "provenance": {
+    "notebooks/colab_stage_04_baseline_fit.py": "a864d524e67afdf0f2011926cd0fadfafe06463ab6dec041362d71421d3eefb2",
+    "src/models/development_baselines.py": "89306b5421304a42a919855e8d5e0817bed73ac0f84c8f1e5f275fe2434a3919"
+  },
+  "raw_negative_counts": {
+    "B1": 74286,
+    "B2": 73735
+  },
+  "report_file": "outputs/tables/stage_04_baseline_fit_v1/report.json",
+  "runtime": {
+    "fit_and_prediction_seconds": 70.281,
+    "numpy": "2.4.6",
+    "peak_rss_bytes": 373334016,
+    "python": "3.13.18",
+    "through_feature_seconds": 30.538,
+    "total_seconds": 107.789
+  },
+  "scope": {
+    "evaluation_scoring_runs": 0,
+    "evaluation_thresholds_computed": 0,
+    "external_data_downloads": 0,
+    "protected_outcome_files_opened": 0,
+    "validation_target_values_joined": 0
+  },
+  "sensitivity_design": "subset_of_population_A_predictions",
+  "stage": "fit",
+  "status": "passed",
+  "tables": {
+    "fit_folds.csv": {
+      "rows": 19,
+      "sha256": "ca584285b6503e554d2ec4bc3838a7243d557170b49d28c70fe228f9614d6b34"
+    },
+    "negative_predictions.csv": {
+      "rows": 378,
+      "sha256": "7f4e9363097f2d0273960a4e3ad37b8d9ae0d765f54b317dd7b15becc9cc07db"
+    },
+    "preprocessing.csv": {
+      "rows": 1064,
+      "sha256": "22cf759c0245b57ac10f15079a6fe39092521170a94fc9c0ecf1904f166db096"
+    },
+    "training_gauges.csv": {
+      "rows": 405,
+      "sha256": "a5349fa4bab6bdcd430908acd8c3078de1d06ab54832c1e5131644f327ca1754"
+    }
+  },
+  "task": "04.6"
+}

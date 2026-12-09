@@ -1,0 +1,72 @@
+{
+  "baseline_fit_sha256": "b8261a044fa5b0e247e604b19a7121ff3f4f864fe01b17db9d975d6f68c14bc8",
+  "baseline_prediction_sha256": "7d72728e1d85b66679deb748cfcf00964628e97b04bb4abd0ec1af9e3a2b3d59",
+  "experiment": "S3",
+  "feature_count": 26,
+  "fit_counts": {
+    "Ridge": 38
+  },
+  "history_days": 90,
+  "mask": "A90",
+  "precipitation_columns": {
+    "B1": "daymet_precip_mm",
+    "B2": "pardig_right_mm"
+  },
+  "prediction_file": "outputs/predictions/stage_04_s3_v1/held_out_predictions.csv.gz",
+  "prediction_keys": 313146,
+  "prediction_sha256": "a9f9eeca661ebea1030d0eb5b9397451aaee99e1e0f802a0d105e86bfc3a71a6",
+  "provenance": {
+    "notebooks/colab_stage_04_s2_fit.py": "1ab9dd5192eca926b33b7dd189f246d6a93e808de8e5517306c88f0dc2857b92",
+    "notebooks/colab_stage_04_s3_fit.py": "c7f2163331f18a0577bb05e2b074b0ceec269812863337347514c38632d6422b",
+    "src/models/sensitivity_ridge.py": "dcc4e747f4f8cd0293a15be43fc28996fed9370a5cac39c7ff89fcd4713f0faf"
+  },
+  "raw_negative_counts": {
+    "B1": 67797,
+    "B2": 49306
+  },
+  "removed_features": [
+    "elev_mean",
+    "slope_mean"
+  ],
+  "report_file": "outputs/tables/stage_04_s3_fit_v1/report.json",
+  "runtime": {
+    "numpy": "2.4.6",
+    "peak_rss_bytes": 355999744,
+    "python": "3.13.18",
+    "through_feature_seconds": 10.085,
+    "total_seconds": 90.246
+  },
+  "scope": {
+    "evaluation_scoring_runs": 0,
+    "evaluation_thresholds_computed": 0,
+    "external_data_downloads": 0,
+    "protected_outcome_files_opened": 0,
+    "validation_target_values_joined": 0
+  },
+  "sensitivity_freeze_sha256": "02fb7f13680c9537ecfa113a79ff93505117955c6f633478430a847950d0cf7d",
+  "stage": "fit",
+  "status": "passed",
+  "tables": {
+    "feature_inventory.csv": {
+      "rows": 26,
+      "sha256": "5dfc0623219b3d41483bc98f73ec8735151d017751e750f2894a4e014f7ccf4d"
+    },
+    "fit_folds.csv": {
+      "rows": 19,
+      "sha256": "ca584285b6503e554d2ec4bc3838a7243d557170b49d28c70fe228f9614d6b34"
+    },
+    "negative_predictions.csv": {
+      "rows": 378,
+      "sha256": "7911464e8253047fbaa4ee08d5edb7888008dfdbd99160bf577783d7d40b00bd"
+    },
+    "preprocessing.csv": {
+      "rows": 988,
+      "sha256": "d676ab143d94d4ce33e0b3a5ea8a04d48447076738dad92a8d8e392be27244f9"
+    },
+    "training_gauges.csv": {
+      "rows": 405,
+      "sha256": "a5349fa4bab6bdcd430908acd8c3078de1d06ab54832c1e5131644f327ca1754"
+    }
+  },
+  "task": "04.7"
+}

@@ -1,0 +1,43 @@
+{
+  "task": "04.7",
+  "version": "stage_04_sensitivity_v1",
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "baseline_figure_sha256": "c94c8c6bd2e697820c6ec444629f3a1c7bcec2f489d2586f615f7bb6608fcba3",
+  "baseline_handoff_sha256": "f2107c033b5746cfe10e1c0aa33592979c9326d0f7dd581f286cad235c94f317",
+  "populations": {
+    "A": {"gauges": 27, "use": "primary"},
+    "B": {"gauges": 21, "use": "spatial_support"}
+  },
+  "calendar_masks": {
+    "A30": {"population": "A", "history_days": 30, "use": "native_support_only"},
+    "A90": {"population": "A", "history_days": 90, "use": "fit_and_predict"},
+    "A180": {"population": "A", "history_days": 180, "use": "fit_and_predict"},
+    "A365": {"population": "A", "history_days": 365, "use": "fit_and_predict"},
+    "B90": {"population": "B", "history_days": 90, "use": "fit_and_predict"}
+  },
+  "S1": {
+    "mask": "A90",
+    "daymet": "daymet_precip_mm",
+    "reference": "pardig_right_mm",
+    "alternatives": ["pardig_trapezoid_mm", "pardig_local_standard_mm"]
+  },
+  "S2": [
+    {"reference_history_days": 90, "alternative_history_days": 30, "mask": "A90", "native_support_mask": "A30"},
+    {"reference_history_days": 90, "alternative_history_days": 180, "mask": "A180", "native_support_mask": "A180"},
+    {"reference_history_days": 90, "alternative_history_days": 365, "mask": "A365", "native_support_mask": "A365"}
+  ],
+  "S3": {"mask": "A90", "remove_together": ["elev_mean", "slope_mean"]},
+  "S4": {"mask": "B90", "reference": "population_A_predictions_subset_B", "alternative": "population_B_refit"},
+  "S5": {"mask": "A90", "reference_training_quality": ["A", "A:e"], "alternative_training_quality": ["A"]},
+  "S6": {
+    "refit": false,
+    "days_of_weather": 90,
+    "target_periods": {
+      "1999_2007": ["1999-01-01", "2007-12-31"],
+      "2008_2014": ["2008-01-01", "2014-12-31"],
+      "2014_Jan_Feb": ["2014-01-01", "2014-02-28"],
+      "2014_Mar_Dec": ["2014-03-01", "2014-12-31"]
+    },
+    "vintage_marker": "2014-03-01"
+  }
+}

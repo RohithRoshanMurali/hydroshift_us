@@ -1,0 +1,231 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "baseline_scored_case_sha256": "8669808d130b6e38bb9acccce133c4dd3406c9adc08169f5d1f401aaa14172d8",
+  "era_case_counts": {
+    "1999_2007": {
+      "combined": 9855,
+      "spatial": 86319,
+      "temporal": 9855
+    },
+    "2008_2014": {
+      "combined": 66112,
+      "spatial": 66112,
+      "temporal": 66112
+    },
+    "2014_Jan_Feb": {
+      "combined": 1534,
+      "spatial": 1534,
+      "temporal": 1534
+    },
+    "2014_Mar_Dec": {
+      "combined": 6947,
+      "spatial": 6947,
+      "temporal": 6947
+    }
+  },
+  "experiment": "S6",
+  "history_days": 90,
+  "primary_spatial_scores": [
+    {
+      "B1_MAE_mean": 1.6395760904356225,
+      "B2_MAE_mean": 1.8690909647856309,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.22951487435000842,
+      "flow": "all_flow",
+      "period": "1999_2007",
+      "scored_basins": 27,
+      "scored_days": 86319
+    },
+    {
+      "B1_MAE_mean": 8.803440170377614,
+      "B2_MAE_mean": 9.634387475806795,
+      "complete_events_scored": 1006,
+      "delta_MAE_mean": 0.8309473054291803,
+      "flow": "high_flow",
+      "period": "1999_2007",
+      "scored_basins": 27,
+      "scored_days": 4374
+    },
+    {
+      "B1_MAE_mean": 1.769017189585894,
+      "B2_MAE_mean": 2.088977821437294,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.3199606318514002,
+      "flow": "all_flow",
+      "period": "2008_2014",
+      "scored_basins": 27,
+      "scored_days": 66112
+    },
+    {
+      "B1_MAE_mean": 8.461924674141823,
+      "B2_MAE_mean": 9.401945190136718,
+      "complete_events_scored": 819,
+      "delta_MAE_mean": 0.9400205159948951,
+      "flow": "high_flow",
+      "period": "2008_2014",
+      "scored_basins": 25,
+      "scored_days": 3108
+    },
+    {
+      "B1_MAE_mean": 1.730559399191753,
+      "B2_MAE_mean": 2.114200227184479,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.3836408279927261,
+      "flow": "all_flow",
+      "period": "2014_Jan_Feb",
+      "scored_basins": 26,
+      "scored_days": 1534
+    },
+    {
+      "B1_MAE_mean": null,
+      "B2_MAE_mean": null,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": null,
+      "flow": "high_flow",
+      "period": "2014_Jan_Feb",
+      "scored_basins": 0,
+      "scored_days": 0
+    },
+    {
+      "B1_MAE_mean": 1.874479999898004,
+      "B2_MAE_mean": 2.285500283637485,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.41102028373948096,
+      "flow": "all_flow",
+      "period": "2014_Mar_Dec",
+      "scored_basins": 26,
+      "scored_days": 6947
+    },
+    {
+      "B1_MAE_mean": 23.892447928860463,
+      "B2_MAE_mean": 27.025964878424304,
+      "complete_events_scored": 31,
+      "delta_MAE_mean": 3.133516949563839,
+      "flow": "high_flow",
+      "period": "2014_Mar_Dec",
+      "scored_basins": 3,
+      "scored_days": 68
+    }
+  ],
+  "provenance": {
+    "notebooks/colab_stage_04_s2_score.py": "04171ba45d642633c9025ce147b0702615b509a34399380580619bb23a4bca20",
+    "notebooks/colab_stage_04_s6_era.py": "ec5297b63bc9099afc5fc756103107003540bb317c5d02aee8dfc7f76e41ee29"
+  },
+  "report_file": "outputs/tables/stage_04_s6_era_v1/report.json",
+  "runtime": {
+    "peak_rss_bytes": 237006848,
+    "total_seconds": 24.543
+  },
+  "scope": {
+    "Q95_estimates_recomputed": 0,
+    "exact_PARDIG_training_scene_membership_known": false,
+    "external_data_downloads": 0,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "sensitivity_freeze_sha256": "02fb7f13680c9537ecfa113a79ff93505117955c6f633478430a847950d0cf7d",
+  "stage": "descriptive_score",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 1728,
+      "sha256": "a5c5ec76bb6d07f95f180e7125c8e7d04886c5f7860be463258dd107b14d1ffb"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 1296,
+      "sha256": "6b8bddb5574dde692a3b1bc3703d1f1dbf9dc6447f4deb027672afdbee0fd2c3"
+    },
+    "design_summary.csv": {
+      "rows": 96,
+      "sha256": "94a0d7eb355af20802881979bb707b2250ee4c44fa1d6b8993e7b51d8bab104c"
+    },
+    "era_coverage_summary.csv": {
+      "rows": 48,
+      "sha256": "30c60f05eaf47f0d97b216aa49037335f684091364b83b321d3368202f4b8f56"
+    },
+    "fold_summary.csv": {
+      "rows": 368,
+      "sha256": "e768cec437422e5d4863610f784bdfbcb3e0382ab5894a1ea3b5b690acb1116e"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 1512,
+      "sha256": "ab825db6cb750ad27959f0d7be391b071ea90fe5d094efca8bb56a4bd72d0638"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 480,
+      "sha256": "83bc29027048f2d0f6095f9a5c51b5e897a0cbda83b1c4f5f9ad741894683ea9"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 384,
+      "sha256": "f8171d1cafd446bcf9449820daf69e8e916f715d126b9d0d48d041be669be15c"
+    },
+    "peak_event_scores.csv": {
+      "rows": 6754,
+      "sha256": "95e0ef672fc4cf9a81978c2b122f6d6aa68aed6cb95f31ea2749b19e53f5fb67"
+    },
+    "precipitation_summary.csv": {
+      "rows": 144,
+      "sha256": "a7c56e71950ef0ac6e8270bf7cb8465393be380d4c24e2691976be3cd66a8f9d"
+    },
+    "weather_history_timing.csv": {
+      "rows": 48,
+      "sha256": "f9db31d97395840445bab2d7595a4eafe8ac8bd8dccf7efe02dc98541ac3e220"
+    },
+    "window_summary.csv": {
+      "rows": 96,
+      "sha256": "3d2eeba01422649890102775be7c68cd8300d1d6c906b6fda964f4e60a13a6bc"
+    }
+  },
+  "target_periods": {
+    "1999_2007": [
+      "1999-01-01",
+      "2007-12-31"
+    ],
+    "2008_2014": [
+      "2008-01-01",
+      "2014-12-31"
+    ],
+    "2014_Jan_Feb": [
+      "2014-01-01",
+      "2014-02-28"
+    ],
+    "2014_Mar_Dec": [
+      "2014-03-01",
+      "2014-12-31"
+    ]
+  },
+  "task": "04.7",
+  "vintage_marker": "2014-03-01",
+  "vintage_marker_history": [
+    {
+      "design": "spatial",
+      "earliest_weather": "2013-10-03",
+      "first_target": "2014-01-01",
+      "histories_crossing_vintage_marker": 0,
+      "histories_on_or_after_vintage_marker": 0,
+      "histories_starting_before_target_period": 1534,
+      "histories_wholly_before_vintage_marker": 1534,
+      "last_target": "2014-02-28",
+      "latest_issue": "2014-02-27",
+      "matched_cases": 1534,
+      "period": "2014_Jan_Feb",
+      "population": "A",
+      "quality": "primary"
+    },
+    {
+      "design": "spatial",
+      "earliest_weather": "2013-12-01",
+      "first_target": "2014-03-01",
+      "histories_crossing_vintage_marker": 2314,
+      "histories_on_or_after_vintage_marker": 4607,
+      "histories_starting_before_target_period": 2340,
+      "histories_wholly_before_vintage_marker": 26,
+      "last_target": "2014-12-31",
+      "latest_issue": "2014-12-30",
+      "matched_cases": 6947,
+      "period": "2014_Mar_Dec",
+      "population": "A",
+      "quality": "primary"
+    }
+  ]
+}

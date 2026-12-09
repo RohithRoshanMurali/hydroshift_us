@@ -1,0 +1,53 @@
+{
+  "version": "stage_04_baselines_v1",
+  "task": "04.6",
+  "fit_population": "population_A",
+  "sensitivity_population": "population_B",
+  "sensitivity_design": "subset_of_population_A_predictions",
+  "history_days": 90,
+  "arms": {
+    "regional_reference": "training_weighted_median",
+    "B1": "daymet_precip_mm",
+    "B2": "pardig_right_mm"
+  },
+  "training": {
+    "target_quality": ["A", "A:e"],
+    "weights": "equal_gauge_mass_equal_days_within_gauge",
+    "ridge_penalty": 0.01,
+    "objective": "normalized_weighted_mean_squared_error_plus_penalty_times_squared_l2_norm",
+    "intercept_penalized": false,
+    "scaling": "training_weighted_population_mean_and_standard_deviation_per_arm",
+    "constant_feature_scale": 1.0,
+    "target_transform": "identity",
+    "prediction_floor_mm_day": 0.0
+  },
+  "scoring": {
+    "quality": ["A", "A:e"],
+    "quality_sensitivity": "A_only_with_fixed_primary_threshold_and_windows",
+    "primary_metric": "equal_basin_MAE_mm_day",
+    "ridge_delta": "MAE_B2_minus_MAE_B1",
+    "relative_reference_improvement": "100_times_reference_MAE_minus_model_MAE_divided_by_positive_reference_MAE",
+    "KGE": "2009",
+    "PBIAS": "100_times_sum_prediction_minus_observation_divided_by_sum_observation",
+    "minimum_error_days": 30,
+    "minimum_efficiency_days": 90,
+    "high_flow_quantile": 0.95,
+    "high_flow_interpolation": "type_7_strict_exceedance",
+    "high_flow_minimum_reference_days": 365,
+    "high_flow_minimum_days": 20,
+    "high_flow_minimum_complete_events": 5,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261209,
+    "bootstrap_calendar_block_days": [30, 60]
+  },
+  "prior_receipts": {
+    "04.1": ["stage_04_eda_v1", "38daba8bc44b7b3ef17933879037de72d467708b650cf3150ed634ad59d61f0a"],
+    "04.2": ["stage_04_hydrology_v1", "b6ca1e133c57e87976a0aa57bdde196849f289204e8825541b4c876f5a7e3df1"],
+    "04.4": ["stage_04_validation_proposal_v1", "d5899e312446d2ca523451de65db900df5dcb8ae32bedbe9f9b74c392381951a"],
+    "04.5": ["stage_04_scoring_proposal_v1", "3cbd65b0db93c50008d59368747aa4d21cddfffb8e9fecd0509e7d48568fb9e4"]
+  },
+  "prior_scoring_protocol": {
+    "path": "docs/stage_04_scoring_protocol.md",
+    "sha256": "4bbdd4314d1aa0eaa12bab870ce3ec9b2a7ffa6192285e74e2037d19b5fbdf9b"
+  }
+}

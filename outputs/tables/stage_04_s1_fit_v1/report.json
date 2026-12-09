@@ -1,0 +1,58 @@
+{
+  "baseline_fit_sha256": "b8261a044fa5b0e247e604b19a7121ff3f4f864fe01b17db9d975d6f68c14bc8",
+  "baseline_prediction_sha256": "7d72728e1d85b66679deb748cfcf00964628e97b04bb4abd0ec1af9e3a2b3d59",
+  "experiment": "S1",
+  "fit_counts": {
+    "local_standard": 19,
+    "utc_trapezoid": 19
+  },
+  "precipitation_columns": {
+    "local_standard": "pardig_local_standard_mm",
+    "utc_trapezoid": "pardig_trapezoid_mm"
+  },
+  "prediction_file": "outputs/predictions/stage_04_s1_v1/held_out_predictions.csv.gz",
+  "prediction_keys": 313146,
+  "prediction_sha256": "2caf554de07d947d7f7ae05d02e8fdd62a4d5a5be4cf3b7e4921263977f2c0ff",
+  "provenance": {
+    "notebooks/colab_stage_04_s1_fit.py": "ba5596f21d9fdf228f8c8f85b1447db1726d1ed7dc5a4f2cddd6667675639b0c",
+    "src/models/sensitivity_ridge.py": "dcc4e747f4f8cd0293a15be43fc28996fed9370a5cac39c7ff89fcd4713f0faf"
+  },
+  "raw_negative_counts": {
+    "local_standard": 76786,
+    "utc_trapezoid": 73669
+  },
+  "report_file": "outputs/tables/stage_04_s1_fit_v1/report.json",
+  "runtime": {
+    "fit_and_prediction_seconds": 69.031,
+    "numpy": "2.4.6",
+    "peak_rss_bytes": 347082752,
+    "python": "3.13.18",
+    "through_feature_seconds": 11.287,
+    "total_seconds": 88.099
+  },
+  "scope": {
+    "evaluation_thresholds_computed": 0,
+    "external_data_downloads": 0,
+    "protected_outcome_files_opened": 0,
+    "reference_model_refits": 0,
+    "validation_target_values_joined": 0
+  },
+  "sensitivity_freeze_sha256": "02fb7f13680c9537ecfa113a79ff93505117955c6f633478430a847950d0cf7d",
+  "stage": "fit",
+  "status": "passed",
+  "tables": {
+    "fit_folds.csv": {
+      "rows": 19,
+      "sha256": "e338f86e61abd6785c13f5830715e397edbf1e2332a84f4754f37a8383561f87"
+    },
+    "negative_predictions.csv": {
+      "rows": 378,
+      "sha256": "8044fa35a5e6cbd382d876d5653be161a70e4570b2826e25f9b3b8f388930a72"
+    },
+    "preprocessing.csv": {
+      "rows": 1064,
+      "sha256": "256aa441501d3b7d7baa661ee95277f969483c9f87214166111d453c03492d88"
+    }
+  },
+  "task": "04.7"
+}

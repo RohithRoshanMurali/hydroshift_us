@@ -1,0 +1,230 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "cached_s1_weather_gauges": 27,
+  "calendar_masks": {
+    "A180": 594,
+    "A30": 594,
+    "A365": 594,
+    "A90": 594,
+    "B90": 462
+  },
+  "input_pins": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "matched_baseline_case_counts": {
+    "combined": 75967,
+    "spatial": 152431,
+    "temporal": 75967
+  },
+  "provenance": {
+    "configs/project.yaml": "02fe71977534016d05259541d02e26bf3ac58a7fcab8c88126fbb087c4722c69",
+    "configs/stage_04_sensitivity_v1.json": "478c5e6baa0c1e618035851da1b9a7475a3b16f980fb751c0b6aabc9ed56bffe",
+    "docs/stage_04_7_scientific_risk_register.md": "4593773e9b905c682d892f6c220c12e951fad67a66fab44b8972e818c0a2e840",
+    "docs/stage_04_7_sensitivity_protocol.md": "716f732f13e4ca3cb24d0004db96d7300b37c3a7f2f3420e3313792ee70c9d35",
+    "notebooks/colab_stage_04_sensitivity_freeze.py": "a9e39035f5fa4b3a639896fcfa2809d8c1bbcdadf6bdfff762be5b1385e682ba",
+    "src/evaluation/sensitivity_masks.py": "40fd19c6aac199e3dda74c7d244761f469a4fb0a9759928f14b93d812a11e233",
+    "src/features/sensitivity_weather.py": "c3ee48648be3d87f1abe7a6926155d1846dbe61d4efc5470682e78ed34de80e5"
+  },
+  "scope": {
+    "discharge_values_read": 0,
+    "external_data_downloads": 0,
+    "high_flow_thresholds_computed": 0,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "spatial_B_support": [
+    {
+      "A_days": 77566,
+      "A_only_key_sha256": "3b2ed4ab263c307144652957b015bc1f1d83642f01292af102e0a045b190c540",
+      "available_key_sha256": "49c4da1d118c5b7235d9d7e4268b584250f393cb537f023405f6bcdaf772f07d",
+      "design": "spatial",
+      "estimated_A_e_days": 8190,
+      "fold": "S1",
+      "gauges_in_role": 15,
+      "gauges_with_A_labels": 15,
+      "gauges_with_available_labels": 15,
+      "mask": "B90",
+      "predictor_key_sha256": "8ae2271e5e0c2310c4c81a9cd2a37e141975f9ccc865a38d412101f1385aea88",
+      "predictor_keys": 86310,
+      "role": "train",
+      "semi_arid_gauges_with_available_labels": 1,
+      "unavailable_days": 554
+    },
+    {
+      "A_days": 33707,
+      "A_only_key_sha256": "a1c5deee4be4ef50efe805979a867c8df4a5c6180547b469c1d7a17f99a273a1",
+      "available_key_sha256": "5b8020bbb7327ce299f090d65df4d997f0489d7b7640eace72ee74ab1071a4ff",
+      "design": "spatial",
+      "estimated_A_e_days": 453,
+      "fold": "S1",
+      "gauges_in_role": 6,
+      "gauges_with_A_labels": 6,
+      "gauges_with_available_labels": 6,
+      "mask": "B90",
+      "predictor_key_sha256": "a390afd4534946b35284202df5000dfe19b92419a8a7a9b019ab85492641c135",
+      "predictor_keys": 34524,
+      "role": "validation",
+      "semi_arid_gauges_with_available_labels": 0,
+      "unavailable_days": 364
+    },
+    {
+      "A_days": 84989,
+      "A_only_key_sha256": "88308c601df7e00b6d01019bf5ca3d3f7521a594837e1a79de2f4a6a45abbc68",
+      "available_key_sha256": "98dcbaabfccf1269ada6142e976933c2f2c2b9bcaec0d258337333699b365288",
+      "design": "spatial",
+      "estimated_A_e_days": 6276,
+      "fold": "S2",
+      "gauges_in_role": 16,
+      "gauges_with_A_labels": 16,
+      "gauges_with_available_labels": 16,
+      "mask": "B90",
+      "predictor_key_sha256": "27f06a4d213f1ea26aeb523904296c94d473d136e027b56497e2254babe38b39",
+      "predictor_keys": 92064,
+      "role": "train",
+      "semi_arid_gauges_with_available_labels": 1,
+      "unavailable_days": 799
+    },
+    {
+      "A_days": 26284,
+      "A_only_key_sha256": "0bd07ffd2c07bd81a378773fb2eadbe5b92fac1c1baa84fcf65215803053b2c3",
+      "available_key_sha256": "6370b24ff9aa0d44e240f5dbf970a369386e79cd2d6127ae4b1613442376dd53",
+      "design": "spatial",
+      "estimated_A_e_days": 2367,
+      "fold": "S2",
+      "gauges_in_role": 5,
+      "gauges_with_A_labels": 5,
+      "gauges_with_available_labels": 5,
+      "mask": "B90",
+      "predictor_key_sha256": "bf1335f16bebffdebda39c08a4b64b34f5511947959a642cc96b92dd503da9d7",
+      "predictor_keys": 28770,
+      "role": "validation",
+      "semi_arid_gauges_with_available_labels": 0,
+      "unavailable_days": 119
+    },
+    {
+      "A_days": 85012,
+      "A_only_key_sha256": "ee9905eae0a8dafe0f0c9c3ab90975a38a63bf1b8331793153ec3a83913fd75e",
+      "available_key_sha256": "1d4e9f2dffa6d8b903e23321bda230ba010e706335013ffef89e46d0940a2407",
+      "design": "spatial",
+      "estimated_A_e_days": 6376,
+      "fold": "S3",
+      "gauges_in_role": 16,
+      "gauges_with_A_labels": 16,
+      "gauges_with_available_labels": 16,
+      "mask": "B90",
+      "predictor_key_sha256": "061fd8e441e907c960a45ef18c4643bc97c0eca3d7c571360469cfc2de95cbb2",
+      "predictor_keys": 92064,
+      "role": "train",
+      "semi_arid_gauges_with_available_labels": 1,
+      "unavailable_days": 676
+    },
+    {
+      "A_days": 26261,
+      "A_only_key_sha256": "c59405bf67afde4f4f94d56646c009321c33a21afd0d116a56f185d79fd6c250",
+      "available_key_sha256": "eb90e8c8866b58aace390c0897a814255bff2706c7052b1cbd0987b8e46e7691",
+      "design": "spatial",
+      "estimated_A_e_days": 2267,
+      "fold": "S3",
+      "gauges_in_role": 5,
+      "gauges_with_A_labels": 5,
+      "gauges_with_available_labels": 5,
+      "mask": "B90",
+      "predictor_key_sha256": "17f893d9556e980cbb4a992cb14741f70e16509290159da2623553047c2c595f",
+      "predictor_keys": 28770,
+      "role": "validation",
+      "semi_arid_gauges_with_available_labels": 0,
+      "unavailable_days": 242
+    },
+    {
+      "A_days": 86252,
+      "A_only_key_sha256": "23da05ef51e248f6b5f1b4282ad3d473385e2b6dd6f7db4051876b5dbb11c9f7",
+      "available_key_sha256": "bfc67af7dbcc8240840c4d96cd17442d0365b64ed2fcb43fe12d6acf6c49fbaf",
+      "design": "spatial",
+      "estimated_A_e_days": 5087,
+      "fold": "S4",
+      "gauges_in_role": 16,
+      "gauges_with_A_labels": 16,
+      "gauges_with_available_labels": 16,
+      "mask": "B90",
+      "predictor_key_sha256": "1cd51ce4f7ad8ccd5bd00fecb748a97a0dbda1b38263388e252277980bce6d2a",
+      "predictor_keys": 92064,
+      "role": "train",
+      "semi_arid_gauges_with_available_labels": 0,
+      "unavailable_days": 725
+    },
+    {
+      "A_days": 25021,
+      "A_only_key_sha256": "af7ca190292d0513304e593f0a683ed1b22f43abf681fb6fffd940a2b4e23850",
+      "available_key_sha256": "76671690472a9fa9ef517d41ef1dab244a9e1708e9a3a13cc89d564ed8f22cea",
+      "design": "spatial",
+      "estimated_A_e_days": 3556,
+      "fold": "S4",
+      "gauges_in_role": 5,
+      "gauges_with_A_labels": 5,
+      "gauges_with_available_labels": 5,
+      "mask": "B90",
+      "predictor_key_sha256": "23677e58751cf5e4c0a101cfd3f51a37b53de9eea8f5042c3bd18c5d72016a38",
+      "predictor_keys": 28770,
+      "role": "validation",
+      "semi_arid_gauges_with_available_labels": 1,
+      "unavailable_days": 193
+    }
+  ],
+  "stage": "sensitivity_freeze",
+  "status": "passed",
+  "tables": {
+    "feature_inventory.csv": {
+      "rows": 133,
+      "sha256": "f6cd1b2e5a843b1f1803be02d8134f825e575696288cbdbb3a4589df460adf00"
+    },
+    "fold_mask_audit.csv": {
+      "rows": 190,
+      "sha256": "27fe0e1702c5579bfdfcc4a54ae068ab5d495c333e13d599c3eac009b11a34c0"
+    },
+    "gauge_support.csv": {
+      "rows": 2838,
+      "sha256": "12a295b07fb99729d188967acd7230882818474eacebe5ebf69b06087074024b"
+    },
+    "role_windows.csv": {
+      "rows": 2838,
+      "sha256": "b5f06d111cba30893cf35909a275d494a7ae25ca11b4aff7b11aaef460db6704"
+    }
+  },
+  "task": "04.7",
+  "version": "stage_04_sensitivity_v1"
+}

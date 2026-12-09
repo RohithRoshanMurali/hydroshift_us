@@ -1,0 +1,204 @@
+{
+  "date_basis": "Retrospective nominal calendar labels.",
+  "descriptive_extremes": {
+    "exceedance": "strictly greater",
+    "quantile": 0.95,
+    "quantile_method": "Hyndman\u2013Fan type 7 (linear)",
+    "reference": "valid study days per gauge and variable"
+  },
+  "period": [
+    "1999-01-01",
+    "2014-12-31"
+  ],
+  "pinned_inputs": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "population_summary": {
+    "all_30": {
+      "basin_days": 175320,
+      "eligible_pairs_with_180d_history": 166919,
+      "eligible_pairs_with_30d_history": 171419,
+      "eligible_pairs_with_365d_history": 161369,
+      "eligible_pairs_with_90d_history": 169619,
+      "gauges": 30,
+      "groups": 30,
+      "observed_A:e_days": 13424,
+      "observed_A_days": 158895,
+      "observed_M_days": 987,
+      "observed_absent_source_row_days": 2014,
+      "observed_flow_days": 172319,
+      "observed_zero_flow_days": 9432,
+      "population": "all_30",
+      "source_eligible_pairs": 172289,
+      "stratum": "all_strata",
+      "target_A:e_days": 13417,
+      "target_A_days": 158872,
+      "target_M_days": 987,
+      "target_absent_source_row_days": 2014,
+      "target_outside_study_period": 30,
+      "weather_days_with_180d_history": 169950,
+      "weather_days_with_30d_history": 174450,
+      "weather_days_with_365d_history": 164400,
+      "weather_days_with_90d_history": 172650,
+      "within_period_target_candidates": 175290
+    },
+    "population_A": {
+      "basin_days": 157788,
+      "eligible_pairs_with_180d_history": 150001,
+      "eligible_pairs_with_30d_history": 154051,
+      "eligible_pairs_with_365d_history": 145006,
+      "eligible_pairs_with_90d_history": 152431,
+      "gauges": 27,
+      "groups": 27,
+      "observed_A:e_days": 9593,
+      "observed_A_days": 145268,
+      "observed_M_days": 917,
+      "observed_absent_source_row_days": 2010,
+      "observed_flow_days": 154861,
+      "observed_zero_flow_days": 9431,
+      "population": "population_A",
+      "source_eligible_pairs": 154834,
+      "stratum": "all_strata",
+      "target_A:e_days": 9588,
+      "target_A_days": 145246,
+      "target_M_days": 917,
+      "target_absent_source_row_days": 2010,
+      "target_outside_study_period": 27,
+      "weather_days_with_180d_history": 152955,
+      "weather_days_with_30d_history": 157005,
+      "weather_days_with_365d_history": 147960,
+      "weather_days_with_90d_history": 155385,
+      "within_period_target_candidates": 157761
+    },
+    "population_B": {
+      "basin_days": 122724,
+      "eligible_pairs_with_180d_history": 118026,
+      "eligible_pairs_with_30d_history": 121176,
+      "eligible_pairs_with_365d_history": 114141,
+      "eligible_pairs_with_90d_history": 119916,
+      "gauges": 21,
+      "groups": 21,
+      "observed_A:e_days": 8870,
+      "observed_A_days": 112936,
+      "observed_M_days": 826,
+      "observed_absent_source_row_days": 92,
+      "observed_flow_days": 121806,
+      "observed_zero_flow_days": 1238,
+      "population": "population_B",
+      "source_eligible_pairs": 121785,
+      "stratum": "all_strata",
+      "target_A:e_days": 8865,
+      "target_A_days": 112920,
+      "target_M_days": 826,
+      "target_absent_source_row_days": 92,
+      "target_outside_study_period": 21,
+      "weather_days_with_180d_history": 118965,
+      "weather_days_with_30d_history": 122115,
+      "weather_days_with_365d_history": 115080,
+      "weather_days_with_90d_history": 120855,
+      "within_period_target_candidates": 122703
+    }
+  },
+  "provenance": {
+    "configs/project.yaml": "02fe71977534016d05259541d02e26bf3ac58a7fcab8c88126fbb087c4722c69",
+    "configs/stage_04_inputs_v1.json": "97a937b0c799045d1e8fc50924d28cc0a75e293271bf481567d3f7d8f35485bd",
+    "notebooks/colab_stage_04_eda.py": "944c04e321aa637602d41700079eefae9767d021910e82d63378579ca21ba249",
+    "src/data/development_profile.py": "179de4a6bdcd5c4439a0f11260c02864e4d047c091162aa2440b12fa7a76f3db"
+  },
+  "rain_comparison": {
+    "Daymet": "daymet_precip_mm",
+    "PARDIG-LR": "pardig_right_mm",
+    "wet_day_min_mm": 1.0
+  },
+  "risks_carried_forward": {
+    "R01": "open_scientific_limit",
+    "R02": "provisional_hold",
+    "R03": "provisional_hold",
+    "R04": "provisional_hold",
+    "R05": "open_monitor",
+    "R06": "controlled_with_residual_bias",
+    "R07": "controlled_with_open_support",
+    "R08": "controlled_with_residual_limit",
+    "R09": "controlled_pending_split_design",
+    "R10": "controlled_pending_split_design",
+    "R11": "open_scientific_limit",
+    "R12": "pending_protocol",
+    "R13": "open_scientific_limit",
+    "R14": "verified_with_version_dependency"
+  },
+  "scope": {
+    "baseline_groups": 624,
+    "external_data_downloads": 0,
+    "formal_splits_written": 0,
+    "models_fitted": 0,
+    "protected_groups": 443,
+    "protected_outcome_files_opened": 0
+  },
+  "status": "passed",
+  "tables": {
+    "cohort_support.csv": {
+      "rows": 18,
+      "sha256": "de06cf6634345bfc82b7977101e30fd8f1ee6d42aeed28ed813e43e938b92bb3"
+    },
+    "distributions.csv": {
+      "rows": 336,
+      "sha256": "82b46067aa69bcf8730f70a961e4fba0c6a50bfb508746e0bc702d519be81bd8"
+    },
+    "extremes.csv": {
+      "rows": 90,
+      "sha256": "2093cb7000616e0691b089f7ac42abdf431125cd3d2adf6e8bba9bd8189c4fcb"
+    },
+    "gauge_coverage.csv": {
+      "rows": 30,
+      "sha256": "e917b826886e46f8c9b094b18ee0f250f00b4d054842934ae2693a201a0c6f0d"
+    },
+    "paired_rain.csv": {
+      "rows": 48,
+      "sha256": "f9a01182b0c97a1b51f75678ca900f499a88170e4740a97d87b483cedf645539"
+    },
+    "period_profiles.csv": {
+      "rows": 600,
+      "sha256": "fcc05da7cdd878c6a03fdb465e48ba16383d241e4c14b6b3ad1597e023d37f66"
+    },
+    "target_year_coverage.csv": {
+      "rows": 480,
+      "sha256": "77d7e0cd195cf6a7770ce23e067b71733edb318bddc1d7d1214fa07f3537b330"
+    }
+  },
+  "task": "04.1"
+}

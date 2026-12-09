@@ -1,0 +1,7 @@
+alternative_history_days,fit_history_days,mask,path,sha256,prediction_keys,features,Ridge_fits,B1_raw_negative,B2_raw_negative
+30,90,A90,outputs/predictions/stage_04_s2_v1/history_30_fit_90.csv.gz,1f1cc59e5aa6e4847f19348e21c5a33703193f7ea4fab669066b44e91983b66f,313146,28,38,74286,73735
+30,30,A90,outputs/predictions/stage_04_s2_v1/history_30_fit_30.csv.gz,f0bef6a82c57d5d89aeebcc790657af4f022af3811c9ca5361c6e64ec5580707,313146,23,38,71201,72327
+180,90,A180,outputs/predictions/stage_04_s2_v1/history_180_fit_90.csv.gz,f85c04b6414a13491203e26a71979808dcfafe2c2344186e24607164eb6231bb,310716,28,38,73446,73608
+180,180,A180,outputs/predictions/stage_04_s2_v1/history_180_fit_180.csv.gz,da06e201e0a895c16e4cd7514572490b3db0c30342a90b20eb18d5ba8f4d2b7a,310716,28,38,75663,72335
+365,90,A365,outputs/predictions/stage_04_s2_v1/history_365_fit_90.csv.gz,b919880f17c2717b2714daa95670c0959e058b0388cac645be857cb82e129566,305721,28,38,72046,72550
+365,365,A365,outputs/predictions/stage_04_s2_v1/history_365_fit_365.csv.gz,60c6a099d8902d663cc157802d25630c707a7b351bff0f75fd09558a25694b6a,305721,28,38,77568,74396

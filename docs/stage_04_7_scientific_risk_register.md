@@ -1,0 +1,13 @@
+# HydroShift-US | Task 04.7 scientific risk update
+
+This register adds Task 04.7 controls to the [pinned project risk register](../configs/stage_03_scientific_risks.json). The listed evidence comes from Task 04.6 or earlier audits. Update the evidence after each verified sensitivity run.
+
+| Risk | Verified observation | Task 04.7 control and open question |
+| --- | --- | --- |
+| Product reconciliation and historical timing | Daymet and PARDIG-LR retain different observation and reconstruction supports. The nominal lead uses calendar labels. | S1 holds paired days and weather fixed. Evaluate the cached alternatives against the accepted UTC right-endpoint convention. Better Ridge performance alone cannot establish an observation window or precipitation truth. |
+| Product era and training vintage | Prior documentation describes GPM-era LR training scenes starting in March 2014. Exact scene membership and training dates are unresolved. | S6 stratifies fixed predictions by target era and audits weather-history overlap separately. Product, climate, catchment and training differences remain possible explanations. |
+| Negative estimates and underpredicted peaks | The held-out fit records 74,286 B1 and 73,735 B2 raw negative predictions. Equal-basin spatial signed peak errors were −6.54 and −7.83 mm/day. | Retain raw negatives, zero-floor scores, peak magnitude and timing. Distinguish fit failure patterns from potential mechanisms. |
+| Relative bias and low-variance gauges | Gauge 09306242 has very negative NSE. Gauge 10258000 is area-flagged and has very large positive PBIAS for B2. | Retain raw denominators, reference MAE and absolute errors. Distinguish small observed totals or variance from large absolute error or discharge-depth scale concerns. |
+| Coverage and limited transfer | Gauge 06154410 lacks eligible validation support in the later chronological windows. Population B has one semi-arid gauge. Wet-maritime high-flow errors were large in both arms. | Preserve groups and holds. Report scored days, events and gauge counts by design. S4 compares B refits to the same B cases scored from A fits. |
+| Unrepresented hydrological processes | Archived diagnostic SWE showed zero variation on matched cases. Basin-scale soil moisture and groundwater states are unavailable in the approved features. | S2 and S3 assess history and existing terrain summaries. Storage and snow effects remain hypotheses, and model skill cannot establish the physical mechanism. |
+| Outcome-dependent selection | Several authorized contrasts may provide competing error rankings. | Keep case masks, model rules and primary comparators fixed. Report all verified contrasts and distinguish stable results from sensitivity to the setup. Gate B remains pending. |

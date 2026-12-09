@@ -1,0 +1,209 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "baseline_scored_case_sha256": "8669808d130b6e38bb9acccce133c4dd3406c9adc08169f5d1f401aaa14172d8",
+  "cases": {
+    "180": {
+      "combined": 75967,
+      "spatial": 150001,
+      "temporal": 75967
+    },
+    "30": {
+      "combined": 75967,
+      "spatial": 152431,
+      "temporal": 75967
+    },
+    "365": {
+      "combined": 75967,
+      "spatial": 145006,
+      "temporal": 75967
+    }
+  },
+  "experiment": "S2",
+  "provenance": {
+    "notebooks/colab_stage_04_s2_score.py": "04171ba45d642633c9025ce147b0702615b509a34399380580619bb23a4bca20"
+  },
+  "report_file": "outputs/tables/stage_04_s2_scores_v1/report.json",
+  "runtime": {
+    "peak_rss_bytes": 843730944,
+    "total_seconds": 198.255
+  },
+  "s2_fit_sha256": "048ecb42e5e4bddda1adab8944b1229f689b6e09925a93cbf5a5a766280d39a3",
+  "scope": {
+    "Q95_recomputed_on_matched_observed_cases": true,
+    "external_data_downloads": 0,
+    "fixed_baseline_scoring_cases_reused": true,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "spatial_history_effect": [
+    {
+      "alternative_history_days": 30,
+      "candidate_MAE_mean": 1.783782956381537,
+      "comparator_MAE_mean": 1.695872247387684,
+      "comparison": "history_B1",
+      "delta_MAE_mean": 0.08791070899385298,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "alternative_history_days": 30,
+      "candidate_MAE_mean": 8.672835886527588,
+      "comparator_MAE_mean": 8.46880738211361,
+      "comparison": "history_B1",
+      "delta_MAE_mean": 0.20402850441397857,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "alternative_history_days": 30,
+      "candidate_MAE_mean": 1.9897214546766533,
+      "comparator_MAE_mean": 1.9644362809019993,
+      "comparison": "history_B2",
+      "delta_MAE_mean": 0.025285173774654005,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "alternative_history_days": 30,
+      "candidate_MAE_mean": 9.354603071908603,
+      "comparator_MAE_mean": 9.298379280869247,
+      "comparison": "history_B2",
+      "delta_MAE_mean": 0.05622379103935552,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "alternative_history_days": 180,
+      "candidate_MAE_mean": 1.6582176281932561,
+      "comparator_MAE_mean": 1.6860830278833834,
+      "comparison": "history_B1",
+      "delta_MAE_mean": -0.027865399690127347,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 150001
+    },
+    {
+      "alternative_history_days": 180,
+      "candidate_MAE_mean": 8.490466565548621,
+      "comparator_MAE_mean": 8.479435105947166,
+      "comparison": "history_B1",
+      "delta_MAE_mean": 0.011031459601454952,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7427
+    },
+    {
+      "alternative_history_days": 180,
+      "candidate_MAE_mean": 1.9617834136218713,
+      "comparator_MAE_mean": 1.9546743945876652,
+      "comparison": "history_B2",
+      "delta_MAE_mean": 0.007109019034205902,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 150001
+    },
+    {
+      "alternative_history_days": 180,
+      "candidate_MAE_mean": 9.413097577393167,
+      "comparator_MAE_mean": 9.34297988080519,
+      "comparison": "history_B2",
+      "delta_MAE_mean": 0.07011769658797726,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7427
+    },
+    {
+      "alternative_history_days": 365,
+      "candidate_MAE_mean": 1.6733145633533115,
+      "comparator_MAE_mean": 1.6845901871836395,
+      "comparison": "history_B1",
+      "delta_MAE_mean": -0.011275623830328005,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 145006
+    },
+    {
+      "alternative_history_days": 365,
+      "candidate_MAE_mean": 8.55461175788678,
+      "comparator_MAE_mean": 8.494438800158308,
+      "comparison": "history_B1",
+      "delta_MAE_mean": 0.060172957728472885,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7172
+    },
+    {
+      "alternative_history_days": 365,
+      "candidate_MAE_mean": 1.9870621498730008,
+      "comparator_MAE_mean": 1.9510966696408323,
+      "comparison": "history_B2",
+      "delta_MAE_mean": 0.03596548023216855,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 145006
+    },
+    {
+      "alternative_history_days": 365,
+      "candidate_MAE_mean": 9.397413351316592,
+      "comparator_MAE_mean": 9.312440217059269,
+      "comparison": "history_B2",
+      "delta_MAE_mean": 0.08497313425732185,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7172
+    }
+  ],
+  "stage": "score",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 15876,
+      "sha256": "dff44080b2591f94b8da975a0c0a1249da3d34843c4f294197d93d4446cadbfc"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 6804,
+      "sha256": "46bb3aefcf4efe92c46e61bce75efce2284dd37b3b48542a277053db396fc27a"
+    },
+    "design_summary.csv": {
+      "rows": 504,
+      "sha256": "f993f839ff3a3151924c8aab39933719b3d0c5db8f9f2a52b8b45bfdf406785e"
+    },
+    "evaluation_support_effect.csv": {
+      "rows": 144,
+      "sha256": "b06073dc9009a9f8b0ecafb7f13b16b0282b249de5dc0d691abde74aff90bd36"
+    },
+    "fold_summary.csv": {
+      "rows": 3192,
+      "sha256": "bbdd5d013f3479148964a34e8791295ed924083951aafca898ab94c635d774ca"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 567,
+      "sha256": "169c5073e45d018d19fd42e60d2c3dce3b333d56457662de115926a4d35ca89b"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 2520,
+      "sha256": "23380c0f5007571be0a399ace02bdd352c0441e37cb691b2fcc6968984dc8e39"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 2016,
+      "sha256": "1e46d52fc6573a36659aefd4cc26667aed5c61b6270c3bef05648074724785e6"
+    },
+    "peak_event_scores.csv": {
+      "rows": 145208,
+      "sha256": "3258a73dcf20eacf8dddabdbb0cd0977520ca587da52e1c1af765a1c9156e2d9"
+    },
+    "raw_negative_diagnostics.csv": {
+      "rows": 3402,
+      "sha256": "e151d09a80ebf62511db726d7cf26e4e84e74fc9178d4521455ae239815b9155"
+    },
+    "window_summary.csv": {
+      "rows": 1008,
+      "sha256": "12cf24e8a3538e627575e847396e23bc674e4289e7a62bfa8aec001aac7831a7"
+    }
+  },
+  "task": "04.7"
+}

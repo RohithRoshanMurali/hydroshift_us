@@ -1,0 +1,111 @@
+{
+  "feature_count": 28,
+  "fit_population": "population_A",
+  "history_days": 90,
+  "input_pins": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "outer_folds": {
+    "combined": 12,
+    "spatial": 4,
+    "temporal": 3
+  },
+  "period": [
+    "1999-01-01",
+    "2014-12-31"
+  ],
+  "prior_receipts": {
+    "04.1": [
+      "stage_04_eda_v1",
+      "38daba8bc44b7b3ef17933879037de72d467708b650cf3150ed634ad59d61f0a"
+    ],
+    "04.2": [
+      "stage_04_hydrology_v1",
+      "b6ca1e133c57e87976a0aa57bdde196849f289204e8825541b4c876f5a7e3df1"
+    ],
+    "04.4": [
+      "stage_04_validation_proposal_v1",
+      "d5899e312446d2ca523451de65db900df5dcb8ae32bedbe9f9b74c392381951a"
+    ],
+    "04.5": [
+      "stage_04_scoring_proposal_v1",
+      "3cbd65b0db93c50008d59368747aa4d21cddfffb8e9fecd0509e7d48568fb9e4"
+    ]
+  },
+  "provenance": {
+    "configs/project.yaml": "02fe71977534016d05259541d02e26bf3ac58a7fcab8c88126fbb087c4722c69",
+    "configs/stage_04_baseline_v1.json": "c5b217daad68d8b0779a66d45cc5df3f072a01b834926b4e89fdad7864bf059b",
+    "configs/stage_04_inputs_v1.json": "97a937b0c799045d1e8fc50924d28cc0a75e293271bf481567d3f7d8f35485bd",
+    "docs/stage_04_baseline_protocol.md": "54ee5b60a9397254dc1c56f37bf6521d4e21f7de3afde438c741a8db8b31cc68",
+    "docs/stage_04_scoring_protocol.md": "4bbdd4314d1aa0eaa12bab870ce3ec9b2a7ffa6192285e74e2037d19b5fbdf9b",
+    "notebooks/colab_stage_04_baseline_freeze.py": "ca349a5985a378644abe9b34721815ed4c5e461987af6eabebcfabbd6b05f239",
+    "src/data/development_profile.py": "179de4a6bdcd5c4439a0f11260c02864e4d047c091162aa2440b12fa7a76f3db",
+    "src/evaluation/baseline_splits.py": "c526d99433144cbdb52df25db71d16d56a5db43bc164fa588645983f51882949",
+    "src/evaluation/development_scoring.py": "0f52901d8528ec6acf6a6eee7dc49425d1f4e03c30e059d3b3a7dc091c8bd49d",
+    "src/evaluation/development_validation.py": "8ef617698d823cfc68a298488c92a054926094af8dfea5b0eb32c78a14daac5e",
+    "src/features/baseline_weather.py": "4812fe60207064d21604a1e68456aecc632617b29d71bd90e7f03cefdf51e484"
+  },
+  "role_rows": 594,
+  "scope": {
+    "evaluation_thresholds_computed": 0,
+    "external_data_downloads": 0,
+    "model_fits": 0,
+    "protected_evaluation_splits_written": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scoring_mask_audit": {
+    "mask_audit_sha256": "ce3d25d48bc8e6853e38305bcc53c726e3c7f98dbb8761a91c7f3cb0da282abd",
+    "verified_basin_fold_masks": 336
+  },
+  "sensitivity_design": "subset_of_population_A_predictions",
+  "stage": "protocol_freeze",
+  "status": "passed",
+  "tables": {
+    "feature_inventory.csv": {
+      "rows": 28,
+      "sha256": "a62f0d1374418a7d9069f18bb3e4f87473da1ecd112a2513bf7cf2975833720d"
+    },
+    "fold_roles.csv": {
+      "rows": 594,
+      "sha256": "d961267942bcc2fb3786284ad8c921f496d656c2438e4002187cfa700974fb45"
+    }
+  },
+  "task": "04.6",
+  "verified_prior_csv_tables": 17,
+  "version": "stage_04_baselines_v1"
+}

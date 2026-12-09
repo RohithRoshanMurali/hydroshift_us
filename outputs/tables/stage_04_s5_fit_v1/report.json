@@ -1,0 +1,120 @@
+{
+  "baseline_fit_sha256": "b8261a044fa5b0e247e604b19a7121ff3f4f864fe01b17db9d975d6f68c14bc8",
+  "baseline_prediction_sha256": "7d72728e1d85b66679deb748cfcf00964628e97b04bb4abd0ec1af9e3a2b3d59",
+  "experiment": "S5",
+  "feature_count": 28,
+  "fit_counts": {
+    "Ridge": 38,
+    "weighted_regional_medians": 0
+  },
+  "fit_population": "A",
+  "history_days": 90,
+  "mask": "A90",
+  "precipitation_columns": {
+    "B1": "daymet_precip_mm",
+    "B2": "pardig_right_mm"
+  },
+  "prediction_file": "outputs/predictions/stage_04_s5_v1/held_out_predictions.csv.gz",
+  "prediction_keys": 313146,
+  "prediction_sha256": "146c1a382d8f1008fd572644ea33ab0166545eb40ba75c79a05ff63812464adf",
+  "provenance": {
+    "notebooks/colab_stage_04_s2_fit.py": "1ab9dd5192eca926b33b7dd189f246d6a93e808de8e5517306c88f0dc2857b92",
+    "notebooks/colab_stage_04_s3_fit.py": "c7f2163331f18a0577bb05e2b074b0ceec269812863337347514c38632d6422b",
+    "notebooks/colab_stage_04_s5_fit.py": "bd0f0b94e149dd938278c5adc71c58657a0ff5778bb2f264657d49fa4b07eef5",
+    "src/models/sensitivity_ridge.py": "dcc4e747f4f8cd0293a15be43fc28996fed9370a5cac39c7ff89fcd4713f0faf"
+  },
+  "raw_negative_counts": {
+    "B1": 74649,
+    "B2": 73484
+  },
+  "reference_training_quality": [
+    "A",
+    "A:e"
+  ],
+  "report_file": "outputs/tables/stage_04_s5_fit_v1/report.json",
+  "runtime": {
+    "numpy": "2.4.6",
+    "peak_rss_bytes": 351584256,
+    "python": "3.13.18",
+    "through_feature_seconds": 9.174,
+    "total_seconds": 85.002
+  },
+  "scope": {
+    "evaluation_scoring_runs": 0,
+    "evaluation_thresholds_computed": 0,
+    "external_data_downloads": 0,
+    "protected_outcome_files_opened": 0,
+    "validation_target_values_joined": 0
+  },
+  "sensitivity_freeze_sha256": "02fb7f13680c9537ecfa113a79ff93505117955c6f633478430a847950d0cf7d",
+  "stage": "fit",
+  "status": "passed",
+  "tables": {
+    "fit_folds.csv": {
+      "rows": 19,
+      "sha256": "b745fbca435458e3053e49f6fcba76f85e0cc2add261b56931751ef6e9d41b3d"
+    },
+    "fold_quality_support.csv": {
+      "rows": 19,
+      "sha256": "738369b533cd9da630d40e60d974df226c5947f0fc83b56cfda5c0b0fc33e649"
+    },
+    "gauge_quality_support.csv": {
+      "rows": 405,
+      "sha256": "2cd9e5902b5aa425b3e9efa36023d63a3a040a82ecd0e1f79bf609a5b88676e6"
+    },
+    "negative_predictions.csv": {
+      "rows": 378,
+      "sha256": "4aa3d035fdc677c891fd5055b16e0c99e028d90fbf6b792f957c5ad2dca97aa3"
+    },
+    "preprocessing.csv": {
+      "rows": 1064,
+      "sha256": "d772a2085aaa67b3d6c5b43a23bb0993c94010738779eda41922ce491e6d9207"
+    },
+    "training_gauges.csv": {
+      "rows": 405,
+      "sha256": "4d7fa8c6d55bc1fdade26108601cca863fca3dd93b6af0bdf48d8e1a78e282ab"
+    }
+  },
+  "task": "04.7",
+  "training_gauges_lost_by_fold": {
+    "combined/S1_T1": 0,
+    "combined/S1_T2": 0,
+    "combined/S1_T3": 0,
+    "combined/S2_T1": 0,
+    "combined/S2_T2": 0,
+    "combined/S2_T3": 0,
+    "combined/S3_T1": 0,
+    "combined/S3_T2": 0,
+    "combined/S3_T3": 0,
+    "combined/S4_T1": 0,
+    "combined/S4_T2": 0,
+    "combined/S4_T3": 0,
+    "spatial/S1": 0,
+    "spatial/S2": 0,
+    "spatial/S3": 0,
+    "spatial/S4": 0,
+    "temporal/T1": 0,
+    "temporal/T2": 0,
+    "temporal/T3": 0
+  },
+  "training_label_totals": {
+    "combined": {
+      "A_only_training_labels": 892818,
+      "baseline_training_labels": 950664,
+      "removed_A_estimated": 57846
+    },
+    "spatial": {
+      "A_only_training_labels": 429198,
+      "baseline_training_labels": 457293,
+      "removed_A_estimated": 28095
+    },
+    "temporal": {
+      "A_only_training_labels": 297606,
+      "baseline_training_labels": 316888,
+      "removed_A_estimated": 19282
+    }
+  },
+  "training_quality": [
+    "A"
+  ]
+}

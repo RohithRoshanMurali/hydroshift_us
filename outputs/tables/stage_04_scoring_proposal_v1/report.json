@@ -1,0 +1,177 @@
+{
+  "dependency_receipts": {
+    "04.1": "38daba8bc44b7b3ef17933879037de72d467708b650cf3150ed634ad59d61f0a",
+    "04.2": "b6ca1e133c57e87976a0aa57bdde196849f289204e8825541b4c876f5a7e3df1",
+    "04.4": "d5899e312446d2ca523451de65db900df5dcb8ae32bedbe9f9b74c392381951a"
+  },
+  "design_status": "provisional_scoring_support_audit",
+  "methods": {
+    "A_only": "Keep primary Q95 and event windows; keep only A observations and entirely A event windows.",
+    "events": "Bridge one observed low day, with one observed shoulder on each side.",
+    "high_flow_estimator": "Type 7 linear interpolation, strict exceedance on matched evaluation observations.",
+    "high_flow_quantile": 0.95,
+    "history_days": 90,
+    "minimum_MAE_RMSE_PBIAS_days": 30,
+    "minimum_NSE_KGE_days": 90,
+    "minimum_complete_events": 5,
+    "minimum_high_days": 20,
+    "minimum_reference_days": 365
+  },
+  "pinned_inputs": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "provenance": {
+    "configs/project.yaml": "02fe71977534016d05259541d02e26bf3ac58a7fcab8c88126fbb087c4722c69",
+    "configs/stage_04_inputs_v1.json": "97a937b0c799045d1e8fc50924d28cc0a75e293271bf481567d3f7d8f35485bd",
+    "notebooks/colab_stage_04_scoring_support.py": "69ec6783d0d43b925b608324d1ca45c20cd548cc91c1c3f400a416baf458dcbe",
+    "src/data/development_profile.py": "179de4a6bdcd5c4439a0f11260c02864e4d047c091162aa2440b12fa7a76f3db",
+    "src/evaluation/development_scoring.py": "0f52901d8528ec6acf6a6eee7dc49425d1f4e03c30e059d3b3a7dc091c8bd49d"
+  },
+  "purpose": "Development-only observed scoring support. Numeric thresholds are scoring diagnostics.",
+  "risks_carried_forward": {
+    "R01": "open_scientific_limit",
+    "R02": "provisional_hold",
+    "R03": "provisional_hold",
+    "R04": "provisional_hold",
+    "R05": "open_monitor",
+    "R06": "controlled_with_residual_bias",
+    "R07": "controlled_with_open_support",
+    "R08": "controlled_with_residual_limit",
+    "R09": "controlled_pending_split_design",
+    "R10": "controlled_pending_split_design",
+    "R11": "open_scientific_limit",
+    "R12": "pending_protocol",
+    "R13": "open_scientific_limit",
+    "R14": "verified_with_version_dependency"
+  },
+  "scope": {
+    "baseline_groups": 624,
+    "external_data_downloads": 0,
+    "formal_splits_written": 0,
+    "models_fitted": 0,
+    "protected_groups": 443,
+    "protected_outcome_files_opened": 0
+  },
+  "scoring_support": {
+    "combined": {
+      "population_A": {
+        "A_only_days": 71299,
+        "A_only_high_flow_basin_folds_supported": 60,
+        "basin_folds": 81,
+        "basin_folds_with_Q95": 79,
+        "primary_censored_events_with_Q95": 12,
+        "primary_complete_events_with_Q95": 950,
+        "primary_high_flow_basin_folds_supported": 63,
+        "primary_high_flow_days_with_Q95": 3722,
+        "reference_days": 75967
+      },
+      "population_B": {
+        "A_only_days": 56248,
+        "A_only_high_flow_basin_folds_supported": 46,
+        "basin_folds": 63,
+        "basin_folds_with_Q95": 63,
+        "primary_censored_events_with_Q95": 9,
+        "primary_complete_events_with_Q95": 733,
+        "primary_high_flow_basin_folds_supported": 47,
+        "primary_high_flow_days_with_Q95": 2979,
+        "reference_days": 60444
+      }
+    },
+    "spatial": {
+      "population_A": {
+        "A_only_days": 143066,
+        "A_only_high_flow_basin_folds_supported": 27,
+        "basin_folds": 27,
+        "basin_folds_with_Q95": 27,
+        "primary_censored_events_with_Q95": 2,
+        "primary_complete_events_with_Q95": 1832,
+        "primary_high_flow_basin_folds_supported": 27,
+        "primary_high_flow_days_with_Q95": 7560,
+        "reference_days": 152431
+      },
+      "population_B": {
+        "A_only_days": 111273,
+        "A_only_high_flow_basin_folds_supported": 21,
+        "basin_folds": 21,
+        "basin_folds_with_Q95": 21,
+        "primary_censored_events_with_Q95": 1,
+        "primary_complete_events_with_Q95": 1434,
+        "primary_high_flow_basin_folds_supported": 21,
+        "primary_high_flow_days_with_Q95": 5955,
+        "reference_days": 119916
+      }
+    },
+    "temporal": {
+      "population_A": {
+        "A_only_days": 71299,
+        "A_only_high_flow_basin_folds_supported": 60,
+        "basin_folds": 81,
+        "basin_folds_with_Q95": 79,
+        "primary_censored_events_with_Q95": 12,
+        "primary_complete_events_with_Q95": 950,
+        "primary_high_flow_basin_folds_supported": 63,
+        "primary_high_flow_days_with_Q95": 3722,
+        "reference_days": 75967
+      },
+      "population_B": {
+        "A_only_days": 56248,
+        "A_only_high_flow_basin_folds_supported": 46,
+        "basin_folds": 63,
+        "basin_folds_with_Q95": 63,
+        "primary_censored_events_with_Q95": 9,
+        "primary_complete_events_with_Q95": 733,
+        "primary_high_flow_basin_folds_supported": 47,
+        "primary_high_flow_days_with_Q95": 2979,
+        "reference_days": 60444
+      }
+    }
+  },
+  "status": "passed",
+  "tables": {
+    "scoring_support_by_fold.csv": {
+      "rows": 38,
+      "sha256": "1411d6c4fcccb1592e15539f50d3ece61ee2b3663eb1117d79e4b9013e9a6869"
+    },
+    "scoring_support_by_gauge.csv": {
+      "rows": 336,
+      "sha256": "84d84a32d635be9dbf2c882ec6f10afd716b852a63b2e1aba845b9c57f2680cf"
+    }
+  },
+  "task": "04.5",
+  "validation_support_sha256": "96aae7c6021e6e000d7dabc014f3deffde68a29cd1cab1179fd93e36b48ec19c"
+}

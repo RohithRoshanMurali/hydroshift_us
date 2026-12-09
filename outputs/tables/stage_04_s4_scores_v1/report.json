@@ -1,0 +1,190 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "baseline_scored_case_sha256": "8669808d130b6e38bb9acccce133c4dd3406c9adc08169f5d1f401aaa14172d8",
+  "experiment": "S4",
+  "population_gauges": 21,
+  "primary_spatial_scores": [
+    {
+      "candidate_MAE_mean": 2.0101128255723406,
+      "comparator_MAE_mean": 2.0159912735436847,
+      "comparison": "refit_median",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": -0.0058784479713439326,
+      "flow": "all_flow",
+      "scored_basins": 21,
+      "scored_days": 119916
+    },
+    {
+      "candidate_MAE_mean": 12.003747736339074,
+      "comparator_MAE_mean": 12.111160823797176,
+      "comparison": "refit_median",
+      "complete_events_scored": 1434,
+      "delta_MAE_mean": -0.1074130874581029,
+      "flow": "high_flow",
+      "scored_basins": 21,
+      "scored_days": 5955
+    },
+    {
+      "candidate_MAE_mean": 1.6452658556941435,
+      "comparator_MAE_mean": 1.656762483592932,
+      "comparison": "refit_Daymet",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": -0.011496627898788645,
+      "flow": "all_flow",
+      "scored_basins": 21,
+      "scored_days": 119916
+    },
+    {
+      "candidate_MAE_mean": 7.726803733994071,
+      "comparator_MAE_mean": 7.640534679085505,
+      "comparison": "refit_Daymet",
+      "complete_events_scored": 1434,
+      "delta_MAE_mean": 0.0862690549085666,
+      "flow": "high_flow",
+      "scored_basins": 21,
+      "scored_days": 5955
+    },
+    {
+      "candidate_MAE_mean": 1.799219919986149,
+      "comparator_MAE_mean": 1.8808543065166916,
+      "comparison": "refit_PARDIG",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": -0.08163438653054263,
+      "flow": "all_flow",
+      "scored_basins": 21,
+      "scored_days": 119916
+    },
+    {
+      "candidate_MAE_mean": 8.468221533565432,
+      "comparator_MAE_mean": 8.340866269002502,
+      "comparison": "refit_PARDIG",
+      "complete_events_scored": 1434,
+      "delta_MAE_mean": 0.12735526456292834,
+      "flow": "high_flow",
+      "scored_basins": 21,
+      "scored_days": 5955
+    },
+    {
+      "candidate_MAE_mean": 1.8808543065166916,
+      "comparator_MAE_mean": 1.656762483592932,
+      "comparison": "source_A_fit_on_B",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.22409182292375954,
+      "flow": "all_flow",
+      "scored_basins": 21,
+      "scored_days": 119916
+    },
+    {
+      "candidate_MAE_mean": 8.340866269002502,
+      "comparator_MAE_mean": 7.640534679085505,
+      "comparison": "source_A_fit_on_B",
+      "complete_events_scored": 1434,
+      "delta_MAE_mean": 0.7003315899169983,
+      "flow": "high_flow",
+      "scored_basins": 21,
+      "scored_days": 5955
+    },
+    {
+      "candidate_MAE_mean": 1.799219919986149,
+      "comparator_MAE_mean": 1.6452658556941435,
+      "comparison": "source_B_refit_on_B",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.15395406429200556,
+      "flow": "all_flow",
+      "scored_basins": 21,
+      "scored_days": 119916
+    },
+    {
+      "candidate_MAE_mean": 8.468221533565432,
+      "comparator_MAE_mean": 7.726803733994071,
+      "comparison": "source_B_refit_on_B",
+      "complete_events_scored": 1434,
+      "delta_MAE_mean": 0.74141779957136,
+      "flow": "high_flow",
+      "scored_basins": 21,
+      "scored_days": 5955
+    }
+  ],
+  "provenance": {
+    "notebooks/colab_stage_04_s1_score.py": "a934c5a8f842058adcfd1ee7b2be8b98aa44a4b22fdf940e3a1eac55efd29286",
+    "notebooks/colab_stage_04_s2_score.py": "04171ba45d642633c9025ce147b0702615b509a34399380580619bb23a4bca20",
+    "notebooks/colab_stage_04_s4_score.py": "a51c33a552c59ae45a139d452224edf5663692bcfa7b3778d5611c32db09cd81"
+  },
+  "report_file": "outputs/tables/stage_04_s4_scores_v1/report.json",
+  "runtime": {
+    "peak_rss_bytes": 297476096,
+    "total_seconds": 47.196
+  },
+  "s4_fit_sha256": "ce06741f7fac6b6c4aa48d320d7e720cffdd9a4929ea5083040e5f63ab9e24c6",
+  "s4_prediction_sha256": "a86e5c024b7a7e848a0ef47aaceb823fffc5886ddd4ba398b8da748f86b2df9f",
+  "scope": {
+    "external_data_downloads": 0,
+    "fixed_baseline_scoring_cases_reused": true,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scorable_cases": {
+    "combined": 60444,
+    "spatial": 119916,
+    "temporal": 60444
+  },
+  "stage": "score",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 2940,
+      "sha256": "15a45b805fdec59181d71e5d690710faeafe515f8429645594a2f0d38f65220f"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 1260,
+      "sha256": "b60cc91f8bf07088cf188dbe2611ee38932fe51f34d1a697278d524f4fe2a57a"
+    },
+    "design_summary.csv": {
+      "rows": 60,
+      "sha256": "bdd0b04010ff82e648ab6041cf9e24e55965b3f4e9fb39e6bf6008c79906a14e"
+    },
+    "fold_summary.csv": {
+      "rows": 380,
+      "sha256": "a262f11db21f71d17389de337d5ab958379710f57efeb1f4a043ae785e64d7d4"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 147,
+      "sha256": "95a9887cd3922c8c1b7786cefee56c08078667a44021d5c29db60ac9e588b33f"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 300,
+      "sha256": "028ee6b6638bf69ef913f1228893b7a3800325e1943ed74cd6d8ad900fffda33"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 240,
+      "sha256": "7623cbfdb277556242df8e882ec06d7487b77ec292317c110f376932bceeff4d"
+    },
+    "peak_event_scores.csv": {
+      "rows": 26980,
+      "sha256": "1f2375b958b125fb897f482f994efec2a5d0b3e353bd1774750b9ae90d140695"
+    },
+    "raw_negative_diagnostics.csv": {
+      "rows": 588,
+      "sha256": "92795b89b75b4baee9532714bc42ad839c115db5853e386a6f93e0e1abad3b48"
+    },
+    "raw_negative_summary.csv": {
+      "rows": 12,
+      "sha256": "f1588eed14209f7683a2481247896898d926c3930b2ad38bb082b50174aced95"
+    },
+    "semi_arid_diagnostics.csv": {
+      "rows": 140,
+      "sha256": "b1f0bcce939a36b459959836674efc7e7c0250563e95e4df7387c2d5b404bebe"
+    },
+    "window_summary.csv": {
+      "rows": 120,
+      "sha256": "98ef5e7599d80a0396ed2659d02c4e29fbf909d9ac5af2720a2c9fb589da2a9e"
+    }
+  },
+  "task": "04.7",
+  "zero_semi_arid_training_folds": [
+    "spatial/S4",
+    "combined/S4_T1",
+    "combined/S4_T2",
+    "combined/S4_T3"
+  ]
+}

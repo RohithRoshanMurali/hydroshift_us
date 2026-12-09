@@ -1,0 +1,222 @@
+{
+  "dependency_receipts": {
+    "04.1": "38daba8bc44b7b3ef17933879037de72d467708b650cf3150ed634ad59d61f0a",
+    "04.2": "b6ca1e133c57e87976a0aa57bdde196849f289204e8825541b4c876f5a7e3df1"
+  },
+  "design_status": "provisional_support_audit",
+  "methods": {
+    "group_rule": "Use whole connectivity groups and the same assignments in both populations.",
+    "history_lengths": [
+      1,
+      30,
+      90,
+      180,
+      365
+    ],
+    "quality_rules": [
+      "A_or_A_estimated",
+      "A_only_support_sensitivity"
+    ],
+    "spatial_fold_count": 4,
+    "target_rule": "Assign by t+1; common weather history ends on t and may precede the role start.",
+    "temporal_validation_target_windows": [
+      [
+        "2007-01-01",
+        "2009-12-31"
+      ],
+      [
+        "2010-01-01",
+        "2012-12-31"
+      ],
+      [
+        "2013-01-01",
+        "2014-12-31"
+      ]
+    ]
+  },
+  "period": [
+    "1999-01-01",
+    "2014-12-31"
+  ],
+  "pinned_inputs": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "provenance": {
+    "configs/project.yaml": "02fe71977534016d05259541d02e26bf3ac58a7fcab8c88126fbb087c4722c69",
+    "configs/stage_04_inputs_v1.json": "97a937b0c799045d1e8fc50924d28cc0a75e293271bf481567d3f7d8f35485bd",
+    "notebooks/colab_stage_04_validation.py": "4aa409a6ff57ccccc3b7fa70084893fb2ad9dfba319d9b21bc0ee427e1f6fdc2",
+    "src/data/development_profile.py": "179de4a6bdcd5c4439a0f11260c02864e4d047c091162aa2440b12fa7a76f3db",
+    "src/evaluation/development_validation.py": "8ef617698d823cfc68a298488c92a054926094af8dfea5b0eb32c78a14daac5e"
+  },
+  "risks_carried_forward": {
+    "R01": "open_scientific_limit",
+    "R02": "provisional_hold",
+    "R03": "provisional_hold",
+    "R04": "provisional_hold",
+    "R05": "open_monitor",
+    "R06": "controlled_with_residual_bias",
+    "R07": "controlled_with_open_support",
+    "R08": "controlled_with_residual_limit",
+    "R09": "controlled_pending_split_design",
+    "R10": "controlled_pending_split_design",
+    "R11": "open_scientific_limit",
+    "R12": "pending_protocol",
+    "R13": "open_scientific_limit",
+    "R14": "verified_with_version_dependency"
+  },
+  "scope": {
+    "baseline_groups": 624,
+    "external_data_downloads": 0,
+    "formal_splits_written": 0,
+    "models_fitted": 0,
+    "protected_groups": 443,
+    "protected_outcome_files_opened": 0
+  },
+  "status": "passed",
+  "tables": {
+    "fold_gauge_support.csv": {
+      "rows": 1056,
+      "sha256": "96aae7c6021e6e000d7dabc014f3deffde68a29cd1cab1179fd93e36b48ec19c"
+    },
+    "fold_stratum_support.csv": {
+      "rows": 380,
+      "sha256": "e393f3b009aabdaea004eb180cb46c5dd54e6f7c60b7180950ed21f9aa87e2de"
+    },
+    "fold_support.csv": {
+      "rows": 76,
+      "sha256": "301d6d61d72402831c472d465d3b3931be25de4353193b0c83f8f0adb0fd4002"
+    }
+  },
+  "task": "04.4",
+  "validation_support": {
+    "combined": {
+      "population_A": {
+        "eligible_90d_range": [
+          4138,
+          7672
+        ],
+        "folds": 12,
+        "gauges_with_90d_range": [
+          6,
+          7
+        ]
+      },
+      "population_B": {
+        "eligible_90d_range": [
+          3408,
+          6576
+        ],
+        "folds": 12,
+        "gauges_with_90d_range": [
+          5,
+          6
+        ]
+      }
+    },
+    "spatial": {
+      "population_A": {
+        "eligible_90d_range": [
+          34331,
+          40068
+        ],
+        "folds": 4,
+        "gauges_with_90d_range": [
+          6,
+          7
+        ]
+      },
+      "population_B": {
+        "eligible_90d_range": [
+          28528,
+          34160
+        ],
+        "folds": 4,
+        "gauges_with_90d_range": [
+          5,
+          6
+        ]
+      }
+    },
+    "temporal": {
+      "population_A": {
+        "eligible_90d_range": [
+          17971,
+          29500
+        ],
+        "folds": 3,
+        "gauges_with_90d_range": [
+          26,
+          27
+        ]
+      },
+      "population_B": {
+        "eligible_90d_range": [
+          14412,
+          23016
+        ],
+        "folds": 3,
+        "gauges_with_90d_range": [
+          21,
+          21
+        ]
+      }
+    }
+  },
+  "zero_90d_validation_support": [
+    {
+      "fold": "T2",
+      "gauge_id": "06154410",
+      "population": "population_A"
+    },
+    {
+      "fold": "S3_T2",
+      "gauge_id": "06154410",
+      "population": "population_A"
+    },
+    {
+      "fold": "T3",
+      "gauge_id": "06154410",
+      "population": "population_A"
+    },
+    {
+      "fold": "S3_T3",
+      "gauge_id": "06154410",
+      "population": "population_A"
+    }
+  ]
+}

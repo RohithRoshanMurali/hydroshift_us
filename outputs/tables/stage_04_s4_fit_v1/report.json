@@ -1,0 +1,120 @@
+{
+  "baseline_fit_sha256": "b8261a044fa5b0e247e604b19a7121ff3f4f864fe01b17db9d975d6f68c14bc8",
+  "baseline_prediction_sha256": "7d72728e1d85b66679deb748cfcf00964628e97b04bb4abd0ec1af9e3a2b3d59",
+  "experiment": "S4",
+  "feature_count": 28,
+  "fit_counts": {
+    "Ridge": 38,
+    "weighted_regional_medians": 19
+  },
+  "fit_population": "B",
+  "history_days": 90,
+  "mask": "B90",
+  "matched_observed_counts": {
+    "combined": 60444,
+    "spatial": 119916,
+    "temporal": 60444
+  },
+  "population_gauge_ids": [
+    "02108000",
+    "02465493",
+    "02481510",
+    "03049800",
+    "03237280",
+    "06191500",
+    "06623800",
+    "07346045",
+    "08198500",
+    "08271000",
+    "09306242",
+    "09447800",
+    "11237500",
+    "11473900",
+    "11476600",
+    "11528700",
+    "12043000",
+    "12073500",
+    "12114500",
+    "12178100",
+    "12189500"
+  ],
+  "population_gauges": 21,
+  "precipitation_columns": {
+    "B1": "daymet_precip_mm",
+    "B2": "pardig_right_mm"
+  },
+  "prediction_file": "outputs/predictions/stage_04_s4_v1/held_out_predictions.csv.gz",
+  "prediction_keys": 243558,
+  "prediction_sha256": "a86e5c024b7a7e848a0ef47aaceb823fffc5886ddd4ba398b8da748f86b2df9f",
+  "provenance": {
+    "notebooks/colab_stage_04_s2_fit.py": "1ab9dd5192eca926b33b7dd189f246d6a93e808de8e5517306c88f0dc2857b92",
+    "notebooks/colab_stage_04_s4_fit.py": "9852fc5c8e68b47ab6ef1e130a7a2cdd91140c77ecdc26a7f54d6f1cb04c8204",
+    "src/models/sensitivity_ridge.py": "dcc4e747f4f8cd0293a15be43fc28996fed9370a5cac39c7ff89fcd4713f0faf"
+  },
+  "raw_negative_counts": {
+    "B1": 49617,
+    "B2": 50462
+  },
+  "report_file": "outputs/tables/stage_04_s4_fit_v1/report.json",
+  "runtime": {
+    "numpy": "2.4.6",
+    "peak_rss_bytes": 304603136,
+    "python": "3.13.18",
+    "through_feature_seconds": 8.695,
+    "total_seconds": 85.886
+  },
+  "scope": {
+    "evaluation_scoring_runs": 0,
+    "evaluation_thresholds_computed": 0,
+    "external_data_downloads": 0,
+    "protected_outcome_files_opened": 0,
+    "validation_target_values_joined": 0
+  },
+  "semi_arid_gauge_ids": [
+    "09447800"
+  ],
+  "sensitivity_freeze_sha256": "02fb7f13680c9537ecfa113a79ff93505117955c6f633478430a847950d0cf7d",
+  "spatial_semi_arid_training_gauges": {
+    "S1": 1,
+    "S2": 1,
+    "S3": 1,
+    "S4": 0
+  },
+  "spatial_training_gauges": {
+    "S1": 15,
+    "S2": 16,
+    "S3": 16,
+    "S4": 16
+  },
+  "stage": "fit",
+  "status": "passed",
+  "tables": {
+    "fit_folds.csv": {
+      "rows": 19,
+      "sha256": "5ce11a0c919b2b1164d779469c7606580976ce385955301eeeeef117b6fa4783"
+    },
+    "fold_support.csv": {
+      "rows": 38,
+      "sha256": "faa836f904a18986cf9e5046f9b731f68cd94696b7778cf7915971d36cb3cef9"
+    },
+    "negative_predictions.csv": {
+      "rows": 294,
+      "sha256": "582d478cf7c207f43ec2ff581ee9d5a9f453aa7c2d9624b84ddd140aecda9543"
+    },
+    "preprocessing.csv": {
+      "rows": 1064,
+      "sha256": "2e5adfcbb36b5e3d396d7f3a593f6af582d2e3b2db763770092dbb885ccbbfbe"
+    },
+    "training_gauges.csv": {
+      "rows": 315,
+      "sha256": "f9a3491197983a0e20262d13d3e8d1e702dd455f36b5431cc073e35e3e938657"
+    }
+  },
+  "task": "04.7",
+  "zero_semi_arid_training_folds": [
+    "spatial/S4",
+    "combined/S4_T1",
+    "combined/S4_T2",
+    "combined/S4_T3"
+  ]
+}

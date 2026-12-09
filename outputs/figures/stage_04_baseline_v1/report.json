@@ -1,0 +1,72 @@
+{
+  "files": {
+    "hydrograph_windows.csv": "0c178b20842fe185d348d9fa8cc4b7c51a2ff504376ebfc12b7baff02f62fb02",
+    "spatial_event_hydrographs.png": "990ea553dc46a57c7399be37617d1cf07bcaed43e2582d97b84b9630be173694",
+    "spatial_observed_vs_predicted.png": "d2c75f35587942fd091257f41b0ff9cb061826c51a79d2e2b5c2ce0481aa838d",
+    "spatial_ridge_residuals.png": "55827002ec703c926e1df1d27f2b4c292f4bbe3fabc4c944ce20fc1b338f3c71"
+  },
+  "hydrographs": [
+    {
+      "display_first": "1999-04-01",
+      "display_last": "1999-04-18",
+      "event_first": "1999-04-08",
+      "event_last": "1999-04-11",
+      "fold": "S4",
+      "gauge_id": "03049800",
+      "observed_peak_date": "1999-04-09",
+      "observed_peak_mm_day": "9.646521147757738",
+      "stratum": "continental_or_mixed"
+    },
+    {
+      "display_first": "1999-08-30",
+      "display_last": "1999-09-17",
+      "event_first": "1999-09-06",
+      "event_last": "1999-09-10",
+      "fold": "S1",
+      "gauge_id": "02108000",
+      "observed_peak_date": "1999-09-07",
+      "observed_peak_mm_day": "3.849546289424133",
+      "stratum": "humid_lowland"
+    },
+    {
+      "display_first": "1999-05-05",
+      "display_last": "1999-06-01",
+      "event_first": "1999-05-12",
+      "event_last": "1999-05-25",
+      "fold": "S3",
+      "gauge_id": "06154410",
+      "observed_peak_date": "1999-05-15",
+      "observed_peak_mm_day": "1.9627588946676076",
+      "stratum": "semi_arid"
+    },
+    {
+      "display_first": "1999-05-16",
+      "display_last": "1999-06-17",
+      "event_first": "1999-05-23",
+      "event_last": "1999-06-10",
+      "fold": "S1",
+      "gauge_id": "06191500",
+      "observed_peak_date": "1999-05-29",
+      "observed_peak_mm_day": "7.00023748441122",
+      "stratum": "snow_dominated_mountain"
+    },
+    {
+      "display_first": "2000-01-06",
+      "display_last": "2000-01-29",
+      "event_first": "2000-01-13",
+      "event_last": "2000-01-22",
+      "fold": "S1",
+      "gauge_id": "11476600",
+      "observed_peak_date": "2000-01-16",
+      "observed_peak_mm_day": "40.69355141104738",
+      "stratum": "wet_maritime"
+    }
+  ],
+  "matplotlib": "3.9.0",
+  "score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "scored_case_sha256": "8669808d130b6e38bb9acccce133c4dd3406c9adc08169f5d1f401aaa14172d8",
+  "source_script_sha256": "2eab4e9d9a1cf279af47eb1aef639298422405a5c8fa0fad9b4e4ded96db253b",
+  "spatial_days": 152431,
+  "spatial_gauges": 27,
+  "status": "passed"
+}

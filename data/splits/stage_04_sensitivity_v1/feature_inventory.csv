@@ -1,0 +1,134 @@
+recipe,history_days,position,feature,source,aggregation,unit,first_day_relative_to_issue,last_day_relative_to_issue
+H30,30,1,precipitation_t,precipitation,value,mm/day,0,0
+H30,30,2,daymet_tmin_c_t,daymet_tmin_c,value,deg C,0,0
+H30,30,3,daymet_tmax_c_t,daymet_tmax_c,value,deg C,0,0
+H30,30,4,daymet_srad_w_m2_t,daymet_srad_w_m2,value,W/m^2,0,0
+H30,30,5,daymet_vp_pa_t,daymet_vp_pa,value,Pa,0,0
+H30,30,6,precipitation_t_minus_1d,precipitation,value,mm/day,-1,-1
+H30,30,7,precipitation_t_minus_2d,precipitation,value,mm/day,-2,-2
+H30,30,8,precipitation_t_minus_6d,precipitation,value,mm/day,-6,-6
+H30,30,9,precipitation_sum_3d,precipitation,sum,mm,-2,0
+H30,30,10,precipitation_sum_7d,precipitation,sum,mm,-6,0
+H30,30,11,precipitation_sum_14d,precipitation,sum,mm,-13,0
+H30,30,12,precipitation_sum_30d,precipitation,sum,mm,-29,0
+H30,30,13,precipitation_prior_7d_excluding_t,precipitation,sum,mm,-7,-1
+H30,30,14,daymet_tmin_c_mean_7d,daymet_tmin_c,mean,deg C,-6,0
+H30,30,15,daymet_tmin_c_mean_30d,daymet_tmin_c,mean,deg C,-29,0
+H30,30,16,daymet_tmax_c_mean_7d,daymet_tmax_c,mean,deg C,-6,0
+H30,30,17,daymet_tmax_c_mean_30d,daymet_tmax_c,mean,deg C,-29,0
+H30,30,18,daymet_srad_w_m2_mean_7d,daymet_srad_w_m2,mean,W/m^2,-6,0
+H30,30,19,daymet_srad_w_m2_mean_30d,daymet_srad_w_m2,mean,W/m^2,-29,0
+H30,30,20,daymet_vp_pa_mean_7d,daymet_vp_pa,mean,Pa,-6,0
+H30,30,21,daymet_vp_pa_mean_30d,daymet_vp_pa,mean,Pa,-29,0
+H30,30,22,elev_mean,elev_mean,static,m,,
+H30,30,23,slope_mean,slope_mean,static,m/km,,
+H90,90,1,precipitation_t,precipitation,value,mm/day,0,0
+H90,90,2,daymet_tmin_c_t,daymet_tmin_c,value,deg C,0,0
+H90,90,3,daymet_tmax_c_t,daymet_tmax_c,value,deg C,0,0
+H90,90,4,daymet_srad_w_m2_t,daymet_srad_w_m2,value,W/m^2,0,0
+H90,90,5,daymet_vp_pa_t,daymet_vp_pa,value,Pa,0,0
+H90,90,6,precipitation_t_minus_1d,precipitation,value,mm/day,-1,-1
+H90,90,7,precipitation_t_minus_2d,precipitation,value,mm/day,-2,-2
+H90,90,8,precipitation_t_minus_6d,precipitation,value,mm/day,-6,-6
+H90,90,9,precipitation_sum_3d,precipitation,sum,mm,-2,0
+H90,90,10,precipitation_sum_7d,precipitation,sum,mm,-6,0
+H90,90,11,precipitation_sum_14d,precipitation,sum,mm,-13,0
+H90,90,12,precipitation_sum_30d,precipitation,sum,mm,-29,0
+H90,90,13,precipitation_sum_90d,precipitation,sum,mm,-89,0
+H90,90,14,precipitation_prior_7d_excluding_t,precipitation,sum,mm,-7,-1
+H90,90,15,daymet_tmin_c_mean_7d,daymet_tmin_c,mean,deg C,-6,0
+H90,90,16,daymet_tmin_c_mean_30d,daymet_tmin_c,mean,deg C,-29,0
+H90,90,17,daymet_tmin_c_mean_90d,daymet_tmin_c,mean,deg C,-89,0
+H90,90,18,daymet_tmax_c_mean_7d,daymet_tmax_c,mean,deg C,-6,0
+H90,90,19,daymet_tmax_c_mean_30d,daymet_tmax_c,mean,deg C,-29,0
+H90,90,20,daymet_tmax_c_mean_90d,daymet_tmax_c,mean,deg C,-89,0
+H90,90,21,daymet_srad_w_m2_mean_7d,daymet_srad_w_m2,mean,W/m^2,-6,0
+H90,90,22,daymet_srad_w_m2_mean_30d,daymet_srad_w_m2,mean,W/m^2,-29,0
+H90,90,23,daymet_srad_w_m2_mean_90d,daymet_srad_w_m2,mean,W/m^2,-89,0
+H90,90,24,daymet_vp_pa_mean_7d,daymet_vp_pa,mean,Pa,-6,0
+H90,90,25,daymet_vp_pa_mean_30d,daymet_vp_pa,mean,Pa,-29,0
+H90,90,26,daymet_vp_pa_mean_90d,daymet_vp_pa,mean,Pa,-89,0
+H90,90,27,elev_mean,elev_mean,static,m,,
+H90,90,28,slope_mean,slope_mean,static,m/km,,
+H180,180,1,precipitation_t,precipitation,value,mm/day,0,0
+H180,180,2,daymet_tmin_c_t,daymet_tmin_c,value,deg C,0,0
+H180,180,3,daymet_tmax_c_t,daymet_tmax_c,value,deg C,0,0
+H180,180,4,daymet_srad_w_m2_t,daymet_srad_w_m2,value,W/m^2,0,0
+H180,180,5,daymet_vp_pa_t,daymet_vp_pa,value,Pa,0,0
+H180,180,6,precipitation_t_minus_1d,precipitation,value,mm/day,-1,-1
+H180,180,7,precipitation_t_minus_2d,precipitation,value,mm/day,-2,-2
+H180,180,8,precipitation_t_minus_6d,precipitation,value,mm/day,-6,-6
+H180,180,9,precipitation_sum_3d,precipitation,sum,mm,-2,0
+H180,180,10,precipitation_sum_7d,precipitation,sum,mm,-6,0
+H180,180,11,precipitation_sum_14d,precipitation,sum,mm,-13,0
+H180,180,12,precipitation_sum_30d,precipitation,sum,mm,-29,0
+H180,180,13,precipitation_sum_180d,precipitation,sum,mm,-179,0
+H180,180,14,precipitation_prior_7d_excluding_t,precipitation,sum,mm,-7,-1
+H180,180,15,daymet_tmin_c_mean_7d,daymet_tmin_c,mean,deg C,-6,0
+H180,180,16,daymet_tmin_c_mean_30d,daymet_tmin_c,mean,deg C,-29,0
+H180,180,17,daymet_tmin_c_mean_180d,daymet_tmin_c,mean,deg C,-179,0
+H180,180,18,daymet_tmax_c_mean_7d,daymet_tmax_c,mean,deg C,-6,0
+H180,180,19,daymet_tmax_c_mean_30d,daymet_tmax_c,mean,deg C,-29,0
+H180,180,20,daymet_tmax_c_mean_180d,daymet_tmax_c,mean,deg C,-179,0
+H180,180,21,daymet_srad_w_m2_mean_7d,daymet_srad_w_m2,mean,W/m^2,-6,0
+H180,180,22,daymet_srad_w_m2_mean_30d,daymet_srad_w_m2,mean,W/m^2,-29,0
+H180,180,23,daymet_srad_w_m2_mean_180d,daymet_srad_w_m2,mean,W/m^2,-179,0
+H180,180,24,daymet_vp_pa_mean_7d,daymet_vp_pa,mean,Pa,-6,0
+H180,180,25,daymet_vp_pa_mean_30d,daymet_vp_pa,mean,Pa,-29,0
+H180,180,26,daymet_vp_pa_mean_180d,daymet_vp_pa,mean,Pa,-179,0
+H180,180,27,elev_mean,elev_mean,static,m,,
+H180,180,28,slope_mean,slope_mean,static,m/km,,
+H365,365,1,precipitation_t,precipitation,value,mm/day,0,0
+H365,365,2,daymet_tmin_c_t,daymet_tmin_c,value,deg C,0,0
+H365,365,3,daymet_tmax_c_t,daymet_tmax_c,value,deg C,0,0
+H365,365,4,daymet_srad_w_m2_t,daymet_srad_w_m2,value,W/m^2,0,0
+H365,365,5,daymet_vp_pa_t,daymet_vp_pa,value,Pa,0,0
+H365,365,6,precipitation_t_minus_1d,precipitation,value,mm/day,-1,-1
+H365,365,7,precipitation_t_minus_2d,precipitation,value,mm/day,-2,-2
+H365,365,8,precipitation_t_minus_6d,precipitation,value,mm/day,-6,-6
+H365,365,9,precipitation_sum_3d,precipitation,sum,mm,-2,0
+H365,365,10,precipitation_sum_7d,precipitation,sum,mm,-6,0
+H365,365,11,precipitation_sum_14d,precipitation,sum,mm,-13,0
+H365,365,12,precipitation_sum_30d,precipitation,sum,mm,-29,0
+H365,365,13,precipitation_sum_365d,precipitation,sum,mm,-364,0
+H365,365,14,precipitation_prior_7d_excluding_t,precipitation,sum,mm,-7,-1
+H365,365,15,daymet_tmin_c_mean_7d,daymet_tmin_c,mean,deg C,-6,0
+H365,365,16,daymet_tmin_c_mean_30d,daymet_tmin_c,mean,deg C,-29,0
+H365,365,17,daymet_tmin_c_mean_365d,daymet_tmin_c,mean,deg C,-364,0
+H365,365,18,daymet_tmax_c_mean_7d,daymet_tmax_c,mean,deg C,-6,0
+H365,365,19,daymet_tmax_c_mean_30d,daymet_tmax_c,mean,deg C,-29,0
+H365,365,20,daymet_tmax_c_mean_365d,daymet_tmax_c,mean,deg C,-364,0
+H365,365,21,daymet_srad_w_m2_mean_7d,daymet_srad_w_m2,mean,W/m^2,-6,0
+H365,365,22,daymet_srad_w_m2_mean_30d,daymet_srad_w_m2,mean,W/m^2,-29,0
+H365,365,23,daymet_srad_w_m2_mean_365d,daymet_srad_w_m2,mean,W/m^2,-364,0
+H365,365,24,daymet_vp_pa_mean_7d,daymet_vp_pa,mean,Pa,-6,0
+H365,365,25,daymet_vp_pa_mean_30d,daymet_vp_pa,mean,Pa,-29,0
+H365,365,26,daymet_vp_pa_mean_365d,daymet_vp_pa,mean,Pa,-364,0
+H365,365,27,elev_mean,elev_mean,static,m,,
+H365,365,28,slope_mean,slope_mean,static,m/km,,
+H90_weather_only,90,1,precipitation_t,precipitation,value,mm/day,0,0
+H90_weather_only,90,2,daymet_tmin_c_t,daymet_tmin_c,value,deg C,0,0
+H90_weather_only,90,3,daymet_tmax_c_t,daymet_tmax_c,value,deg C,0,0
+H90_weather_only,90,4,daymet_srad_w_m2_t,daymet_srad_w_m2,value,W/m^2,0,0
+H90_weather_only,90,5,daymet_vp_pa_t,daymet_vp_pa,value,Pa,0,0
+H90_weather_only,90,6,precipitation_t_minus_1d,precipitation,value,mm/day,-1,-1
+H90_weather_only,90,7,precipitation_t_minus_2d,precipitation,value,mm/day,-2,-2
+H90_weather_only,90,8,precipitation_t_minus_6d,precipitation,value,mm/day,-6,-6
+H90_weather_only,90,9,precipitation_sum_3d,precipitation,sum,mm,-2,0
+H90_weather_only,90,10,precipitation_sum_7d,precipitation,sum,mm,-6,0
+H90_weather_only,90,11,precipitation_sum_14d,precipitation,sum,mm,-13,0
+H90_weather_only,90,12,precipitation_sum_30d,precipitation,sum,mm,-29,0
+H90_weather_only,90,13,precipitation_sum_90d,precipitation,sum,mm,-89,0
+H90_weather_only,90,14,precipitation_prior_7d_excluding_t,precipitation,sum,mm,-7,-1
+H90_weather_only,90,15,daymet_tmin_c_mean_7d,daymet_tmin_c,mean,deg C,-6,0
+H90_weather_only,90,16,daymet_tmin_c_mean_30d,daymet_tmin_c,mean,deg C,-29,0
+H90_weather_only,90,17,daymet_tmin_c_mean_90d,daymet_tmin_c,mean,deg C,-89,0
+H90_weather_only,90,18,daymet_tmax_c_mean_7d,daymet_tmax_c,mean,deg C,-6,0
+H90_weather_only,90,19,daymet_tmax_c_mean_30d,daymet_tmax_c,mean,deg C,-29,0
+H90_weather_only,90,20,daymet_tmax_c_mean_90d,daymet_tmax_c,mean,deg C,-89,0
+H90_weather_only,90,21,daymet_srad_w_m2_mean_7d,daymet_srad_w_m2,mean,W/m^2,-6,0
+H90_weather_only,90,22,daymet_srad_w_m2_mean_30d,daymet_srad_w_m2,mean,W/m^2,-29,0
+H90_weather_only,90,23,daymet_srad_w_m2_mean_90d,daymet_srad_w_m2,mean,W/m^2,-89,0
+H90_weather_only,90,24,daymet_vp_pa_mean_7d,daymet_vp_pa,mean,Pa,-6,0
+H90_weather_only,90,25,daymet_vp_pa_mean_30d,daymet_vp_pa,mean,Pa,-29,0
+H90_weather_only,90,26,daymet_vp_pa_mean_90d,daymet_vp_pa,mean,Pa,-89,0

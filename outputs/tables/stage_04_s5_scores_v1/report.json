@@ -1,0 +1,233 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "baseline_scored_case_sha256": "8669808d130b6e38bb9acccce133c4dd3406c9adc08169f5d1f401aaa14172d8",
+  "experiment": "S5",
+  "primary_spatial_quality_inventory": {
+    "A_only_Q95_days": 7348,
+    "A_only_high_flow_basin_folds_supported": 27,
+    "days_without_usable_observations": 2927,
+    "design": "spatial",
+    "observed_A_days": 143066,
+    "observed_A_estimated_days": 9365,
+    "population": "A",
+    "predictor_keys": 155358,
+    "primary_Q95_days": 7560,
+    "primary_high_flow_basin_folds_supported": 27
+  },
+  "primary_spatial_scores": [
+    {
+      "candidate_MAE_mean": 1.7072730706749637,
+      "comparator_MAE_mean": 1.7014690409140494,
+      "comparison": "training_quality_Daymet",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.00580402976091436,
+      "flow": "all_flow",
+      "quality": "A_only",
+      "scored_basins": 27,
+      "scored_days": 143066
+    },
+    {
+      "candidate_MAE_mean": 8.405997514955287,
+      "comparator_MAE_mean": 8.446098678127575,
+      "comparison": "training_quality_Daymet",
+      "complete_events_scored": 1718,
+      "delta_MAE_mean": -0.04010116317228735,
+      "flow": "high_flow",
+      "quality": "A_only",
+      "scored_basins": 27,
+      "scored_days": 7348
+    },
+    {
+      "candidate_MAE_mean": 1.703662924058211,
+      "comparator_MAE_mean": 1.695872247387684,
+      "comparison": "training_quality_Daymet",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.007790676670527079,
+      "flow": "all_flow",
+      "quality": "primary",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate_MAE_mean": 8.428414711361622,
+      "comparator_MAE_mean": 8.46880738211361,
+      "comparison": "training_quality_Daymet",
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": -0.04039267075198789,
+      "flow": "high_flow",
+      "quality": "primary",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "candidate_MAE_mean": 1.9869453149967722,
+      "comparator_MAE_mean": 1.9838694127719911,
+      "comparison": "training_quality_PARDIG",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.003075902224781194,
+      "flow": "all_flow",
+      "quality": "A_only",
+      "scored_basins": 27,
+      "scored_days": 143066
+    },
+    {
+      "candidate_MAE_mean": 9.260081604613964,
+      "comparator_MAE_mean": 9.275575951056053,
+      "comparison": "training_quality_PARDIG",
+      "complete_events_scored": 1718,
+      "delta_MAE_mean": -0.015494346442089387,
+      "flow": "high_flow",
+      "quality": "A_only",
+      "scored_basins": 27,
+      "scored_days": 7348
+    },
+    {
+      "candidate_MAE_mean": 1.969642807740518,
+      "comparator_MAE_mean": 1.9644362809019993,
+      "comparison": "training_quality_PARDIG",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.005206526838518495,
+      "flow": "all_flow",
+      "quality": "primary",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate_MAE_mean": 9.282426976519705,
+      "comparator_MAE_mean": 9.298379280869247,
+      "comparison": "training_quality_PARDIG",
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": -0.015952304349542902,
+      "flow": "high_flow",
+      "quality": "primary",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "candidate_MAE_mean": 1.9869453149967722,
+      "comparator_MAE_mean": 1.7072730706749637,
+      "comparison": "source_A_only_training",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.27967224432180854,
+      "flow": "all_flow",
+      "quality": "A_only",
+      "scored_basins": 27,
+      "scored_days": 143066
+    },
+    {
+      "candidate_MAE_mean": 9.260081604613964,
+      "comparator_MAE_mean": 8.405997514955287,
+      "comparison": "source_A_only_training",
+      "complete_events_scored": 1718,
+      "delta_MAE_mean": 0.8540840896586768,
+      "flow": "high_flow",
+      "quality": "A_only",
+      "scored_basins": 27,
+      "scored_days": 7348
+    },
+    {
+      "candidate_MAE_mean": 1.969642807740518,
+      "comparator_MAE_mean": 1.703662924058211,
+      "comparison": "source_A_only_training",
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.2659798836823067,
+      "flow": "all_flow",
+      "quality": "primary",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate_MAE_mean": 9.282426976519705,
+      "comparator_MAE_mean": 8.428414711361622,
+      "comparison": "source_A_only_training",
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": 0.8540122651580825,
+      "flow": "high_flow",
+      "quality": "primary",
+      "scored_basins": 27,
+      "scored_days": 7560
+    }
+  ],
+  "provenance": {
+    "notebooks/colab_stage_04_s1_score.py": "a934c5a8f842058adcfd1ee7b2be8b98aa44a4b22fdf940e3a1eac55efd29286",
+    "notebooks/colab_stage_04_s2_score.py": "04171ba45d642633c9025ce147b0702615b509a34399380580619bb23a4bca20",
+    "notebooks/colab_stage_04_s4_score.py": "a51c33a552c59ae45a139d452224edf5663692bcfa7b3778d5611c32db09cd81",
+    "notebooks/colab_stage_04_s5_score.py": "a48699490db57247cf8a1d0383b539bd089009d2f68279faa25572326fac09a3"
+  },
+  "report_file": "outputs/tables/stage_04_s5_scores_v1/report.json",
+  "runtime": {
+    "peak_rss_bytes": 312180736,
+    "total_seconds": 54.506
+  },
+  "s5_fit_sha256": "a3dfe03693b5eda64721774c71310dfd136c4eadb5591a2296eb75b7be86659d",
+  "s5_prediction_sha256": "146c1a382d8f1008fd572644ea33ab0166545eb40ba75c79a05ff63812464adf",
+  "scope": {
+    "Q95_recomputed_for_A_only_evaluation": false,
+    "external_data_downloads": 0,
+    "fixed_baseline_scoring_cases_reused": true,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scorable_cases": {
+    "combined": 75967,
+    "spatial": 152431,
+    "temporal": 75967
+  },
+  "stage": "score",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 3024,
+      "sha256": "246f74f39f81fa812fba3176b300bee83fb2bcf9a93c83a48958257d3437d679"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 1296,
+      "sha256": "4f028eb3ddb232ff421507a1aefc30af750e75e66299941eea0e11214291a0c3"
+    },
+    "design_summary.csv": {
+      "rows": 96,
+      "sha256": "929525e75a1a753c8a4f127046c14f92c3dbd76500c2e522fca37bb3b6a81c56"
+    },
+    "evaluation_quality_sensitivity.csv": {
+      "rows": 72,
+      "sha256": "1dc62376c6e089c3aa332785b03798c40a1a79d47b0930743531d4db49d328d0"
+    },
+    "fold_summary.csv": {
+      "rows": 608,
+      "sha256": "75b2d4c2d277ea20c3835ee199ed07cdb32ae46377aec7bca1f52521b9c52885"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 189,
+      "sha256": "13511908da535d648d2b75573923932f52cc5f524b39ef514b6df9790573bcae"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 480,
+      "sha256": "d52acd3134ab07e3425251964d839c8944e4d8a5b8a4f06bd7f98f67876315fe"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 384,
+      "sha256": "9c4c68300ea8e44a8c6d795d2816bf42f9ad75b633ee4253686b7b38578d029d"
+    },
+    "peak_event_scores.csv": {
+      "rows": 27960,
+      "sha256": "a39d688aff6eae4d320597d7ed24bd5f58d8aa55578a4b67986544893d0bc67c"
+    },
+    "quality_inventory.csv": {
+      "rows": 6,
+      "sha256": "c8052850d311535b36550485b2a99ca4adcd769143d217ac4efeef2c38b44377"
+    },
+    "raw_negative_diagnostics.csv": {
+      "rows": 756,
+      "sha256": "de5833e8ad74c3c92eb89e5c8bf2aea8121df88c8574836038f3e8a59556b958"
+    },
+    "raw_negative_summary.csv": {
+      "rows": 24,
+      "sha256": "ead7412f92d7fdc8da0f5cd7ec2f61a6467a87d8e1337d6848c305c42f164bf2"
+    },
+    "window_summary.csv": {
+      "rows": 192,
+      "sha256": "523b29c2951a43beaa1c1034cbae34761dc85605c276d5132cadfa2db8e8753b"
+    }
+  },
+  "task": "04.7"
+}

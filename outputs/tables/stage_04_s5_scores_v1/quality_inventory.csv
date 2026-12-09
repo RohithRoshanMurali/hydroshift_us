@@ -1,0 +1,7 @@
+design,population,predictor_keys,observed_A_days,observed_A_estimated_days,days_without_usable_observations,primary_Q95_days,A_only_Q95_days,primary_high_flow_basin_folds_supported,A_only_high_flow_basin_folds_supported
+combined,A,78894,71299,4668,2927,3722,3596,63,60
+combined,B_subset,61362,56248,4196,918,2979,2897,47,46
+spatial,A,155358,143066,9365,2927,7560,7348,27,27
+spatial,B_subset,120834,111273,8643,918,5955,5789,21,21
+temporal,A,78894,71299,4668,2927,3722,3596,63,60
+temporal,B_subset,61362,56248,4196,918,2979,2897,47,46

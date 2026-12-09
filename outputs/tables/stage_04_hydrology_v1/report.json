@@ -1,0 +1,292 @@
+{
+  "date_basis": "Retrospective nominal calendar labels.",
+  "eda_extremes_sha256": "2093cb7000616e0691b089f7ac42abdf431125cd3d2adf6e8bba9bd8189c4fcb",
+  "input_receipt_sha256": "38daba8bc44b7b3ef17933879037de72d467708b650cf3150ed634ad59d61f0a",
+  "methods": {
+    "feature_offsets_back_from_target_inclusive": {
+      "daily_lag_14d": [
+        14,
+        14
+      ],
+      "daily_lag_1d": [
+        1,
+        1
+      ],
+      "daily_lag_2d": [
+        2,
+        2
+      ],
+      "daily_lag_3d": [
+        3,
+        3
+      ],
+      "daily_lag_5d": [
+        5,
+        5
+      ],
+      "daily_lag_7d": [
+        7,
+        7
+      ],
+      "prior_7d_excluding_issue": [
+        2,
+        8
+      ],
+      "sum_14d_through_issue": [
+        1,
+        14
+      ],
+      "sum_30d_through_issue": [
+        1,
+        30
+      ],
+      "sum_3d_through_issue": [
+        1,
+        3
+      ],
+      "sum_7d_through_issue": [
+        1,
+        7
+      ]
+    },
+    "high_flow_basis": "Strict exceedance of the descriptive Task 04.1 gauge-wise observed P95.",
+    "matched_history_days_through_issue": 30,
+    "minimum_correlation_target_days": 30,
+    "rank_correlation": "Spearman, average ranks for ties, undefined for either constant input.",
+    "season_basis": "Target date label.",
+    "swe_basis": "Daymet diagnostic SWE from issue-1 to issue. No predictor change.",
+    "temperature_basis": "Issue-day Daymet temperature relative to 0 \u00b0C.",
+    "temperature_order_rule": "Tmin > Tmax is unclassifiable for temperature regimes. Keep raw values and matched cases."
+  },
+  "period": [
+    "1999-01-01",
+    "2014-12-31"
+  ],
+  "pinned_inputs": {
+    "configs/stage_03_scientific_risks.json": {
+      "bytes": 8496,
+      "sha256": "1a12760d96939322a27f5850c7aace61e2ff0e28165d7caea66b97114125d921"
+    },
+    "data/processed/stage_03_development_1999_2014.csv": {
+      "bytes": 49183682,
+      "sha256": "8a3f816a970fb30388fb1c4a56d3eab325a19ded134038ee435c455a9907e056"
+    },
+    "data/processed/stage_03_development_1999_2014_static_v1.csv": {
+      "bytes": 51988823,
+      "sha256": "7152a88d665efbf369a71052cc8b89156d752b32a0f1ff78001fc97218f06032"
+    },
+    "data/processed/stage_03_development_static_v1.csv": {
+      "bytes": 780,
+      "sha256": "e28de51e57b00e56c1325e0139bf81c13bf627313e1d1a1689d25bb60fbc395f"
+    },
+    "outputs/tables/stage_03_catchment_screen_connectivity.json": {
+      "bytes": 352319,
+      "sha256": "d30b4e260ee518cc41f52c44342e96a1f867aeb5af98392966582e88e04aacd8"
+    },
+    "outputs/tables/stage_03_catchment_screen_development_manifest.json": {
+      "bytes": 7067,
+      "sha256": "f631479ae391927dbd8a93bcda38c60c21c28e34037387c78ba6ae3d1770897f"
+    },
+    "outputs/tables/stage_03_catchment_screen_protected_groups.json": {
+      "bytes": 211468,
+      "sha256": "fba9fd4548a6fe732b5e6731f793100703613c44a04e2d54198e417a3ffba204"
+    },
+    "outputs/tables/stage_03_final_spatial_support.csv": {
+      "bytes": 17927,
+      "sha256": "3a50cf40be55d0f15aa9dfdf0b8746160888718a8efa2fc407049a66961c8347"
+    },
+    "outputs/tables/stage_03_modelling_eligibility_v1.csv": {
+      "bytes": 4107,
+      "sha256": "027eebc73b77967d37a9aaee4516abbdfd5ba03d23155b9f42c8ea30d6f3e2f4"
+    }
+  },
+  "population_support": {
+    "all_30": {
+      "gauges": 30,
+      "high_days_both_wet": 4096,
+      "high_days_daymet_only_wet": 825,
+      "high_days_neither_wet": 2989,
+      "high_days_pardig_only_wet": 520,
+      "high_flow_days": 8430,
+      "target_days": 171419,
+      "target_days_with_issue_temperature_order_flag": 11,
+      "target_days_with_valid_issue_temperature_order": 171408
+    },
+    "population_A": {
+      "gauges": 27,
+      "high_days_both_wet": 3743,
+      "high_days_daymet_only_wet": 757,
+      "high_days_neither_wet": 2615,
+      "high_days_pardig_only_wet": 474,
+      "high_flow_days": 7589,
+      "target_days": 154051,
+      "target_days_with_issue_temperature_order_flag": 11,
+      "target_days_with_valid_issue_temperature_order": 154040
+    },
+    "population_B": {
+      "gauges": 21,
+      "high_days_both_wet": 2867,
+      "high_days_daymet_only_wet": 601,
+      "high_days_neither_wet": 2117,
+      "high_days_pardig_only_wet": 395,
+      "high_flow_days": 5980,
+      "target_days": 121176,
+      "target_days_with_issue_temperature_order_flag": 11,
+      "target_days_with_valid_issue_temperature_order": 121165
+    }
+  },
+  "provenance": {
+    "configs/project.yaml": "02fe71977534016d05259541d02e26bf3ac58a7fcab8c88126fbb087c4722c69",
+    "configs/stage_04_inputs_v1.json": "97a937b0c799045d1e8fc50924d28cc0a75e293271bf481567d3f7d8f35485bd",
+    "notebooks/colab_stage_04_hydrology.py": "f7aca740c25c88f5e9ef9e83d6d74be832a59fd3fc86f6f5bf04a7532da8ff7d",
+    "src/data/development_profile.py": "179de4a6bdcd5c4439a0f11260c02864e4d047c091162aa2440b12fa7a76f3db",
+    "src/data/hydrological_diagnostics.py": "0b8fb41ca0f4d36f598d0c2cd68459dfeed878d9c35a4ffe114daaf2ba674b86"
+  },
+  "rain_comparison": {
+    "Daymet": "daymet_precip_mm",
+    "PARDIG-LR": "pardig_right_mm",
+    "wet_day_min_mm": 1.0
+  },
+  "risks_carried_forward": {
+    "R01": "open_scientific_limit",
+    "R02": "provisional_hold",
+    "R03": "provisional_hold",
+    "R04": "provisional_hold",
+    "R05": "open_monitor",
+    "R06": "controlled_with_residual_bias",
+    "R07": "controlled_with_open_support",
+    "R08": "controlled_with_residual_limit",
+    "R09": "controlled_pending_split_design",
+    "R10": "controlled_pending_split_design",
+    "R11": "open_scientific_limit",
+    "R12": "pending_protocol",
+    "R13": "open_scientific_limit",
+    "R14": "verified_with_version_dependency"
+  },
+  "scope": {
+    "baseline_groups": 624,
+    "external_data_downloads": 0,
+    "formal_splits_written": 0,
+    "models_fitted": 0,
+    "protected_groups": 443,
+    "protected_outcome_files_opened": 0
+  },
+  "status": "passed",
+  "tables": {
+    "association_summary.csv": {
+      "rows": 990,
+      "sha256": "0e9f5c6f1fd15d6953932fd3afbc713af6a5ccdce02eea924aed7a6033db367e"
+    },
+    "high_flow_context.csv": {
+      "rows": 150,
+      "sha256": "478f2a9459f995311a106add3367bd5d64c8c52e320da77f1b5e7b58cd1c44ef"
+    },
+    "rain_runoff_associations.csv": {
+      "rows": 1650,
+      "sha256": "1d78979212217e6ed7a387faf68b85129c59e0d1bcf9d34bbf514eb581428c16"
+    },
+    "snow_context.csv": {
+      "rows": 450,
+      "sha256": "579eded063376480e78ca7e5bd8d3bac58d28346c442acda6541bc8b3f17e15f"
+    },
+    "temperature_response.csv": {
+      "rows": 900,
+      "sha256": "736376b71b7dfc247392dc3c3ee5dc8dcc465d8c1656dfb7d12ba3491c28f5cd"
+    }
+  },
+  "task": "04.2",
+  "temperature_order_qc": {
+    "flagged_records": [
+      {
+        "daymet_tmax_c": -0.13,
+        "daymet_tmin_c": 1.1,
+        "gauge_id": "11237500",
+        "issue_date_label": "2011-05-19",
+        "matched_target": true,
+        "next_date_label": "2011-05-20"
+      },
+      {
+        "daymet_tmax_c": 3.94,
+        "daymet_tmin_c": 4.22,
+        "gauge_id": "11473900",
+        "issue_date_label": "2003-12-24",
+        "matched_target": true,
+        "next_date_label": "2003-12-25"
+      },
+      {
+        "daymet_tmax_c": -0.92,
+        "daymet_tmin_c": -0.9,
+        "gauge_id": "11473900",
+        "issue_date_label": "2006-03-06",
+        "matched_target": true,
+        "next_date_label": "2006-03-07"
+      },
+      {
+        "daymet_tmax_c": 5.87,
+        "daymet_tmin_c": 6.04,
+        "gauge_id": "11473900",
+        "issue_date_label": "2006-12-14",
+        "matched_target": true,
+        "next_date_label": "2006-12-15"
+      },
+      {
+        "daymet_tmax_c": 7.4,
+        "daymet_tmin_c": 9.21,
+        "gauge_id": "11473900",
+        "issue_date_label": "2008-10-04",
+        "matched_target": true,
+        "next_date_label": "2008-10-05"
+      },
+      {
+        "daymet_tmax_c": 2.63,
+        "daymet_tmin_c": 3.02,
+        "gauge_id": "11473900",
+        "issue_date_label": "2010-01-18",
+        "matched_target": true,
+        "next_date_label": "2010-01-19"
+      },
+      {
+        "daymet_tmax_c": 5.17,
+        "daymet_tmin_c": 6.16,
+        "gauge_id": "11473900",
+        "issue_date_label": "2010-04-14",
+        "matched_target": true,
+        "next_date_label": "2010-04-15"
+      },
+      {
+        "daymet_tmax_c": 6.68,
+        "daymet_tmin_c": 6.9,
+        "gauge_id": "11473900",
+        "issue_date_label": "2012-11-21",
+        "matched_target": true,
+        "next_date_label": "2012-11-22"
+      },
+      {
+        "daymet_tmax_c": 1.36,
+        "daymet_tmin_c": 2.0,
+        "gauge_id": "11473900",
+        "issue_date_label": "2012-12-21",
+        "matched_target": true,
+        "next_date_label": "2012-12-22"
+      },
+      {
+        "daymet_tmax_c": 2.65,
+        "daymet_tmin_c": 3.49,
+        "gauge_id": "11528700",
+        "issue_date_label": "2004-01-15",
+        "matched_target": true,
+        "next_date_label": "2004-01-16"
+      },
+      {
+        "daymet_tmax_c": 4.33,
+        "daymet_tmin_c": 5.01,
+        "gauge_id": "11528700",
+        "issue_date_label": "2005-12-28",
+        "matched_target": true,
+        "next_date_label": "2005-12-29"
+      }
+    ],
+    "flagged_weather_days": 11,
+    "gauges_with_flags": 3
+  }
+}

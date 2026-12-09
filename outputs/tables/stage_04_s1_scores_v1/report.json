@@ -1,0 +1,165 @@
+{
+  "baseline_score_sha256": "62e4dcd8e7d77eb5cbaa11ddb442d04e1054c33f0f920c5e83a1b315ef7afc35",
+  "baseline_scored_case_sha256": "8669808d130b6e38bb9acccce133c4dd3406c9adc08169f5d1f401aaa14172d8",
+  "experiment": "S1",
+  "primary_spatial_scores": [
+    {
+      "candidate": "utc_trapezoid",
+      "candidate_MAE_mean": 1.9646181380400238,
+      "comparator": "daymet",
+      "comparator_MAE_mean": 1.695872247387684,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.26874589065233984,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate": "utc_trapezoid",
+      "candidate_MAE_mean": 9.30089498530077,
+      "comparator": "daymet",
+      "comparator_MAE_mean": 8.46880738211361,
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": 0.8320876031871598,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "candidate": "utc_trapezoid",
+      "candidate_MAE_mean": 1.9646181380400238,
+      "comparator": "utc_right",
+      "comparator_MAE_mean": 1.9644362809019993,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.00018185713802459206,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate": "utc_trapezoid",
+      "candidate_MAE_mean": 9.30089498530077,
+      "comparator": "utc_right",
+      "comparator_MAE_mean": 9.298379280869247,
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": 0.002515704431522282,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "candidate": "local_standard",
+      "candidate_MAE_mean": 1.9579701991286542,
+      "comparator": "daymet",
+      "comparator_MAE_mean": 1.695872247387684,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": 0.26209795174097017,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate": "local_standard",
+      "candidate_MAE_mean": 9.16253585299507,
+      "comparator": "daymet",
+      "comparator_MAE_mean": 8.46880738211361,
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": 0.6937284708814597,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "candidate": "local_standard",
+      "candidate_MAE_mean": 1.9579701991286542,
+      "comparator": "utc_right",
+      "comparator_MAE_mean": 1.9644362809019993,
+      "complete_events_scored": 0,
+      "delta_MAE_mean": -0.006466081773345098,
+      "flow": "all_flow",
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "candidate": "local_standard",
+      "candidate_MAE_mean": 9.16253585299507,
+      "comparator": "utc_right",
+      "comparator_MAE_mean": 9.298379280869247,
+      "complete_events_scored": 1832,
+      "delta_MAE_mean": -0.13584342787417783,
+      "flow": "high_flow",
+      "scored_basins": 27,
+      "scored_days": 7560
+    }
+  ],
+  "provenance": {
+    "notebooks/colab_stage_04_s1_score.py": "a934c5a8f842058adcfd1ee7b2be8b98aa44a4b22fdf940e3a1eac55efd29286"
+  },
+  "report_file": "outputs/tables/stage_04_s1_scores_v1/report.json",
+  "runtime": {
+    "peak_rss_bytes": 311488512,
+    "total_seconds": 40.602
+  },
+  "s1_fit_sha256": "4102a2a5cab0f5f1964f828130239be5c8ec1e5fb0788d5ce60eebcbfd241cf3",
+  "s1_prediction_sha256": "2caf554de07d947d7f7ae05d02e8fdd62a4d5a5be4cf3b7e4921263977f2c0ff",
+  "scope": {
+    "external_data_downloads": 0,
+    "fixed_baseline_scoring_cases_reused": true,
+    "model_fits": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scorable_cases": {
+    "combined": 75967,
+    "spatial": 152431,
+    "temporal": 75967
+  },
+  "stage": "score",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 3024,
+      "sha256": "4d5d36da0ce2fec965cf9eb77da600c44a6909a07a25859725082c8c0efa8cda"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 1296,
+      "sha256": "dd6af69de5cdaaa1278edbdeede4bda8fa01bc2c6c1a2389af43cbc5eac96403"
+    },
+    "design_summary.csv": {
+      "rows": 96,
+      "sha256": "95b2720ec28f626723fde200f03e88df58a52747782e0c2ec95631f156c6489a"
+    },
+    "fold_summary.csv": {
+      "rows": 608,
+      "sha256": "6da3d352fc26a6a458ed5e6cf507cd6ca699ae481bcd9514b13c5b4a875097f8"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 189,
+      "sha256": "13511908da535d648d2b75573923932f52cc5f524b39ef514b6df9790573bcae"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 480,
+      "sha256": "51db073d606e364b29866d5eebccba97f972357f4ad24e0ea57a244501c2d398"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 384,
+      "sha256": "00bd81907c8a465eb1a61a842c9598f250ab70948dbf7a6a77d044bf287efbcc"
+    },
+    "peak_event_scores.csv": {
+      "rows": 27960,
+      "sha256": "3a90b40a6a592ebb85200225f6ac4ba7ab26da572cb131b0973f799224a86458"
+    },
+    "raw_negative_diagnostics.csv": {
+      "rows": 756,
+      "sha256": "2f0861a2e85d8daa90700f78164db7309c3089ab6fe7ac0e710d45f06fd1d9e4"
+    },
+    "raw_negative_summary.csv": {
+      "rows": 24,
+      "sha256": "b5948cfd8af4103f33f5ef458bec42529992ce8e0c5d36c2aa3f77925985ffcd"
+    },
+    "window_summary.csv": {
+      "rows": 192,
+      "sha256": "e5a8a2d0801c1fcec8918c3a5f188e12633d9d57a4c999e9dda705a1c9dfaf87"
+    }
+  },
+  "task": "04.7"
+}

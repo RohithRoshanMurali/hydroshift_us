@@ -1,0 +1,47 @@
+# HydroShift-US | Task 04.5 proposed scoring protocol
+
+The primary score is mean absolute error (MAE) of observed daily streamflow depth, in mm/day. Give each eligible basin equal weight in the paired precipitation comparison. Report the spatial, temporal and combined designs separately. Population A is the primary development population. Population B is a spatial-support sensitivity with a different hydroclimatic mix. This is a proposal for Master Chat review. Its date labels describe retrospective prediction and retain the source timing and reconstruction limits. [Predictor adequacy](stage_04_predictor_adequacy.md) · [Development validation](stage_04_development_workflow.md#task-044-verified-results)
+
+## Common case mask
+
+1. Before prediction, define the shared predictor-eligible key list within each evaluation fold, using the evaluation basin, target date and calendar history. The working history is 90 consecutive dates ending at t. Both rainfall sources need eligible values across the required window. All shared weather and both static fields must be available and identical. The exact target label is t+1, and its date determines the fold role. Compare alternative histories on the intersection of their eligible keys and report their individual coverage.
+2. Generate predictions for the entire predictor-eligible list. Check that each prespecified arm supplies one finite value per expected key. Unexpected, duplicate, missing or nonfinite predictions fail paired validation, with reasons recorded. Preserve native units and score finite prediction values as emitted. Count negative predictions. Any transformation of predictions belongs to the frozen prediction procedure.
+3. Join the same observations to each arm after checking the prediction keys. Score on a shared observation mask using available, nonnegative discharge with flag `A` or `A:e`. Missing rows, `M` and targets outside the period are ineligible. Retain valid zero flow and track estimated records. The 11 verified inverted temperature values stay in the shared inputs under the present support check. Any future quality transform or omission requires a common policy and a refreshed key audit.
+4. Fit all transformations, regional reference values and learned parameters inside the training role. Keep numeric high-flow thresholds and high-flow indicators within scoring. Use the same key rules for both precipitation arms, for cross-model comparisons and for evaluation of the baselines.
+
+The development support audit uses already authorized observed data to count scorable cases and reconcile them with Task 04.4. It reads only the pinned development series and provisional support table. The [prediction coverage checker](../src/evaluation/development_scoring.py) verifies matching prediction cases when predictions exist.
+
+## Scores and undefined values
+
+Let `o` be observed discharge depth and `p` the predicted depth on matched dates for one basin and fold.
+
+| Metric | Definition | Minimum support and undefined rules |
+| --- | --- | --- |
+| MAE (mm/day), primary | `mean(abs(p − o))` | At least 30 dates for overall MAE. For high-flow MAE use the high-flow support rule below. |
+| RMSE (mm/day) | `sqrt(mean((p − o)^2))` | Same date minimum as MAE. |
+| NSE | `1 − sum((p − o)^2) / sum((o − mean(o))^2)` | At least 90 overall dates and positive observed variability. |
+| KGE (2009) | `1 − sqrt((r − 1)^2 + (α − 1)^2 + (β − 1)^2)`, where `r` is Pearson correlation, `α = sd(p)/sd(o)` and `β = mean(p)/mean(o)`. | At least 90 overall dates, positive variability in both series and positive observed mean. Use the same standard-deviation convention for both terms in the ratio. |
+| PBIAS (%) | `100 × sum(p − o) / sum(o)`. Positive means overprediction. | At least 30 overall dates and a positive observed sum. For high-flow PBIAS use the high-flow support rule and a positive observed sum. |
+
+Report unavailable scores as NA with the sample count and reason. Handle a failed arm using the common key audit. For paired complementary metric summaries include only basins where that metric is defined in both arms. NSE and KGE summarize the overall-flow case set. High-flow metrics use conditional MAE, RMSE and PBIAS. Keep any distributional quantile bias separate from errors scored on matching dates.
+
+For each basin and fold, calculate `ΔMAE = MAE(PARDIG-LR) − MAE(Daymet)`. Negative values favor PARDIG-LR. Report the equal-basin mean, median, interquartile range, contributing basin and group counts, and counts of negative, positive and exact zero differences. For a pooled summary of temporal or combined validation, pool each basin's supported, nonduplicated evaluation dates across windows within the design before computing its MAE. Each basin then receives one vote in the mean. Report per-window scores and coverage separately.
+
+## High-flow threshold and peak diagnostics
+
+- Estimate the per-basin, per-fold observed 95th percentile on the shared primary evaluation case set after both prediction sets are fixed. Spatial reference dates are the eligible evaluation dates across the full study period. Temporal and combined reference dates are the eligible dates within their respective validation window. Use at least 365 matched observations. Sort `n` observed values and compute the type 7 linear quantile at zero-based index `(n−1) × 0.95`, interpolating between neighbouring values. High flow requires strict observed exceedance. Record the threshold, reference span, ties at stored precision, number of exceedances and undefined or insufficient cases.
+- Cluster successive exceedances and bridge a single observed non-exceedance between them. Include one adjacent day before the first exceedance and one after the last exceedance, giving nonoverlapping windows. A window is complete when both shoulders and intervening days have matched observations inside the evaluation fold. A missing date or fold edge can censor an event. Retain its observed exceedance dates for daily high-flow scores and report its peak outcome as unavailable.
+- Require at least 20 high-flow dates and five complete events per basin and fold for high-flow summaries. Evaluate each complete event using the observed and predicted daily maxima on the same window. Choose the earliest date if a maximum ties. Report signed and absolute peak magnitude errors in mm/day and signed and absolute timing errors in calendar days. Signed values use predicted minus observed, so positive timing means late. Summarize event errors within basin first and then across eligible basins with equal basin weight.
+- For the A-only discharge sensitivity, reuse the primary predictions, thresholds and event windows. Keep only `A` days for daily scoring and windows in which every date is `A` for peak scoring. Apply the same metric and event support minima. Report the loss of days, events and basins. Because the threshold reference stays fixed, differences describe removal of estimated scoring observations within the same high-flow definition.
+
+The reference, day and event minima are proposed sample-support controls. The reference minimum sets the sample size for the threshold estimate. Report seasonal coverage because missing days can change which seasons contribute. The day and event minima provide separate checks on the number of observations and the number of episodes represented. Assess their effect on availability using development support, independently of any prediction scores.
+
+## Paired uncertainty
+
+Use the equal-basin mean of paired MAE differences as the primary uncertainty target. Resample whole connectivity groups and calendar blocks jointly so paired predictions stay together and common dates across basins move together. Use 2,000 replicates and reproducible seed 20261209.
+
+1. Draw the eligible group IDs with replacement, using the original number of contributing groups in that design and population. Apply the same group multiplicities to all windows of a selected basin.
+2. Partition target labels in each distinct evaluation window into consecutive 30-day calendar blocks starting on the first target label of that window. Keep the shorter last block. Draw the original number of blocks with replacement independently per window. Apply each window's same selected blocks across all its gauges and spatial folds, keeping missing days missing. Use a 60-day block sensitivity. For event statistics, assign each complete event to the block containing its first observed maximum and retain the entire peak record.
+3. Within each selected basin, recompute the paired error statistic using its selected dates or events. Average basin statistics with their group multiplicities. Keep the original thresholds, eligible basin list and event windows fixed. Mark replicates with any selected basin lacking scorable dates or events invalid. Report valid draw counts and the 2.5th and 97.5th percentiles. Propose interval reporting when there are at least 10 contributing connectivity groups, eight calendar blocks with support and 1,900 valid replicates. Use descriptive summaries for thin slices.
+
+These intervals characterize performance differences for the fixed development designs, their fitted predictions and the chosen dependence assumptions. Report spatial heterogeneity and event support alongside intervals. Review the design and limitations with Master Chat before any baseline fitting. [Scientific risk register](../configs/stage_03_scientific_risks.json)
