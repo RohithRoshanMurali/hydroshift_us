@@ -2,7 +2,7 @@
 
 ### Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction, High-Flow Reliability, and Spatial Generalization
 
-Stage 05 closed conditionally after all 19 paired XGBoost development folds. Stage 06 completed regional LSTM fitting, exact replay and matched evaluation across all 19 development folds. Stage 06 closure review awaits Master Chat. [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) · [Stage 06 closure handoff](docs/stage_06_closure_handoff.md)
+XGBoost and regional PyTorch LSTM development are complete across all 19 matched folds. Stage 05 closed conditionally. Stage 06 has a conditional closure recommendation and awaits Master Chat review. [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) · [Stage 06 closure handoff](docs/stage_06_closure_handoff.md)
 
 ## About the project
 
@@ -89,9 +89,11 @@ flowchart TD
     K --> L[Paired Ridge models]
     K --> M[Paired XGBoost models]
     K --> N[Training-only regional median]
+    K --> P[Paired regional LSTMs]
     L --> O[All-Flow and High-Flow Evaluation]
     M --> O
     N --> O
+    P --> O
     O --> R[Paired uncertainty and failure diagnostics]
 ```
 
@@ -127,10 +129,12 @@ The one-day lead refers to retrospective calendar labels. The actual observation
 |---|---|---|---|
 | E1 | Regional XGBoost | Daymet | Development complete |
 | E2 | Regional XGBoost | PARDIG-LR | Development complete |
-| E3 | Regional PyTorch LSTM | Daymet | Proposed |
-| E4 | Regional PyTorch LSTM | PARDIG-LR | Proposed |
+| E3 | Regional PyTorch LSTM | Daymet | Development complete |
+| E4 | Regional PyTorch LSTM | PARDIG-LR | Development complete |
 
-The baselines are a basin-balanced regional median computed from training targets and two Ridge regressions. Ridge and XGBoost use the same 28 weather and terrain features. Both precipitation arms share the same evaluation cases, streamflow targets, non-precipitation inputs and folds. XGBoost selects one tree depth and boosting-round count per outer fold for both arms using two inner partitions. The LSTM takes 90 daily weather values per channel plus two terrain attributes, and selects one shared epoch count per outer fold. Fitted preprocessing uses only the corresponding training partition. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost protocol](docs/stage_05_xgboost_protocol.md) · [LSTM protocol](docs/stage_06_lstm_protocol.md)
+The baselines are a basin-balanced regional median computed from training targets and two Ridge regressions. Ridge and XGBoost use the same 28 weather and terrain features. The single-layer regional LSTM uses the full 90-day sequence of five weather variables and two terrain attributes. It has 20,569 trainable parameters. The feature representations differ by model family, so the scores compare complete model configurations. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost protocol](docs/stage_05_xgboost_protocol.md) · [LSTM protocol](docs/stage_06_lstm_protocol.md)
+
+The two precipitation arms share evaluation cases, streamflow targets, non-precipitation inputs and folds. Within each outer fold, two inner partitions select a shared tree depth and boosting-round count for XGBoost or a shared epoch count for LSTM. Fitted preprocessing uses only the corresponding training partition.
 
 ## Evaluation strategy
 
@@ -175,15 +179,15 @@ Both XGBoost arms reduced all-flow mean absolute error (MAE) against their match
 | Combined | All flows | 75,967 | 2.060 | 1.769 | 2.097 | 1.427 | 1.542 | 1.321 | 1.486 |
 | Combined | High flows | 3,046 | 12.593 | 8.600 | 9.489 | 7.870 | 8.172 | 7.424 | 8.040 |
 
-Both LSTM arms had lower spatial and combined MAE point estimates and higher temporal MAE estimates than their matching XGBoost arms. The paired intervals include zero at both block lengths for those configuration contrasts. In combined validation, both LSTMs had lower daily high-flow MAE and greater peak timing errors. [Stage 06 intervals](outputs/tables/stage_06_lstm_v1/consolidated/paired_uncertainty.csv) · [Matched LSTM hydrographs](outputs/figures/stage_06_lstm_v1/diagnostics/spatial_event_hydrographs.png)
+Both LSTM arms had lower spatial and combined MAE point estimates and higher temporal MAE estimates than their matching XGBoost arms. The paired MAE intervals include zero at both block lengths for all of those configuration contrasts. In combined validation, both LSTMs had lower daily high-flow MAE and greater peak timing errors. [Stage 06 paired intervals](outputs/tables/stage_06_lstm_v1/consolidated/paired_uncertainty.csv) · [Event scores](outputs/tables/stage_06_lstm_v1/consolidated/peak_event_scores.csv)
 
-Across 27 spatial holdout basins, PARDIG-LR XGBoost MAE exceeded Daymet XGBoost MAE by 0.104 mm/day overall and 0.408 mm/day on high flows. The paired 95% intervals using 30-day blocks were [−0.002, +0.216] and [−0.236, +1.196] mm/day, respectively. Both intervals also included zero with 60-day blocks. [Paired uncertainty table](outputs/tables/stage_05_xgboost_scores_v1/paired_uncertainty.csv)
+Daymet LSTM had lower all-flow MAE than PARDIG-LR LSTM in all three designs, with paired intervals excluding zero at both block lengths. The spatial high-flow gap was 0.585 mm/day for LSTM and 0.408 mm/day for XGBoost. Both block-length intervals excluded zero for the LSTM gap and included zero for the XGBoost gap. The Stage 05 and 06 intervals estimate the source gap within each configuration. [Stage 05 source contrasts](outputs/tables/stage_05_xgboost_scores_v1/paired_uncertainty.csv) · [Stage 06 source contrasts](docs/stage_06_closure_handoff.md#precipitation-source-contrast)
 
-Both XGBoost arms reduced negative raw predictions and absolute peak-magnitude errors. They still underpredicted spatial peaks by 4.52 mm/day with Daymet and 6.00 mm/day with PARDIG-LR on average. [Model metrics](outputs/tables/stage_05_xgboost_scores_v1/model_summary.csv) · [Failure diagnostics](docs/stage_05_xgboost_scoring_evidence.md#prespecified-failure-diagnostics)
+All four configurations still underestimated spatial event peaks on average. In the fixed wet-maritime example below, the observed peak was 40.69 mm/day. XGBoost predicted peaks of 27.91 and 25.25 mm/day, and LSTM predicted 17.47 and 14.19 mm/day for Daymet and PARDIG-LR, respectively. [Matched event data](outputs/tables/stage_06_lstm_v1/diagnostics/matched_hydrographs.csv) · [Failure diagnostics](docs/stage_06_closure_handoff.md#prespecified-failure-analysis)
 
-![Observed and predicted discharge for Ridge, XGBoost and the regional median across 152,431 matched spatial cases](outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_observed_vs_predicted.png)
+![Observed streamflow and four model predictions around five fixed high-flow events, one per hydroclimatic regime](outputs/figures/stage_06_lstm_v1/diagnostics/spatial_event_hydrographs.png)
 
-[Spatial residuals](outputs/figures/stage_05_xgboost_diagnostics_v1/spatial_residuals.png) · [Representative hydrographs](outputs/figures/stage_05_xgboost_handoff_v1/spatial_event_hydrographs.png) · [Stage 04 baseline results](docs/stage_04_6_baseline_handoff.md)
+[Spatial observed-versus-predicted comparison](outputs/figures/stage_06_lstm_v1/diagnostics/spatial_observed_vs_predicted.png) · [Spatial residuals](outputs/figures/stage_06_lstm_v1/diagnostics/spatial_residuals.png) · [Stage 05 diagnostics](docs/stage_05_xgboost_scoring_evidence.md#prespecified-failure-diagnostics) · [Stage 04 baseline results](docs/stage_04_6_baseline_handoff.md)
 
 ### Sensitivity experiments
 
@@ -249,7 +253,7 @@ HydroShift-US explicitly retains the following unresolved scientific issues:
 
 Three development catchments remain on provisional primary-modelling hold.
 
-The study evaluates retrospective prediction. Operational availability requires separate timing and provenance evidence.
+The study evaluates retrospective prediction. Operational availability requires separate timing and provenance evidence. The weather and terrain predictors provide indirect information about snow, soil moisture, groundwater and routing. The models still show peak underestimation and uneven performance across catchments. [Scientific risk register](docs/stage_06_scientific_risk_register.md)
 
 ## Project development status
 
@@ -278,6 +282,8 @@ The study evaluates retrospective prediction. Operational availability requires 
 ## Reproducibility and agentic AI
 
 The Stage 05 audit verified 228 inner fits and 38 outer refits with zero failures or repeats. Both XGBoost arms used the same 313,146 held-out prediction keys. A fresh-process restart reused the S1 benchmark checkpoint without refitting, and all 162 local tests passed at the Stage 05 handoff. [Fit audit](outputs/tables/stage_05_xgboost_fit_audit_v1/report.json) · [S1 benchmark receipt](outputs/tables/stage_05_xgboost_v1/S1/report.json)
+
+Stage 06 verified 114 fits, 1,604 checkpoints and exact prediction replay for all 19 folds on a pinned Tesla T4. The matched evaluation covered 304,365 observed basin-days across designs. All 168 Colab tests passed, including 27 tests skipped locally for missing dependencies. The local suite recorded 141 passes. [Stage 06 fit audit](outputs/tables/stage_06_lstm_v1/consolidated/fit_audit.json) · [Colab test receipt](outputs/tables/stage_06_lstm_v1/validation/colab_20261210T093729474469Z.json) · [Local test receipt](outputs/tables/stage_06_lstm_v1/validation/local_20261210T081854168000Z.json)
 
 HydroShift-US also serves as a practical exploration of AI-assisted environmental research workflows.
 
@@ -371,7 +377,7 @@ hydroshift_us/
 | [Stage 05 XGBoost protocol](docs/stage_05_xgboost_protocol.md) | Authorized regional experiments, nested selection and controls |
 | [Stage 05 scoring evidence](docs/stage_05_xgboost_scoring_evidence.md) | Matched scores, paired uncertainty and failure diagnostics |
 | [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) | Verified results and Stage 06 authorization request |
-| [Stage 06 LSTM proposal](docs/stage_06_lstm_proposal.md) | Proposed sequence model, training controls and compute plan |
+| [Stage 06 LSTM protocol](docs/stage_06_lstm_protocol.md) | Frozen inputs, model, training controls and scoring rules |
 | [Stage 06 closure handoff](docs/stage_06_closure_handoff.md) | Matched development results, verified receipts and proposed Gate C review |
 | [Stage 06 risk register](docs/stage_06_scientific_risk_register.md) | Open timing, geometry, support and transfer limits |
 
