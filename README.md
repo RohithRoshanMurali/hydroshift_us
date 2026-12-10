@@ -2,7 +2,7 @@
 
 ### Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction, High-Flow Reliability, and Spatial Generalization
 
-Stage 05 completed all 19 paired XGBoost development folds, scoring and failure diagnostics. Conditional closure awaits Master Chat review. Stage 06 LSTM experiments await separate authorization. [Stage 05 closure handoff](docs/stage_05_closure_handoff.md)
+Stage 05 closed conditionally after all 19 paired XGBoost development folds. Stage 06 completed regional LSTM fitting, exact replay and matched evaluation across all 19 development folds. Stage 06 closure review awaits Master Chat. [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) · [Stage 06 closure handoff](docs/stage_06_closure_handoff.md)
 
 ## About the project
 
@@ -130,7 +130,7 @@ The one-day lead refers to retrospective calendar labels. The actual observation
 | E3 | Regional PyTorch LSTM | Daymet | Proposed |
 | E4 | Regional PyTorch LSTM | PARDIG-LR | Proposed |
 
-The baselines are a basin-balanced regional median computed from training targets and two Ridge regressions. Ridge and XGBoost use the same 28 weather and terrain features. Both precipitation arms share the same evaluation cases, streamflow targets, non-precipitation inputs and folds. XGBoost selects one tree depth and boosting-round count per outer fold for both arms using two inner partitions. Fitted preprocessing uses only the corresponding training partition. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost protocol](docs/stage_05_xgboost_protocol.md) · [LSTM proposal](docs/stage_06_lstm_proposal.md)
+The baselines are a basin-balanced regional median computed from training targets and two Ridge regressions. Ridge and XGBoost use the same 28 weather and terrain features. Both precipitation arms share the same evaluation cases, streamflow targets, non-precipitation inputs and folds. XGBoost selects one tree depth and boosting-round count per outer fold for both arms using two inner partitions. The LSTM takes 90 daily weather values per channel plus two terrain attributes, and selects one shared epoch count per outer fold. Fitted preprocessing uses only the corresponding training partition. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost protocol](docs/stage_05_xgboost_protocol.md) · [LSTM protocol](docs/stage_06_lstm_protocol.md)
 
 ## Evaluation strategy
 
@@ -162,18 +162,20 @@ High-flow scoring uses observed discharge strictly above each basin-fold's 95th 
 
 ## Current results
 
-### Ridge and XGBoost on matched development cases
+### Ridge, XGBoost and LSTM on matched development cases
 
-Both XGBoost arms reduced all-flow mean absolute error (MAE) against their matching Ridge models in all three validation designs. The paired 95% intervals support those improvements at both 30-day and 60-day block lengths. The table shows equal-basin MAE in mm/day for the primary development population and discharge quality mask. [Stage 05 scoring evidence](docs/stage_05_xgboost_scoring_evidence.md)
+Both XGBoost arms reduced all-flow mean absolute error (MAE) against their matching Ridge models in all three validation designs. The paired 95% intervals support those improvements at both 30-day and 60-day block lengths. The table shows equal-basin MAE in mm/day for the primary development population and discharge quality mask. [Stage 05 scoring evidence](docs/stage_05_xgboost_scoring_evidence.md) · [Stage 06 results](docs/stage_06_closure_handoff.md)
 
-| Validation design | Flow subset | Scored basin-days | Regional median | Daymet Ridge | PARDIG-LR Ridge | Daymet XGBoost | PARDIG-LR XGBoost |
-|---|---|---:|---:|---:|---:|---:|---:|
-| Spatial | All flows | 152,431 | 2.042 | 1.696 | 1.964 | 1.289 | 1.392 |
-| Spatial | High flows | 7,560 | 12.590 | 8.469 | 9.298 | 7.722 | 8.130 |
-| Temporal | All flows | 75,967 | 2.052 | 1.678 | 1.912 | 1.000 | 1.097 |
-| Temporal | High flows | 3,046 | 12.586 | 8.280 | 9.162 | 6.190 | 6.350 |
-| Combined | All flows | 75,967 | 2.060 | 1.769 | 2.097 | 1.427 | 1.542 |
-| Combined | High flows | 3,046 | 12.593 | 8.600 | 9.489 | 7.870 | 8.172 |
+| Validation design | Flow subset | Scored basin-days | Regional median | Daymet Ridge | PARDIG-LR Ridge | Daymet XGBoost | PARDIG-LR XGBoost | Daymet LSTM | PARDIG-LR LSTM |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Spatial | All flows | 152,431 | 2.042 | 1.696 | 1.964 | 1.289 | 1.392 | 1.187 | 1.349 |
+| Spatial | High flows | 7,560 | 12.590 | 8.469 | 9.298 | 7.722 | 8.130 | 7.292 | 7.877 |
+| Temporal | All flows | 75,967 | 2.052 | 1.678 | 1.912 | 1.000 | 1.097 | 1.015 | 1.113 |
+| Temporal | High flows | 3,046 | 12.586 | 8.280 | 9.162 | 6.190 | 6.350 | 6.299 | 6.515 |
+| Combined | All flows | 75,967 | 2.060 | 1.769 | 2.097 | 1.427 | 1.542 | 1.321 | 1.486 |
+| Combined | High flows | 3,046 | 12.593 | 8.600 | 9.489 | 7.870 | 8.172 | 7.424 | 8.040 |
+
+Both LSTM arms had lower spatial and combined MAE point estimates and higher temporal MAE estimates than their matching XGBoost arms. The paired intervals include zero at both block lengths for those configuration contrasts. In combined validation, both LSTMs had lower daily high-flow MAE and greater peak timing errors. [Stage 06 intervals](outputs/tables/stage_06_lstm_v1/consolidated/paired_uncertainty.csv) · [Matched LSTM hydrographs](outputs/figures/stage_06_lstm_v1/diagnostics/spatial_event_hydrographs.png)
 
 Across 27 spatial holdout basins, PARDIG-LR XGBoost MAE exceeded Daymet XGBoost MAE by 0.104 mm/day overall and 0.408 mm/day on high flows. The paired 95% intervals using 30-day blocks were [−0.002, +0.216] and [−0.236, +1.196] mm/day, respectively. Both intervals also included zero with 60-day blocks. [Paired uncertainty table](outputs/tables/stage_05_xgboost_scores_v1/paired_uncertainty.csv)
 
@@ -259,9 +261,9 @@ The study evaluates retrospective prediction. Operational availability requires 
 | 02A | Scientific timing audit | Completed |
 | 03 | Data engineering and quality assurance | Closed conditional |
 | 04 | Exploratory data analysis and predictive feasibility | Closed conditional |
-| 05 | XGBoost experiments | Complete, Master Chat closure review pending |
-| 06 | LSTM experiments | Proposed, authorization pending |
-| 07 | Scientific evaluation and interpretation | Pending |
+| 05 | XGBoost experiments | Closed conditional |
+| 06 | LSTM experiments | Complete, Master Chat closure review pending |
+| 07 | Independent evaluation | Pending Gate C and execution authorization |
 | 08 | Research reporting and publication | Pending |
 
 ### Scientific review gates
@@ -370,6 +372,8 @@ hydroshift_us/
 | [Stage 05 scoring evidence](docs/stage_05_xgboost_scoring_evidence.md) | Matched scores, paired uncertainty and failure diagnostics |
 | [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) | Verified results and Stage 06 authorization request |
 | [Stage 06 LSTM proposal](docs/stage_06_lstm_proposal.md) | Proposed sequence model, training controls and compute plan |
+| [Stage 06 closure handoff](docs/stage_06_closure_handoff.md) | Matched development results, verified receipts and proposed Gate C review |
+| [Stage 06 risk register](docs/stage_06_scientific_risk_register.md) | Open timing, geometry, support and transfer limits |
 
 ## Getting started
 

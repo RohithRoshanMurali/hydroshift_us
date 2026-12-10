@@ -1,0 +1,32 @@
+{
+  "fit_report_sha256": "98de85836d7c65927f0f0ea385fbd06304ef14816e81c4ae48c467620b0a5e31",
+  "new_fit_attempts": 0,
+  "prediction_sha256": "a099e5e843ceec9e911c31e041d4693ffecde7de474e67a1cce9abab4c17658d",
+  "status": "passed",
+  "verified_fit_slots": {
+    "I1-E3": {
+      "checkpoint_sha256": "7df7faa8d9800c34774da8da3d1bd9fb52d3cf1536d2cecd83cee7ee348550f4",
+      "reopened_epoch": 10
+    },
+    "I1-E4": {
+      "checkpoint_sha256": "50a8cf41479c40afa9b40b88e506e2c610946c15c2f3b9ddce99b37be03ffdbf",
+      "reopened_epoch": 10
+    },
+    "I2-E3": {
+      "checkpoint_sha256": "c9d004b27b425a722921c3102206d0a150899d1f08af37b58b9bc73080ba0f93",
+      "reopened_epoch": 10
+    },
+    "I2-E4": {
+      "checkpoint_sha256": "6126f44a718c07c82603f4aff972eeb27ef8f6d887ab5d246f8ccc0d1745a8ef",
+      "reopened_epoch": 10
+    },
+    "outer-E3": {
+      "checkpoint_sha256": "f0a0f75aa66a9cbe40e49ca7c4ba493d978ef3b7b5dcb891eb62f13b8b11e6d1",
+      "reopened_epoch": 5
+    },
+    "outer-E4": {
+      "checkpoint_sha256": "0f263c8f9ceada924d4fbc845e6963aa066faa7e06c40d27f3e070e479f5f2a2",
+      "reopened_epoch": 5
+    }
+  }
+}

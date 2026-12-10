@@ -1,0 +1,6 @@
+{
+  "MAE_mm_day": 1.1410769482315555,
+  "epoch": 20,
+  "epochs_evaluated": 25,
+  "method": "nested_MAE"
+}

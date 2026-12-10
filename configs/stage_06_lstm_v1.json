@@ -1,0 +1,30 @@
+{
+  "version": "stage_06_lstm_v1",
+  "benchmark_fold": "S1",
+  "arms": {"E3": "daymet_precip_mm", "E4": "pardig_right_mm"},
+  "history_days": 90,
+  "weather_units": ["mm/day", "degC", "degC", "W/m2", "Pa"],
+  "shared_weather": ["daymet_tmin_c", "daymet_tmax_c", "daymet_srad_w_m2", "daymet_vp_pa"],
+  "static_columns": ["elev_mean", "slope_mean"],
+  "static_units": ["m", "m/km"],
+  "target_units": "mm/day",
+  "training_flags": ["A", "A:e"],
+  "seed": 20261209,
+  "batch_size": 256,
+  "maximum_epochs": 30,
+  "patience": 5,
+  "fallback_epochs": 15,
+  "parameters": 20569,
+  "fit_ceiling": {"benchmark": 6, "full_proposal": 114},
+  "evidence": {
+    "docs/stage_05_closure_handoff.md": "47c463c55896ad9875390fafe0d005c1e2b71de96eae1fb12470322847027f46",
+    "docs/stage_06_lstm_proposal.md": "55d559d901516794700c2ef6e9572be258c48a17c85752501583d0fe8cc006a1",
+    "docs/stage_05_xgboost_scoring_evidence.md": "55c260b7937d131b3d9b9d6e8729880b9a1f7d23e5ff2f78f58e1f35ef61dd84",
+    "data/splits/stage_05_xgboost_v1/report.json": "fd088783c800a0a7cc4e43b46a57dd7bcf962e2c3510396a7cc7c6f70b63a2ff",
+    "outputs/tables/stage_04_8_integrity_v1.json": "c3a016e3bc8a4ab694ef76a8ec8e98be45f44ebc69f16a25132c52f4dfed95a7",
+    "outputs/tables/stage_05_xgboost_v1/S1/report.json": "ab92811c8d9f6cc792da52bf90b02fee2d4e25f6810d814f34b1b30f692cfe30",
+    "outputs/tables/stage_05_xgboost_fit_audit_v1/report.json": "dadbe6a62ae554d16627feff5f36c1dbbb50eac708f69c31802030cfd4c496d6",
+    "outputs/tables/stage_05_xgboost_scores_v1/report.json": "a38b1274c6c0d621a95c13771ec786efaa792784f9d33ec463c77e8e75189a6d",
+    "outputs/tables/stage_05_xgboost_diagnostics_v1/report.json": "f3e5be040fca8b44194ba5ef073ecd95f042c0a32d1b814fdcb5c10a8e04452c"
+  }
+}

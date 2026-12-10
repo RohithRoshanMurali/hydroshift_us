@@ -1,0 +1,34 @@
+{
+  "cuda_receipt": "outputs/tables/stage_06_lstm_v1/validation/S4_T1_replay_20261210T085544014641Z.json",
+  "cuda_receipt_sha256": "cfea6abb83b19a31816ee6d16d2dac959cc36f88b599e3c1078fefdfabb7579d",
+  "fit_report_sha256": "f7bcc92fc1f3a67ce4d210b9f5c8f55dcaeb500552190e70c01d18c2ea1e37c4",
+  "new_fit_attempts": 0,
+  "prediction_sha256": "0f222911002178ebf0c92d877f2639a04fb53ce70625f67610be136aac541043",
+  "status": "passed",
+  "verified_fit_slots": {
+    "I1-E3": {
+      "checkpoint_sha256": "4eeaa2062addcc9e7ac38505d5ba1d0388934b3983f05dcbacc913012420f9a1",
+      "reopened_epoch": 11
+    },
+    "I1-E4": {
+      "checkpoint_sha256": "f6c16d1f970d602513cc3a0e77a9cca7caad7a061b7cb0a6fa636be7a9aa6d24",
+      "reopened_epoch": 11
+    },
+    "I2-E3": {
+      "checkpoint_sha256": "50be5ab74b4caa558522c18e89cc324a57c12ed9bce74b427ed04c0002a3febd",
+      "reopened_epoch": 11
+    },
+    "I2-E4": {
+      "checkpoint_sha256": "0db482246578338901e698cfab261a00acf3b855a364c198545c375c531de706",
+      "reopened_epoch": 11
+    },
+    "outer-E3": {
+      "checkpoint_sha256": "4196aeabc8530495ca6c9df5a4e3de659f547ae58841d40ea12fd7fc306a9795",
+      "reopened_epoch": 6
+    },
+    "outer-E4": {
+      "checkpoint_sha256": "e3f2ced596f1c526c64c5b5609f0406814316ee48ba6a88cbbf3378c1a60561a",
+      "reopened_epoch": 6
+    }
+  }
+}

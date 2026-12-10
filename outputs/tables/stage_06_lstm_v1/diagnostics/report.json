@@ -1,0 +1,43 @@
+{
+  "figures": {
+    "outputs/figures/stage_06_lstm_v1/diagnostics/combined_observed_vs_predicted.png": "ad01c4a2f043a206e338b4f84557b4c614f26a8b0d50704196bb5e7312bbba09",
+    "outputs/figures/stage_06_lstm_v1/diagnostics/combined_residuals.png": "af2b2ce366cd9e684468da08806a98218874bb4627bbe221c3f443bbccb3c0e8",
+    "outputs/figures/stage_06_lstm_v1/diagnostics/spatial_event_hydrographs.png": "0d8b956b052db60eeb9efb46561430b8132b5defb32b5ba93f600d7e1c432a40",
+    "outputs/figures/stage_06_lstm_v1/diagnostics/spatial_observed_vs_predicted.png": "a34bd3ac2be1aa895ad0f6461d0bc650a580bcec088ee1df4cc353c4004bbd88",
+    "outputs/figures/stage_06_lstm_v1/diagnostics/spatial_residuals.png": "bb0d2df2dd05a39e85bf95d37cdb9c43e924cc14254879f60312419e73d6eb6d",
+    "outputs/figures/stage_06_lstm_v1/diagnostics/temporal_observed_vs_predicted.png": "07fc1b9eff11c4d2e86195de9260dd0ad57b2c8bcd6bb59d5cc8fd8476d1d142",
+    "outputs/figures/stage_06_lstm_v1/diagnostics/temporal_residuals.png": "defd75d3cfa7d85e2122cf743033a879045e4bb6487ca50d68e1300de5d5cf08"
+  },
+  "hydrograph_window_sha256": "0c178b20842fe185d348d9fa8cc4b7c51a2ff504376ebfc12b7baff02f62fb02",
+  "scope": {
+    "fit_attempts": 0,
+    "new_outcome_accesses": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scorable_cases": {
+    "combined": 75967,
+    "spatial": 152431,
+    "temporal": 75967
+  },
+  "score_sha256": "ffe33b1e5833a89037b2fb7b7d652135595cffb236b73051d9af150b22dfb86f",
+  "scored_case_sha256": "6ac5883e34934ec22e9b1273767c9e0962aea23f4d92aedc2f0876dc634a2c3a",
+  "status": "passed",
+  "tables": {
+    "matched_hydrographs.csv": {
+      "rows": 122,
+      "sha256": "ce64c7b3e33ce28df58e365f90463a3294b80d06acc6beecfddcab3e8181be08"
+    },
+    "named_gauge_failures.csv": {
+      "rows": 980,
+      "sha256": "d80f0aacd17524dccdb0757d2f90ffb697b4d6dfc0fc4942a87f8d63d76be3dc"
+    },
+    "residual_summary.csv": {
+      "rows": 84,
+      "sha256": "4065016d59b1c0fe4ed47e91a27fc7be6f7add685b1170b5e46d3ca05ee109c0"
+    },
+    "wet_maritime_and_semi_arid.csv": {
+      "rows": 336,
+      "sha256": "fd4cbcc5dff600635f6b390cc594a49d69c0aa644c67292c9df565bd3fc6689c"
+    }
+  }
+}

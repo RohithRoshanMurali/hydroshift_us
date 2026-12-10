@@ -1,0 +1,199 @@
+{
+  "fit_audit_sha256": "2297869e4262dca929f5d1d952f34790949cb9a988155c83ddc8b09d57d8cc1c",
+  "interval_status_counts": {
+    "defined": 532,
+    "insufficient_valid_draws": 140
+  },
+  "learning_curves": {
+    "outputs/figures/stage_06_lstm_v1/S1/learning_curves.png": "0b5ecbc31873a3261c74177283f39b0a95237761523ed6c223f74d7e87faa51d",
+    "outputs/figures/stage_06_lstm_v1/S1_T1/learning_curves.png": "a6d54e18d43bb6f32550ed1ecb7819fa8792d6856ffe87a19c5f7c1d5c3b3018",
+    "outputs/figures/stage_06_lstm_v1/S1_T2/learning_curves.png": "5afc4794a3263c75ee71c01789806961221e439587d2ffdad2a69338cf3329cf",
+    "outputs/figures/stage_06_lstm_v1/S1_T3/learning_curves.png": "644ffa650114207aea6adca7145fc61f58feaa406b9ec4b4dd8656da1c9f69de",
+    "outputs/figures/stage_06_lstm_v1/S2/learning_curves.png": "c8c15b4bc0812eaa62089c46555c9040dd9b6f47c62554d2ff97219ea1640701",
+    "outputs/figures/stage_06_lstm_v1/S2_T1/learning_curves.png": "71830278a545fd349dcba8928c8402fe12ce7396def2ef10e16bfc0077363bac",
+    "outputs/figures/stage_06_lstm_v1/S2_T2/learning_curves.png": "ff0c519ff9996ca8682015b088d72ae68e15f2e6ca58efc19b5a3e9d1eabc291",
+    "outputs/figures/stage_06_lstm_v1/S2_T3/learning_curves.png": "f8a30c94c2cc3562264a8eda92ec9bef9c7f6e7f281eb2853a3eab626d088da3",
+    "outputs/figures/stage_06_lstm_v1/S3/learning_curves.png": "161ec09bd54157d7e088659470a780737d99d1aed88ac729b7bca942be4c31af",
+    "outputs/figures/stage_06_lstm_v1/S3_T1/learning_curves.png": "987e1368b6a057e92db2db9f97de7f1d26085a0b61f013242d0988653ce384ae",
+    "outputs/figures/stage_06_lstm_v1/S3_T2/learning_curves.png": "9c92260795bfa2fa3b9e33e2cfcb8c938b875c9e0ec172af0700b56907c8c865",
+    "outputs/figures/stage_06_lstm_v1/S3_T3/learning_curves.png": "55b7ccebbb86a07379ec00da92aa68c74b109e27bc4c8d974b079784e7c6c817",
+    "outputs/figures/stage_06_lstm_v1/S4/learning_curves.png": "3075c5e8047bd00da6ed077db4208d36fc2b7f80c7c62ddd87cb619d80b1c2b7",
+    "outputs/figures/stage_06_lstm_v1/S4_T1/learning_curves.png": "2afc00985858e46f9a1d4ca0c3c2575f21fdea28781a623d618f374f64fdf1f4",
+    "outputs/figures/stage_06_lstm_v1/S4_T2/learning_curves.png": "d99b35a752248c9b622e2ac0d439d32b9ce962b53f66ad4aea6e37d9f222f7bf",
+    "outputs/figures/stage_06_lstm_v1/S4_T3/learning_curves.png": "b8b4d9358bdcedcb10a5ef6e2fbb7ce3329c0e2e563679b0a52c12fb2d6b17b3",
+    "outputs/figures/stage_06_lstm_v1/T1/learning_curves.png": "8292780d3877a6e62c3c000bd92d8db21955289f2b21c92b8a0516a47d04a738",
+    "outputs/figures/stage_06_lstm_v1/T2/learning_curves.png": "e49733f8af3ed25f035865596e5b9b5ce374a5ce3ff2b5db0ca7818f1a7cbb2b",
+    "outputs/figures/stage_06_lstm_v1/T3/learning_curves.png": "64e04a058d5c134ee416143ac66b60a458e84875a674f1d1ee690a087fe81a8c"
+  },
+  "peak_rss_bytes": 563998720,
+  "primary_scores": [
+    {
+      "B1_MAE_mm_day": 1.7692778671547476,
+      "B2_MAE_mm_day": 2.097027548513713,
+      "E1_MAE_mm_day": 1.426731967432137,
+      "E2_MAE_mm_day": 1.5420779309876338,
+      "E3_MAE_mm_day": 1.3208540277398138,
+      "E4_MAE_mm_day": 1.486057375451438,
+      "complete_events_scored": 0,
+      "design": "combined",
+      "flow": "all_flow",
+      "reference_MAE_mm_day": 2.0595294293028035,
+      "scored_basins": 27,
+      "scored_days": 75967
+    },
+    {
+      "B1_MAE_mm_day": 8.59959697868147,
+      "B2_MAE_mm_day": 9.489382298264754,
+      "E1_MAE_mm_day": 7.869681565246012,
+      "E2_MAE_mm_day": 8.171548281922087,
+      "E3_MAE_mm_day": 7.423624944128986,
+      "E4_MAE_mm_day": 8.039530749588016,
+      "complete_events_scored": 899,
+      "design": "combined",
+      "flow": "high_flow",
+      "reference_MAE_mm_day": 12.592823000856168,
+      "scored_basins": 26,
+      "scored_days": 3046
+    },
+    {
+      "B1_MAE_mm_day": 1.695872247387684,
+      "B2_MAE_mm_day": 1.9644362809019993,
+      "E1_MAE_mm_day": 1.2886801229468252,
+      "E2_MAE_mm_day": 1.3921892508616647,
+      "E3_MAE_mm_day": 1.1870696369792044,
+      "E4_MAE_mm_day": 1.3490058698075975,
+      "complete_events_scored": 0,
+      "design": "spatial",
+      "flow": "all_flow",
+      "reference_MAE_mm_day": 2.0424907201909743,
+      "scored_basins": 27,
+      "scored_days": 152431
+    },
+    {
+      "B1_MAE_mm_day": 8.46880738211361,
+      "B2_MAE_mm_day": 9.298379280869247,
+      "E1_MAE_mm_day": 7.721696952931311,
+      "E2_MAE_mm_day": 8.129678710155327,
+      "E3_MAE_mm_day": 7.291554050367782,
+      "E4_MAE_mm_day": 7.876765743523009,
+      "complete_events_scored": 1832,
+      "design": "spatial",
+      "flow": "high_flow",
+      "reference_MAE_mm_day": 12.589981491969164,
+      "scored_basins": 27,
+      "scored_days": 7560
+    },
+    {
+      "B1_MAE_mm_day": 1.6775010145452118,
+      "B2_MAE_mm_day": 1.9124242991471665,
+      "E1_MAE_mm_day": 1.0000236788663848,
+      "E2_MAE_mm_day": 1.0974986031506335,
+      "E3_MAE_mm_day": 1.0154624947753739,
+      "E4_MAE_mm_day": 1.1125210208645941,
+      "complete_events_scored": 0,
+      "design": "temporal",
+      "flow": "all_flow",
+      "reference_MAE_mm_day": 2.0519423590430343,
+      "scored_basins": 27,
+      "scored_days": 75967
+    },
+    {
+      "B1_MAE_mm_day": 8.27988443444615,
+      "B2_MAE_mm_day": 9.162380901637246,
+      "E1_MAE_mm_day": 6.190423307892669,
+      "E2_MAE_mm_day": 6.350087761329918,
+      "E3_MAE_mm_day": 6.2992506046224825,
+      "E4_MAE_mm_day": 6.514771528502443,
+      "complete_events_scored": 899,
+      "design": "temporal",
+      "flow": "high_flow",
+      "reference_MAE_mm_day": 12.5856189684748,
+      "scored_basins": 26,
+      "scored_days": 3046
+    }
+  ],
+  "provenance": {
+    "notebooks/colab_stage_06_lstm_consolidated.py": "93b888668c9a020727e2f8841802d91f76918be29d67d8c36c5a4807bdf76628",
+    "notebooks/colab_stage_06_lstm_score.py": "b9983d8fd0f5dcd73259b21ad5211f991c8b6044014e639a1647de2fbe4778b2",
+    "src/evaluation/baseline_results.py": "29c2441f5925b2215a8b5f0a411c13efde426353f52a27c9ff442507c2cd5537",
+    "src/evaluation/baseline_uncertainty.py": "b969c3306bc9646f3b0a8ad2ebd28e805c2f519004c0704feaab52e960f9b995",
+    "src/evaluation/development_scoring.py": "0f52901d8528ec6acf6a6eee7dc49425d1f4e03c30e059d3b3a7dc091c8bd49d"
+  },
+  "resources": {
+    "checkpoint_bytes": 419669438,
+    "gpu_peak_allocated_bytes": 158270976,
+    "gpu_peak_reserved_bytes": 171966464,
+    "host_peak_RSS_bytes": 1752309760,
+    "prediction_bytes": 8576920,
+    "prediction_seconds": 8.055541013999914,
+    "training_batches": 419646,
+    "training_batches_per_second": 140.00392665156332,
+    "training_seconds": 2997.3873593159974,
+    "validation_seconds": 133.80554567999974
+  },
+  "runtime_seconds": 125.686,
+  "scope": {
+    "external_data_downloads": 0,
+    "fit_attempts": 0,
+    "protected_outcome_files_opened": 0
+  },
+  "scorable_cases": {
+    "combined": 75967,
+    "spatial": 152431,
+    "temporal": 75967
+  },
+  "scored_case_file": "outputs/predictions/stage_06_lstm_v1/scored_cases.csv.gz",
+  "scored_case_sha256": "6ac5883e34934ec22e9b1273767c9e0962aea23f4d92aedc2f0876dc634a2c3a",
+  "status": "passed",
+  "tables": {
+    "basin_fold_scores.csv": {
+      "rows": 5292,
+      "sha256": "4408806b5c3daa23aa64b4a86d69fe64748262f1b95fb2b914df66997054db93"
+    },
+    "basin_pooled_scores.csv": {
+      "rows": 2268,
+      "sha256": "73a0cdcb6de5f60e4e1571ebe51f54f231cfd488f7dd1f8abba1f21a6cc6f2f3"
+    },
+    "design_summary.csv": {
+      "rows": 168,
+      "sha256": "d058c7231e98b8f46f5db5f4c7c80369f4ec2ab83078beb2e856aa2412f230ba"
+    },
+    "fit_resources.csv": {
+      "rows": 19,
+      "sha256": "d354e6d85ef71ca3c409ed90071af71f013e17c46efed94b7ccf0f22432657d3"
+    },
+    "fold_summary.csv": {
+      "rows": 1064,
+      "sha256": "d11cb458b9a58a02df8151e2cb663fe332d8e4897e1f0b4473e3cbdd5ad97de7"
+    },
+    "high_flow_coverage.csv": {
+      "rows": 189,
+      "sha256": "13511908da535d648d2b75573923932f52cc5f524b39ef514b6df9790573bcae"
+    },
+    "hydroclimatic_summary.csv": {
+      "rows": 840,
+      "sha256": "6ab7365da302fafc78a48a5d5cc38cc298f417fe79d7f67013153569d3b4f301"
+    },
+    "paired_uncertainty.csv": {
+      "rows": 672,
+      "sha256": "63d249c9c9fad814be0ac73d5c3a8e6da566ea57887fb7453e7a28e628b2f480"
+    },
+    "peak_event_scores.csv": {
+      "rows": 48930,
+      "sha256": "7668c9ee2dd96ebab0ac0121b010bae1658dccdc07dfc5e373d68b9265ce87c0"
+    },
+    "raw_negative_diagnostics.csv": {
+      "rows": 5670,
+      "sha256": "64f1d1cda4364b4c0a992cb49e5a31ed4bcb85b821cbc85808b967f84dd88d41"
+    },
+    "raw_negative_summary.csv": {
+      "rows": 180,
+      "sha256": "7dad0230b6510235b7b6f79fd83398d1a1bbc37dbc714ac7db7f56fde95e9a31"
+    },
+    "window_summary.csv": {
+      "rows": 336,
+      "sha256": "96ce199d84cfd60b955095a3a4e969158f505b04d9cd1fae43a1fd5ed07e5cdd"
+    }
+  },
+  "verified_prediction_keys": 313146
+}

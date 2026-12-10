@@ -1,0 +1,123 @@
+{
+  "cuda": null,
+  "environment": "local",
+  "log": {
+    "path": "outputs/tables/stage_06_lstm_v1/validation/local_20261209T214500453963Z.log",
+    "sha256": "9b93fa1dca87597cd0589df7fecf9078766f318f25faf83a4cddc6722cdd67e6"
+  },
+  "protected_outcome_files_opened": 0,
+  "scientific_fits": 0,
+  "status": "passed",
+  "test_summary": {
+    "expected_failures": 0,
+    "failures": 0,
+    "passed": 141,
+    "run": 167,
+    "skips": [
+      {
+        "reason": "NumPy required for numerical Ridge tests",
+        "test": "test_stage_04_baseline_fit.BaselineFitTests.test_closed_form_ridge_and_constant_scaling"
+      },
+      {
+        "reason": "NumPy required for numerical Ridge tests",
+        "test": "test_stage_04_baseline_fit.BaselineFitTests.test_fold_fit_and_prediction_roundtrip_before_scoring"
+      },
+      {
+        "reason": "NumPy is required for scoring",
+        "test": "test_stage_04_baseline_scores.BaselineScoreTests.test_a_only_event_and_earliest_maximum_on_common_window"
+      },
+      {
+        "reason": "NumPy is required for scoring",
+        "test": "test_stage_04_baseline_scores.BaselineScoreTests.test_bootstrap_fixed_difference_and_synchronous_blocks"
+      },
+      {
+        "reason": "NumPy is required for scoring",
+        "test": "test_stage_04_baseline_scores.BaselineScoreTests.test_metric_definitions_and_constant_reference"
+      },
+      {
+        "reason": "NumPy is required for scoring",
+        "test": "test_stage_04_baseline_scores.BaselineScoreTests.test_pooled_basin_uses_dates_once_before_equal_basin_summary"
+      },
+      {
+        "reason": "NumPy required for S1 Ridge tests",
+        "test": "test_stage_04_s1_fit.S1FitTests.test_fit_admits_only_checked_training_keys"
+      },
+      {
+        "reason": "NumPy required for S1 feature tests",
+        "test": "test_stage_04_s1_fit.S1FitTests.test_s1_matrix_uses_frozen_issue_relative_formulas"
+      },
+      {
+        "reason": "NumPy required for paired scoring",
+        "test": "test_stage_04_s1_score.S1ScoreTests.test_shared_q95_events_and_both_score_masks"
+      },
+      {
+        "reason": "NumPy required for S2 fitting",
+        "test": "test_stage_04_s2_fit.S2FitTests.test_locked_training_and_holdout_keys_are_shared_by_all_four_fits"
+      },
+      {
+        "reason": "NumPy required for S2 scoring",
+        "test": "test_stage_04_s2_score.S2ScoreTests.test_restricted_dates_rebuild_one_q95_and_match_all_contrasts"
+      },
+      {
+        "reason": "NumPy required for S3 feature checks",
+        "test": "test_stage_04_s3_fit.S3FitTests.test_retained_columns_equal_baseline_values_in_each_arm"
+      },
+      {
+        "reason": "NumPy required for S3 scoring",
+        "test": "test_stage_04_s3_score.S3ScoreTests.test_join_rejects_a_changed_regional_median"
+      },
+      {
+        "reason": "NumPy required for S3 scoring",
+        "test": "test_stage_04_s3_score.S3ScoreTests.test_terrain_comparison_reuses_strict_high_flow_and_observation_masks"
+      },
+      {
+        "reason": "NumPy required for S4 scoring",
+        "test": "test_stage_04_s4_score.S4ScoreTests.test_a_baseline_and_b_refit_use_only_common_b_observations"
+      },
+      {
+        "reason": "NumPy required for S5 fitting",
+        "test": "test_stage_04_s5_fit.S5FitTests.test_estimated_labels_are_excluded_and_regional_median_is_frozen"
+      },
+      {
+        "reason": "NumPy required for S5 scoring",
+        "test": "test_stage_04_s5_score.S5ScoreTests.test_a_only_evaluation_keeps_primary_threshold_and_removes_estimated_days"
+      },
+      {
+        "reason": "NumPy required for S6 scoring",
+        "test": "test_stage_04_s6_era.S6EraTests.test_era_scoring_keeps_original_q95_reference_and_excludes_crossing_event"
+      },
+      {
+        "reason": "NumPy unavailable",
+        "test": "test_stage_05_xgboost_diagnostics.ResidualDiagnosticTests.test_cutpoints_come_from_training_and_equality_falls_in_lower_bin"
+      },
+      {
+        "reason": "NumPy unavailable",
+        "test": "test_stage_05_xgboost_diagnostics.ResidualDiagnosticTests.test_one_and_two_variable_tables_keep_empty_bins_and_signed_error"
+      },
+      {
+        "reason": "NumPy unavailable",
+        "test": "test_stage_05_xgboost_fit.ReceiptTests.test_existing_inner_checkpoint_uses_one_fit_for_three_rounds"
+      },
+      {
+        "reason": "NumPy unavailable",
+        "test": "test_stage_05_xgboost_fit.ReceiptTests.test_predictor_only_checkpoint_reuses_fit_and_verifies_clipping"
+      },
+      {
+        "reason": "NumPy unavailable",
+        "test": "test_stage_05_xgboost_fit.ReceiptTests.test_reserved_unfinished_attempt_is_not_retried"
+      },
+      {
+        "reason": "NumPy unavailable",
+        "test": "test_stage_05_xgboost_score.MatchedScoringTests.test_common_events_quality_masks_and_raw_negative_magnitudes"
+      },
+      {
+        "reason": "PyTorch required for architecture tests",
+        "test": "test_stage_06_lstm.ArchitectureTest.test_parameter_count_tensor_contract_and_reset"
+      },
+      {
+        "reason": "NumPy required for sequence tests",
+        "test": "test_stage_06_lstm.SequenceTest.test_timing_pairing_and_window_normalization"
+      }
+    ]
+  }
+}
