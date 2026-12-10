@@ -1,0 +1,9 @@
+# Stage 07 deterministic CPU execution amendment
+
+Master Chat approved CPU execution for E3 and E4 on 10 December 2026. Gate C remains CONDITIONAL PASS. Gate D remains PENDING. The Gate C protocol and final scientific configuration remain the frozen sources for cases, features, weights, optimizer, epochs, scores, and access boundaries. This amendment changes the backend for the two final LSTM arms. Historical development LSTMs ran on CUDA. Comparisons across the development and final configurations must disclose the backend change. [Gate C protocol](stage_07_final_development_training.md)
+
+Before admitting any development rows, run the 20,569-parameter model in the isolated worker with two CPU threads, float32 and deterministic PyTorch. Generate weather, terrain, targets and basin-balanced weights synthetically. Warm up and time two identical seeded runs. Record throughput, finite losses, initial and final parameter digests, exact predictions, process peak RSS, checkpoint size and checkpoint save and replay time. The benchmark uses no scientific computation slot. It must pass alongside the access and implementation tests.
+
+Use the slower measured throughput to project 5,960 LSTM batches. Allow a 25% margin on the projected training time and a separate planning allowance for preparation, the existing tabular slots, durable checkpoint writes and fresh-process replay. Check the requested session budget, available host memory and both storage locations before reserving slots. Stop if the checks fail. The requested notebook budget is a planning limit. Colab session lifetime depends on the service.
+
+Use the same pinned live CPU runtime for both LSTM fits and replay. Verify the initial parameter digests and each epoch's order digest across arms. Retain the seven-slot ledger and preserve completed payloads. Use development predictors for exact replay of the saved CPU models. The later protected inference and outcome-access grants remain inactive.

@@ -2,7 +2,7 @@
 
 ### Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction, High-Flow Reliability, and Spatial Generalization
 
-XGBoost and regional PyTorch LSTM development are complete across all 19 matched folds. Stage 05 closed conditionally. Stage 06 has a conditional closure recommendation and awaits Master Chat review. [Stage 05 closure handoff](docs/stage_05_closure_handoff.md) · [Stage 06 closure handoff](docs/stage_06_closure_handoff.md)
+The independent spatial evaluation scored 135,388 basin-days across 24 previously unseen catchments. Daymet yielded lower all-flow error with both XGBoost and LSTM. The high-flow comparisons remain inconclusive. A conditional Gate D pass is recommended and awaits Master Chat review. [Stage 07 closure handoff](docs/stage_07_closure_handoff.md)
 
 ## About the project
 
@@ -48,6 +48,8 @@ The development dataset covers 30 catchments across five hydroclimatic regimes i
 | Static predictors | 2 |
 
 Three catchments remain on provisional primary-modelling hold because of unresolved spatial-support discrepancies. All original records are preserved.
+
+The independent spatial evaluation covers 24 catchments in 24 connectivity groups across the same five hydroclimatic regimes. Its primary observation mask retained 135,388 of 138,096 locked basin-days from 1 April 1999 through 31 December 2014. A fixed 15-catchment subset tests sensitivity to stricter spatial-support requirements. [Independent cohort and coverage](docs/stage_07_closure_handoff.md#execution-and-coverage)
 
 ### Data sources
 
@@ -95,6 +97,10 @@ flowchart TD
     N --> O
     P --> O
     O --> R[Paired uncertainty and failure diagnostics]
+    J --> S[Final training on development catchments]
+    S --> T[Lock predictions for unseen catchments]
+    T --> U[Independent spatial scoring]
+    V[Authorized streamflow observations] --> U
 ```
 
 ### Input variables
@@ -127,10 +133,10 @@ The one-day lead refers to retrospective calendar labels. The actual observation
 
 | Experiment | Model | Precipitation source | Status |
 |---|---|---|---|
-| E1 | Regional XGBoost | Daymet | Development complete |
-| E2 | Regional XGBoost | PARDIG-LR | Development complete |
-| E3 | Regional PyTorch LSTM | Daymet | Development complete |
-| E4 | Regional PyTorch LSTM | PARDIG-LR | Development complete |
+| E1 | Regional XGBoost | Daymet | Independently evaluated |
+| E2 | Regional XGBoost | PARDIG-LR | Independently evaluated |
+| E3 | Regional PyTorch LSTM | Daymet | Independently evaluated |
+| E4 | Regional PyTorch LSTM | PARDIG-LR | Independently evaluated |
 
 The baselines are a basin-balanced regional median computed from training targets and two Ridge regressions. Ridge and XGBoost use the same 28 weather and terrain features. The single-layer regional LSTM uses the full 90-day sequence of five weather variables and two terrain attributes. It has 20,569 trainable parameters. The feature representations differ by model family, so the scores compare complete model configurations. [Baseline protocol](docs/stage_04_baseline_protocol.md) · [XGBoost protocol](docs/stage_05_xgboost_protocol.md) · [LSTM protocol](docs/stage_06_lstm_protocol.md)
 
@@ -152,6 +158,10 @@ Three expanding-window folds train on earlier target dates and evaluate on later
 
 Twelve folds pair the group and chronological holdouts to assess transfer to unseen catchments in later periods. Temporal and combined validation share observed evaluation cases with different training roles.
 
+### Independent spatial evaluation
+
+The final models and baselines used only the 27 development catchments for training. Predictions for the 24 independent catchments were locked and replayed exactly before the approved streamflow observations were accessed. The evaluation compares spatial transfer within the historical study period. [Independent evaluation protocol](docs/stage_07_independent_evaluation_protocol.md)
+
 ### Performance metrics
 
 | Metric | Purpose |
@@ -162,9 +172,34 @@ Twelve folds pair the group and chronological holdouts to assess transfer to uns
 | KGE | Agreement in correlation, variability and bias |
 | PBIAS | Systematic overprediction or underprediction |
 
-High-flow scoring uses observed discharge strictly above each basin-fold's 95th percentile. Peak magnitude and timing use matched complete event windows. Paired uncertainty uses connectivity groups and calendar blocks. Protected test outcomes remain sealed. [Development scoring protocol](docs/stage_04_scoring_protocol.md)
+High-flow scoring uses observed discharge strictly above the 95th percentile for each basin's evaluation period. Peak magnitude and timing use matched complete event windows. Paired uncertainty uses connectivity groups and calendar blocks. [Development scoring protocol](docs/stage_04_scoring_protocol.md) · [Independent scoring protocol](docs/stage_07_independent_evaluation_protocol.md)
 
 ## Current results
+
+### Independent spatial results
+
+The primary evaluation includes 135,388 matched basin-days, of which 6,709 were high-flow days. It identified 1,798 complete high-flow events. Daymet LSTM had the lowest all-flow MAE at **0.989 mm/day**. Daymet XGBoost had the lowest high-flow MAE point estimate at **6.494 mm/day**. [Stage 07 results](docs/stage_07_closure_handoff.md#primary-results)
+
+| Configuration | All-flow MAE (mm/day) | High-flow MAE (mm/day) |
+|---|---:|---:|
+| Regional median | 1.860 | 11.994 |
+| Daymet Ridge | 1.492 | 7.525 |
+| PARDIG-LR Ridge | 1.801 | 7.914 |
+| Daymet XGBoost | 1.094 | 6.494 |
+| PARDIG-LR XGBoost | 1.342 | 7.096 |
+| Daymet LSTM | 0.989 | 6.642 |
+| PARDIG-LR LSTM | 1.159 | 6.807 |
+
+The primary contrasts subtract Daymet MAE from PARDIG-LR MAE within each model configuration. Positive values favor Daymet. The 95% pointwise intervals use 2,000 paired resamples of connectivity groups and 30-day calendar blocks.
+
+| Flow subset | Model | Equal-basin MAE difference (mm/day) | 95% pointwise interval |
+|---|---|---:|---|
+| All flows | XGBoost | +0.248 | [0.097, 0.450] |
+| All flows | LSTM | +0.170 | [0.073, 0.281] |
+| High flows | XGBoost | +0.602 | [−0.306, 1.815] |
+| High flows | LSTM | +0.165 | [−0.438, 0.955] |
+
+Both all-flow intervals favor Daymet. Both high-flow intervals include zero. The A-only discharge mask, the stricter 15-catchment subset and 60-day blocks preserved these conclusions. Each nonlinear configuration underpredicted high flows on average in 17–19 of the 24 catchments. [Primary and secondary evidence](docs/stage_07_closure_handoff.md)
 
 ### Ridge, XGBoost and LSTM on matched development cases
 
@@ -253,7 +288,7 @@ HydroShift-US explicitly retains the following unresolved scientific issues:
 
 Three development catchments remain on provisional primary-modelling hold.
 
-The study evaluates retrospective prediction. Operational availability requires separate timing and provenance evidence. The weather and terrain predictors provide indirect information about snow, soil moisture, groundwater and routing. The models still show peak underestimation and uneven performance across catchments. [Scientific risk register](docs/stage_06_scientific_risk_register.md)
+The study evaluates retrospective prediction. Operational availability requires separate timing and provenance evidence. The independent results support spatial generalization within the historical study period. The weather and terrain predictors provide indirect information about snow, soil moisture, groundwater and routing. The models still show peak underestimation and uneven performance across catchments. [Scientific risk register](docs/stage_07_scientific_risk_register.md)
 
 ## Project development status
 
@@ -266,9 +301,9 @@ The study evaluates retrospective prediction. Operational availability requires 
 | 03 | Data engineering and quality assurance | Closed conditional |
 | 04 | Exploratory data analysis and predictive feasibility | Closed conditional |
 | 05 | XGBoost experiments | Closed conditional |
-| 06 | LSTM experiments | Complete, Master Chat closure review pending |
-| 07 | Independent evaluation | Pending Gate C and execution authorization |
-| 08 | Research reporting and publication | Pending |
+| 06 | LSTM experiments | Closed conditional |
+| 07 | Independent spatial evaluation | Complete and verified, Gate D review pending |
+| 08 | Research reporting and reproducibility audit | Awaiting authorization |
 
 ### Scientific review gates
 
@@ -276,14 +311,16 @@ The study evaluates retrospective prediction. Operational availability requires 
 |---|---|---|
 | A | Scientific and data feasibility | Conditional pass |
 | B | Predictive feasibility | Conditional pass |
-| C | Final experiment and evaluation protocol freeze | Pending |
-| D | Final scientific evidence review | Pending |
+| C | Final experiment and evaluation protocol freeze | Conditional pass |
+| D | Final scientific evidence review | Pending, conditional pass recommended |
 
 ## Reproducibility and agentic AI
 
 The Stage 05 audit verified 228 inner fits and 38 outer refits with zero failures or repeats. Both XGBoost arms used the same 313,146 held-out prediction keys. A fresh-process restart reused the S1 benchmark checkpoint without refitting, and all 162 local tests passed at the Stage 05 handoff. [Fit audit](outputs/tables/stage_05_xgboost_fit_audit_v1/report.json) · [S1 benchmark receipt](outputs/tables/stage_05_xgboost_v1/S1/report.json)
 
 Stage 06 verified 114 fits, 1,604 checkpoints and exact prediction replay for all 19 folds on a pinned Tesla T4. The matched evaluation covered 304,365 observed basin-days across designs. All 168 Colab tests passed, including 27 tests skipped locally for missing dependencies. The local suite recorded 141 passes. [Stage 06 fit audit](outputs/tables/stage_06_lstm_v1/consolidated/fit_audit.json) · [Colab test receipt](outputs/tables/stage_06_lstm_v1/validation/colab_20261210T093729474469Z.json) · [Local test receipt](outputs/tables/stage_06_lstm_v1/validation/local_20261210T081854168000Z.json)
+
+Stage 07 passed all 15 live preflight tests before accessing the approved outcomes. The independent run scored the locked predictions with zero new fits, predictions or external acquisitions. The local audit verified all 24 authorized discharge files, 48 access receipts, 33 evaluation artifacts and the unchanged read-only prediction lock. [Prediction lock handoff](docs/stage_07_prediction_lock_handoff.md) · [Independent evaluation verification](docs/stage_07_closure_handoff.md#execution-and-coverage)
 
 HydroShift-US also serves as a practical exploration of AI-assisted environmental research workflows.
 
@@ -380,6 +417,9 @@ hydroshift_us/
 | [Stage 06 LSTM protocol](docs/stage_06_lstm_protocol.md) | Frozen inputs, model, training controls and scoring rules |
 | [Stage 06 closure handoff](docs/stage_06_closure_handoff.md) | Matched development results, verified receipts and proposed Gate C review |
 | [Stage 06 risk register](docs/stage_06_scientific_risk_register.md) | Open timing, geometry, support and transfer limits |
+| [Stage 07 independent evaluation protocol](docs/stage_07_independent_evaluation_protocol.md) | Frozen scoring, protected outcome access and diagnostic rules |
+| [Stage 07 closure handoff](docs/stage_07_closure_handoff.md) | Verified independent results, uncertainty and Gate D recommendation |
+| [Stage 07 risk register](docs/stage_07_scientific_risk_register.md) | Scientific limits after independent scoring |
 
 ## Getting started
 
