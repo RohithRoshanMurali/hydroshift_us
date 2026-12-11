@@ -15,7 +15,7 @@ Objective: Compare Daymet and PARDIG-LR rainfall for retrospective streamflow pr
 
 ## Completed reporting and evaluation record
 
-- The repository README now explains the rainfall timing and spatial checks, the matched evaluation, and the all-flow and high-flow findings for first-time readers. It includes a conceptual workflow diagram outside the frozen manuscript package. [Project overview](README.md)
+- The repository README explains the rainfall timing and spatial checks, the matched evaluation, and the all-flow and high-flow findings for first-time readers. It includes a rainfall-source illustration, a workflow diagram and two plots of the verified aggregate results outside the frozen manuscript package. [Project overview](README.md)
 
 - Master Chat closed Stage 07 as CLOSED CONDITIONAL. Gates A, B, C and D are CONDITIONAL PASS. Gate D covers the prespecified retrospective independent spatial evaluation. Master Chat accepted Tasks 08.1 and 08.2 and authorized Tasks 08.3–08.6 for internal review. [Initial handoff](docs/stage_08_initial_handoff_v1.md) · [Decisions](DECISIONS.md)
 - Tasks 08.3–08.6 produced the internal review package. It includes the manuscript, original-source literature assessment, six main figures with PDF/SVG/400 dpi PNG, four main and six supplementary table families, and the updated evidence, reproduction, licensing, test, provenance and AI workflow records. The manuscript-to-artifact audit checked frozen result values, exact rosters and window selections. [Package index](outputs/stage_08_publication_v1/README.md) · [Verification](outputs/stage_08_publication_v1/manuscript_to_artifact_verification.md) · [Original closure handoff](outputs/stage_08_publication_v1/stage_08_closure_handoff.md)

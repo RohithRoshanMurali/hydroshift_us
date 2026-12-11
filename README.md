@@ -10,6 +10,10 @@ A rainfall product estimates how much rain fell. HydroShift-US asks what happens
 
 ## Why the rainfall comparison was hard
 
+![The same river valley under two rainfall grids, with weather stations on the Daymet side and a satellite on the PARDIG-LR side.](docs/assets/hydroshift-us-precipitation.jpg)
+
+*Conceptual illustration of the two rainfall sources. PARDIG-LR uses atmospheric data alongside the satellite observations shown here.*
+
 **Daymet** estimates daily rainfall on a grid from weather station observations. **PARDIG-LR** reconstructs historical rainfall at 15-minute intervals using AI. Before comparing them, I had to turn the PARDIG-LR rates into daily rainfall totals for each catchment, check how the rainfall grid overlapped the catchment boundaries, and align the rainfall and river records by their published dates. The boundary checks also exposed a mismatch between the river outlet and drainage area for one candidate catchment. I left it out of the independent evaluation. [Data and spatial checks](docs/stage_07_predictor_readiness.md)
 
 The timing audit changed how I framed the study. A date on a historical record labels the estimate. The exact hours covered by the Daymet and discharge records remain uncertain, as does the timing of observations used to reconstruct individual PARDIG-LR estimates. I therefore tested **retrospective next-day prediction by calendar date**. The models used 90 days of historical weather labels to predict flow on the following date. [Timing audit](docs/stage_02_timing_audit.md)
@@ -22,12 +26,21 @@ The final test covered **135,388 matched catchment-days** from 1999 to 2014. I s
 
 ## What the results mean
 
-| Observed flows | XGBoost | Regional LSTM |
-| --- | --- | --- |
-| All days | Daymet had **0.248 mm/day** lower mean absolute error | Daymet had **0.170 mm/day** lower mean absolute error |
-| High-flow days | Preferred rainfall source remains unresolved | Preferred rainfall source remains unresolved |
+### Across all days
 
-Mean absolute error is the average size of the prediction error, measured here as a water depth across the catchment. The high-flow uncertainty intervals included zero for both models, so the data leave room for either source to perform better on those days. Using longer resampling blocks, excluding estimated discharge records, or using the stricter 15-catchment subset preserved the main conclusions. [Independent results and sensitivity checks](docs/stage_07_closure_handoff.md)
+Mean absolute error is the average size of the prediction error, measured here as a water depth across the catchment. Shorter bars mean smaller errors. The dashed line shows the regional median baseline, which uses a single reference value for streamflow.
+
+![All-day streamflow error on 24 withheld catchments. Daymet scored lower than PARDIG-LR with Ridge, XGBoost, and the regional LSTM. The Daymet LSTM had the lowest error, 0.989 mm/day.](docs/assets/hydroshift-all-day-mae.png)
+
+Using Daymet lowered the average error by **0.248 mm/day with XGBoost** and **0.170 mm/day with the regional LSTM**.
+
+### On high-flow days
+
+Each dot shows the estimated error difference between the two rainfall inputs. The horizontal lines show the 95% pointwise uncertainty intervals. The dashed line marks zero difference.
+
+![Paired error differences for XGBoost and the regional LSTM. Both all-day intervals lie above zero and favor Daymet. Both high-flow intervals cross zero, leaving the direction uncertain.](docs/assets/hydroshift-source-differences.png)
+
+Both high-flow intervals cross zero, so the evidence leaves room for either source to perform better on those days. The conclusions held with longer resampling blocks, with estimated discharge records excluded, and on the stricter 15-catchment subset. [Independent results and sensitivity checks](docs/stage_07_closure_handoff.md)
 
 **The takeaway** is that your choice of rainfall input changed average streamflow error in these catchments. The all-day result gives limited guidance about the best input for high flows. The experiment assessed streamflow predictions under a specific historical setup, with rainfall measurement accuracy and real-time flood forecasting outside its scope.
 
