@@ -1,12 +1,38 @@
 # HydroShift-US
 
-**Evaluating AI-Derived Precipitation for Retrospective Streamflow Prediction Across Unseen Catchments: Evidence from CAMELS-US**
+**Does AI-reconstructed rainfall help predict how much water will flow through a river on the following day?**
 
-HydroShift-US tests how replacing Daymet precipitation with PARDIG-LR changes daily streamflow error in catchments withheld from development. Within each model family, both arms use the same dates, discharge targets, four common weather fields and two terrain attributes. Weather labels d−90 through d−1 predict the observed discharge depth on calendar label d.
+A rainfall product estimates how much rain fell. HydroShift-US asks what happens when you use that estimate to predict **streamflow**, the amount of water passing a point in a river. I used historical records from the CAMELS-US dataset to compare two rainfall sources on catchments the models had never seen during training. A catchment is the area that drains to a river outlet.
 
-## Independent spatial results
+**Daymet gave lower average error across all days** in both XGBoost and the regional LSTM. On high-flow days, the evidence was too uncertain to tell which rainfall source performed better.
 
-The 24 independent catchments belong to 24 withheld connectivity groups. The shared A/A:e scoring mask retained 135,388 of 138,096 locked basin-days. These include 6,709 high-flow days above the frozen basin-specific observed Q95 and 1,798 complete events.
+![Daymet and PARDIG-LR each feed a matched XGBoost and regional LSTM model. The predictions are compared with observed river flow in the same 24 withheld catchments, for all days and high-flow days separately.](docs/assets/hydroshift-workflow.png)
+
+## Why the rainfall comparison was hard
+
+**Daymet** estimates daily rainfall on a grid from weather station observations. **PARDIG-LR** reconstructs historical rainfall at 15-minute intervals using AI. Before comparing them, I had to turn the PARDIG-LR rates into daily rainfall totals for each catchment, check how the rainfall grid overlapped the catchment boundaries, and align the rainfall and river records by their published dates. The boundary checks also exposed a mismatch between the river outlet and drainage area for one candidate catchment. I left it out of the independent evaluation. [Data and spatial checks](docs/stage_07_predictor_readiness.md)
+
+The timing audit changed how I framed the study. A date on a historical record labels the estimate. The exact hours covered by the Daymet and discharge records remain uncertain, as does the timing of observations used to reconstruct individual PARDIG-LR estimates. I therefore tested **retrospective next-day prediction by calendar date**. The models used 90 days of historical weather labels to predict flow on the following date. [Timing audit](docs/stage_02_timing_audit.md)
+
+## How I tested it
+
+I developed the models on **27 catchments** and reserved **24 independent catchments** for the final test. For each model, I changed only the rainfall source. The two runs shared the same other weather inputs, terrain attributes, dates, and river observations. I locked the predictions before opening the withheld streamflow records for scoring. [Study design](docs/stage_07_final_development_training.md) · [Prediction lock](docs/stage_07_prediction_lock_handoff.md)
+
+The final test covered **135,388 matched catchment-days** from 1999 to 2014. I scored **6,709 high-flow days** separately because one average across the full record could hide errors on the days when rivers ran highest. A high-flow day was one when observed flow exceeded the catchment’s historical 95th-percentile threshold in the evaluation record. [Evaluation and coverage](docs/stage_07_closure_handoff.md)
+
+## What the results mean
+
+| Observed flows | XGBoost | Regional LSTM |
+| --- | --- | --- |
+| All days | Daymet had **0.248 mm/day** lower mean absolute error | Daymet had **0.170 mm/day** lower mean absolute error |
+| High-flow days | Preferred rainfall source remains unresolved | Preferred rainfall source remains unresolved |
+
+Mean absolute error is the average size of the prediction error, measured here as a water depth across the catchment. The high-flow uncertainty intervals included zero for both models, so the data leave room for either source to perform better on those days. Using longer resampling blocks, excluding estimated discharge records, or using the stricter 15-catchment subset preserved the main conclusions. [Independent results and sensitivity checks](docs/stage_07_closure_handoff.md)
+
+**The takeaway** is that your choice of rainfall input changed average streamflow error in these catchments. The all-day result gives limited guidance about the best input for high flows. The experiment assessed streamflow predictions under a specific historical setup, with rainfall measurement accuracy and real-time flood forecasting outside its scope.
+
+<details>
+<summary>Full model scores and uncertainty intervals</summary>
 
 | Configuration | All-flow MAE (mm/day) | High-flow MAE (mm/day) |
 | --- | ---: | ---: |
@@ -18,37 +44,21 @@ The 24 independent catchments belong to 24 withheld connectivity groups. The sha
 | Daymet LSTM | 0.989 | 6.642 |
 | PARDIG-LR LSTM | 1.159 | 6.807 |
 
-| Primary comparison | PARDIG-LR minus Daymet MAE (mm/day) | 95% pointwise interval |
+Each difference below is PARDIG-LR minus Daymet, calculated from unrounded scores. Positive values indicate higher error with PARDIG-LR.
+
+| Comparison | Difference (mm/day) | 95% pointwise interval |
 | --- | ---: | ---: |
-| XGBoost, all flow | +0.248 | [0.097, 0.450] |
-| LSTM, all flow | +0.170 | [0.073, 0.281] |
-| XGBoost, high flow | +0.602 | [−0.306, 1.815] |
-| LSTM, high flow | +0.165 | [−0.438, 0.955] |
+| XGBoost, all days | +0.248 | [0.097, 0.450] |
+| LSTM, all days | +0.170 | [0.073, 0.281] |
+| XGBoost, high-flow days | +0.602 | [−0.306, 1.815] |
+| LSTM, high-flow days | +0.165 | [−0.438, 0.955] |
 
-Daymet yielded lower all-flow MAE in both primary nonlinear comparisons. High-flow direction remains unresolved. Both findings persisted with 60-day blocks, A-only discharge and the fixed stricter 15-catchment subset. Within-source all-flow differences favored the LSTM configurations. Both source-by-configuration interaction intervals span zero. High-flow PBIAS shows underprediction in 17–19 basins for each nonlinear configuration. [Verified independent evidence](docs/stage_07_closure_handoff.md)
+</details>
 
-## Study design and scope
+## Explore the repository
 
-- **Data.** CAMELS-US v1.2 provides basin-mean Daymet and daily USGS discharge. v2.0 provides elevation and slope. A frozen 0.1° PARDIG-LR grid and native basin intersections supply the alternative daily rainfall depth. [CAMELS-US data](https://doi.org/10.5065/D6MW2F4D) · [CAMELS attributes](https://doi.org/10.5065/D6G73C3Q) · [PARDIG-LR documentation](https://developers.google.com/weathernext/guides/pardig)
-- **Development and independent evaluation.** The model development population has 27 primary catchments. The independent spatial scoring population contains 24 selected catchments, including the fixed stricter 15. One protected catchment was held for unresolved outlet and drainage-area support. Temporal and combined evaluation used development observations. [Gate C freeze](docs/stage_07_final_development_training.md) · [Protected predictor readiness](docs/stage_07_predictor_readiness.md)
-- **Timing and transfer.** Historical Daymet and USGS observation windows and PARDIG-LR per-frame reconstruction dependencies remain unresolved. The study uses a retrospective calendar-label lead. Issue-time eligibility, operational capability, equivalence and precipitation measurement rankings remain unestablished. The estimates apply to the selected cohorts. [Timing audit](docs/stage_02_timing_audit.md) · [Scientific risks](docs/stage_07_scientific_risk_register.md)
-- **Reproducibility.** Development LSTMs used CUDA. Final training and protected inference used CPU in different PyTorch builds. Exact cross-runtime comparison failed for two development fixtures. The approved bounded check applied to those fixtures, and the complete protected prediction replay matched byte-for-byte within the approved runtime. [Numerical amendment](docs/stage_07_bounded_cpu_compatibility_amendment.md) · [Prediction lock](docs/stage_07_prediction_lock_handoff.md)
+- **Data and methods.** CAMELS-US provides the Daymet forcing, USGS discharge, and terrain attributes. PARDIG-LR provides the alternative rainfall input. [CAMELS-US data](https://doi.org/10.5065/D6MW2F4D) · [CAMELS attributes](https://doi.org/10.5065/D6G73C3Q) · [PARDIG-LR documentation](https://developers.google.com/weathernext/guides/pardig)
+- **Code and experiment settings.** `src/` contains the scientific code, `notebooks/` contains the runners, and `configs/` and `data/splits/` record the settings and data splits. [Artifact registry](ARTIFACTS.md) · [Decision record](DECISIONS.md)
+- **Verification.** The protected predictions replayed byte-for-byte in the pinned inference runtime. The numerical amendment records the limits of reproducing results across different runtime builds. In the authorized workspace, `python3 notebooks/stage_07_independent_evaluation.py --verify-lock-only` checks the existing lock. [Prediction lock](docs/stage_07_prediction_lock_handoff.md) · [Numerical amendment](docs/stage_07_bounded_cpu_compatibility_amendment.md)
 
-## Repository and verification
-
-| Path | Role |
-| --- | --- |
-| `configs/`, `data/splits/` | Frozen settings, folds and feature inventories |
-| `src/`, `notebooks/`, `tests/` | Scientific modules, orchestration and checks |
-| `docs/`, `ARTIFACTS.md`, `DECISIONS.md` | Protocols, amended decisions and provenance |
-| `outputs/tables/`, `outputs/figures/` | Recorded development summaries and diagnostics |
-| `data/interim/`, `models/`, `outputs/predictions/` | Private evidence, data and model payloads |
-| `outputs/stage_08_publication_v1/` | Internal manuscript, six main figures, tables and audit package |
-
-In the existing workspace with saved evidence mounted, run `python3 notebooks/stage_07_independent_evaluation.py --verify-lock-only` to check the lock. Run `python3.12 notebooks/stage_08_publication_displays.py` with the recorded reporting environment to regenerate figures and tables from verified artifacts. These checks read archived evidence. The package documents the limits of clean-environment and cross-runtime reproduction.
-
-[Reproducibility guide](outputs/stage_08_publication_v1/reproducibility_guide.md) · [Licensing and release audit](outputs/stage_08_publication_v1/licensing_and_release_audit.md) · [Artifact registry](ARTIFACTS.md)
-
-## Status
-
-Stages 07 and 08 are CLOSED CONDITIONAL. HydroShift-US is INTERNAL RESEARCH COMPLETE. Gates A, B, C and D are CONDITIONAL PASS. The accepted internal package is frozen by checksum. Public release requires separate approval. [Project state](PROJECT_STATE.md) · [Final archive inventory](outputs/stage_08_publication_v1/final_archive/final_archive_inventory.json)
+**Internal research is complete.** Stages 07 and 08 closed conditional. The accepted internal package is frozen by checksum, and public release requires separate approval. [Project state](PROJECT_STATE.md)
