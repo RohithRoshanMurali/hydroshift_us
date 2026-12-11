@@ -23,3 +23,9 @@ outputs/logs/
 agent_state/
 docs/sync_*.txt
 *.tmp
+
+# Internal manuscript package contains protected results and figures.
+outputs/stage_08_publication_v1/
+docs/stage_08_evidence_matrix_v1.md
+docs/stage_08_manuscript_outline_v1.md
+docs/stage_08_initial_handoff_v1.md
